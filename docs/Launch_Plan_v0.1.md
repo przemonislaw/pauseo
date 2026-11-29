@@ -61,6 +61,38 @@ e-mail + strona min. (do 28.11) ─┴→ External TF (~29.11) → rozmowy (01�
 - [ ] Wynik do 08.12: słownik użytkownika → decyzja o słowach w podtytule, słowach kluczowych i screenshotach. Zmiany w aplikacji (np. „Mam craving teraz”) dopiero w v0.1.x, za zgodą foundera.
 - [ ] Trigger po zmianie kolejności flow: pytać w rozmowach (ADR-014: bez analityki).
 
+### D1. Cel bety: które ryzyko jest prawdziwe (dopisane 2026-11-30)
+
+„Zaangażowanie” rozumiane jako codzienne otwarcia to zła miara dla Pauseo. Spadek użycia po 1–2 tygodniach może oznaczać sukces. Beta ma sprawdzić dwa ryzyka:
+
+- **R-pamięć:** czy w chwili cravingu ludzie w ogóle sięgają po aplikację. [HIPOTEZA: największe ryzyko, bo moment odkrycia ≠ moment użycia]
+- **R-wartość:** aplikacja pyta o wyzwalacze, ale w v1.0 nic z nich nie oddaje. Część „craving intelligence” jest jednostronna. [HIPOTEZA]
+
+Dodatkowe pytania do rozmów (obok 1–4 wyżej):
+
+5. „Kiedy ostatnio chciało Ci się zapalić, czy pomyślałeś/aś o Pauseo? Jeśli nie, dlaczego?”
+6. „Ile razy użyłeś/aś jej w prawdziwym cravingu? Czy wróciłeś/aś drugi raz?”
+7. „Co by sprawiło, że sięgniesz po nią szybciej?”
+8. „Chciałbyś/chciałabyś zobaczyć, co najczęściej uruchamia Twoje cravingi?”
+9. „Co robiłeś/aś w innych aplikacjach po wpadce?” i „Czy licznik dni coś dla Ciebie znaczy?” (z `docs/Research_Potrzeb_2026-11.md`)
+
+Pomiar (ADR-014, bez analityki): rozmowy + sesje testerów w ASC → TestFlight [DO WERYFIKACJI: jakie metryki testerów pokazuje ASC]. Raport podaje okres i liczbę osób.
+
+**Progi (przy 15–30 testerach, do 08.12):**
+
+| Pytanie | Próg „OK” |
+|---|---|
+| Użyli w prawdziwym cravingu w ciągu tygodnia | ≥ 50% testerów, z którymi była rozmowa |
+| Z nich wrócili drugi raz | ≥ 50% |
+
+**Ścieżki decyzji o v1.1 (zatwierdza founder):**
+
+- Nie sięgnęli w chwili cravingu (R-pamięć) → v1.1: dostęp jednym ruchem (widżet na ekranie blokady, Action Button).
+- Sięgnęli, ale nie wrócili → v1.1: wartość pierwszej sesji (karty, ekran końcowy, peak-end).
+- Wracają i pytają o wzorce (R-wartość) → v1.1: lokalne podsumowanie wyzwalaczy.
+
+Druga bramka decyzyjna: **31.01.2027**, po oknie noworocznym (ASC: pobrania kompletne + sesje opt-in, rozmowy).
+
 ## B. Listing w App Store Connect, PL i EN (01–10.12)
 
 - [ ] Audyt top 10 aplikacji w App Store PL (tytuły, screenshot #1, skargi w recenzjach 1–3★), tylko na użytek wewnętrzny; bez nazw konkurencji w metadanych (ADR-017).
