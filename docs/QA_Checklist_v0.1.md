@@ -208,15 +208,17 @@ Pass
 
 ### 14b. Build 2 additions (4bc016b, 09afe8d): filling circle and completion haptic
 
-- [ ] During the 2-minute round the circle fills smoothly and is full exactly when the round ends.
-- [ ] Background mid-round and return: the circle matches the real elapsed time (no jump back, no restart).
-- [ ] "Kończę na teraz" mid-round: no success haptic.
-- [ ] Reduce Motion: the circle still shows progress without a distracting animation.
-- [ ] Dark mode: circle contrast is readable.
+- [x] During the 2-minute round the circle fills smoothly and is full exactly when the round ends.
+- [x] Background mid-round and return: the circle matches the real elapsed time (no jump back, no restart).
+- [x] "Kończę na teraz" mid-round: no success haptic.
+- [x] Reduce Motion: the circle still shows progress without a distracting animation.
+- [x] Dark mode: circle contrast is readable.
 
-Tester:
-Date:
-Build/commit tested:
+Tester: Przemek
+Date: 29.11.2026
+Build/commit tested: 4bc016b, 09afe8d (Debug on iPhone, founder OK)
+
+Pass
 
 ---
 
@@ -370,16 +372,18 @@ Pass
 
 ### 20b. Build 2 addition (60f1303): ring and checkmark on the completion screen
 
-- [ ] After "Nie zapaliłem/am" and "Odłożyłem/am": the ring draws (~0.6 s), then the ✓ (~0.35 s), above "To wystarczy na teraz.". The pace feels calm, and the ✓ is not skewed or too small.
-- [ ] The triple-tap haptic lands while the ✓ is drawing, not before it.
-- [ ] After "Zapaliłem/am" and after leaving the loop: no ring, no ✓, no haptic.
-- [ ] Reduce Motion: ring and ✓ appear at once, without animation.
-- [ ] VoiceOver skips the ring and ✓ (decorative).
-- [ ] Dark mode and PL/EN: quick check (no new strings).
+- [x] After "Nie zapaliłem/am" and "Odłożyłem/am": the ring draws (~0.6 s), then the ✓ (~0.35 s), above "To wystarczy na teraz.". The pace feels calm, and the ✓ is not skewed or too small.
+- [x] The triple-tap haptic lands while the ✓ is drawing, not before it.
+- [x] After "Zapaliłem/am" and after leaving the loop: no ring, no ✓, no haptic.
+- [x] Reduce Motion: ring and ✓ appear at once, without animation.
+- [x] VoiceOver skips the ring and ✓ (decorative).
+- [x] Dark mode and PL/EN: quick check (no new strings).
 
-Tester:
-Date:
-Build/commit tested:
+Tester: Przemek
+Date: 29.11.2026
+Build/commit tested: 60f1303 (Debug on iPhone, founder OK)
+
+Pass
 
 ---
 
