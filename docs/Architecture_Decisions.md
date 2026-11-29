@@ -532,6 +532,8 @@ v0.1 is publicly available in Polish and English from launch, with a PL listing 
 
 Active marketing at launch is Polish-only; English relies on organic App Store traffic. (Default assumption recorded by agent — confirm or change.)
 
+Update 2026-11-30 (founder decision): App Store Connect **Primary Language = English (U.S.)**, with a full Polish localization. Polish-language devices still see the PL listing; English is only the fallback for storefronts without a matching localization. Market focus stays PL-first, so this supersedes only the "primary language = Polish" note in growth brief B8, not the PL-first marketing rule. Listing texts: `docs/AppStore_Listing_v1.0.md`.
+
 ## Rationale
 
 - The UI is already fully localized PL/EN (ADR-011 update).
