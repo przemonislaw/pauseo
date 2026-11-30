@@ -25,7 +25,8 @@
 | 01–07.12 | Beta 15–30 osób, 5–10 rozmów. Pytania z `Launch_Plan` sekcja D, plus: (1) jakim słowem nazywasz tę chwilę (głód, ssanie, chęć, craving)? (2) co robiłeś w aplikacjach po wpadce? (3) czy licznik dni coś dla Ciebie znaczy? | founder |
 | **06.12** | **Zamrożenie UI** | — |
 | 08–10.12 | Zrzuty z buildu 2 w kolejności: (1) moment cravingu i 2 min, (2) wpadka niczego nie zeruje, (3) wyzwalacze, (4) za darmo, bez konta, prywatnie. Listing PL i EN; słowa kluczowe: „rzucić e-papierosa”, „vape”, „saszetki”, bez gołego „e-papieros”. Podmiana makiet CSS na stronie | Claude + founder |
-| ~15.12 | Wysyłka do App Review | founder |
+| ~~~15.12~~ **30.11** | Wysyłka do App Review (decyzja foundera 30.11: testy wśród znajomych zrobione, nie czekamy). Release: Manual, więc zatwierdzenie nie publikuje. Problemy z bety → build 3 przed publikacją | founder |
+| po zatwierdzeniu | Publikacja, gdy gotowe: strona (`w App Store` zamiast `w grudniu 2026`, Smart App Banner, `downloadUrl`), prośba do testerów o ocenę w dniu premiery. Rekomendacja: wcześnie w grudniu, żeby ranking ASO dojrzał przed oknem 1–15.01 | founder + Claude |
 | przed 27.12 | Premiera. Okno popytu 1–15.01 | — |
 
 **Wolne sloty (15–30 min, kiedy jest czas):** Google Search Console i Bing (pkt 9b), rezerwacja nazw kont social (pkt 8), wyłączenie Lambdy IG z WowCow (pkt 9).
