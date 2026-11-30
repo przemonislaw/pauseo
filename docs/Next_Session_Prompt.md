@@ -17,7 +17,7 @@
 
 ### Gdzie jesteśmy
 
-- **Wersja 1.0.0 (2) jest w App Review** od 30.11, 01:38 CET („Waiting for Review”). Release: **Manual**, więc zatwierdzenie niczego nie publikuje.
+- **Wersja 1.0.0 (2) ma status Rejected** od 30.11, 03:33 CET. Apple prosi o nagranie i informacje (Guideline 2.1). Procedura i gotowe Notes są w [planie premiery](Launch_Plan_v0.1.md#priorytet-wydania--app-review-21-30112026). Release: **Manual**, więc zatwierdzenie niczego nie publikuje.
 - **ASC kompletne:** listing PL/EN (`docs/AppStore_Listing_v1.0.md`), zrzuty w `docs/assets/appstore/` (z instrukcją odtworzenia), Primary Language EN (ADR-016), Free, bez Chin, bez Mac/Vision Pro, „Data Not Collected”, „nie wyrób medyczny”, 13+.
 - **Build 2:** koło w rundzie 2 min, haptyka, pierścień i ✓ na zakończeniu (wątek A zamknięty). QA 14b/20b zaliczone, test wśród znajomych zrobiony.
 - **Badanie potrzeb (wątek B):** `docs/Research_Potrzeb_2026-11.md`. Komunikaty w kolejności: (1) pomoc w chwili cravingu, (2) wpadka niczego nie zeruje, (3) za darmo, bez reklam, bez konta, po polsku. Styczeń to jedyny potwierdzony szczyt popytu; Wielki Post bez sygnału.
@@ -29,7 +29,7 @@
 
 | Kiedy | Co | Kto |
 |---|---|---|
-| 1–3.12 | Czekać na review. Odrzucenie → wkleić treść od Apple, Claude przygotuje odpowiedź lub poprawkę (build 3). | founder → Claude |
+| 30.11 i najbliższy dostępny termin | Nagrać build 2 na iPhonie, uzupełnić App Review Information → Notes i ponownie zgłosić build 2 zgodnie z planem premiery. | founder → Claude |
 | po „Ready for Distribution” | Strona przed publikacją (pkt 9b-d): „w App Store” zamiast „w grudniu 2026”, `<meta name="apple-itunes-app" content="app-id=6834943400">`, link do sklepu w JSON-LD (`downloadUrl`) i w `llms.txt`. Deploy i weryfikacja `curl`. | Claude (kod), founder (OK) |
 | tego samego dnia | **Release** w ASC. Wiadomość do testerów i znajomych z prośbą o uczciwą ocenę (bez proszenia o 5★, bez nagród). | founder |
 | rekomendacja | Publikować wcześnie w grudniu: ranking ASO dojrzewa z opóźnieniem (lekcja WowCow), a szczyt popytu to 1–15.01. | — |
@@ -64,7 +64,7 @@
 
 ### Kalendarz w skrócie
 
-1–3.12 review · po zatwierdzeniu: strona + release · 01–07.12 beta i rozmowy · 06.12 zamrożenie UI · 08.12 raport z bety · 15.12–15.01 plan treści · 01.01 noworoczny Promotional Text · 31.01 bramka decyzyjna.
+30.11: prośba Apple o informacje → nagranie, Notes i ponowne zgłoszenie · po zatwierdzeniu: strona + release · 01–07.12 beta i rozmowy · 06.12 zamrożenie UI · 08.12 raport z bety · 15.12–15.01 plan treści · 01.01 noworoczny Promotional Text · 31.01 bramka decyzyjna.
 
 
 ---
