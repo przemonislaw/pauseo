@@ -5,6 +5,44 @@
 > **Zasada WIP (brief B7):** jeden kanał akwizycji (ASO + lista) i jeden eksperyment (wideo foundera) naraz.
 > Ten plik to lista zadań. Decyzje zostają w ADR, a uzasadnienia w briefie.
 
+## Priorytet wydania · App Review 2.1 (30.11.2026)
+
+Wersja 1.0.0 (2) wysłana 30.11 o 01:38 CET. Odpowiedź Apple: **Guideline 2.1 – Information Needed – New App Submission**. Apple wymienia sześć elementów do uzupełnienia. Sekcja „Prevent Common Issues” zawiera ogólne wskazówki. W wiadomości brak wskazanego crasha, błędu zrzutów lub innego defektu buildu. QA 14b i 20b na urządzeniu zaliczono dla buildu 2.
+
+1. **Nagraj build 1.0.0 (2) z TestFlight na fizycznym iPhonie z najnowszym publicznym iOS.** Sprawdź w ASC, czy zgłoszenie nadal ma przypisany build 2. Zacznij nagranie na ekranie początkowym iPhone’a, stuknij ikonę Pauseo i pokaż pierwszy start z onboardingiem. Najczytelniejsza będzie wersja EN. Pokaż Home → „I'm having a craving” → mikroakcja (opcjonalnie oddychanie) → pełna runda 2 min i zmiana kart → wynik → opcjonalny trigger → Home → „I've had a slip” → kontekst i akcja → Home → „Privacy and data” oraz opcja usunięcia lokalnych danych. Użyj przykładowych wyborów i włącz tryb skupienia na czas nagrania.
+2. **Zapisz Review Notes i dodaj nagranie.** W ASC otwórz Pauseo → iOS 1.0.0 → App Review Information → Notes. Uzupełnij poniższy blok o model iPhone’a, dokładną wersję iOS i działający link do nagrania. Jeśli używasz linku, sprawdź odtwarzanie bez logowania w prywatnym oknie. Jeżeli ASC akceptuje plik w załącznikach, możesz dodać go również w zgłoszeniu i wskazać miejsce w Notes. Przed wysyłką potwierdź, że opis regionów i praw do treści odpowiada buildowi 2 oraz aktualnym deklaracjom ASC. W zgłoszeniu App Review → Resolve możesz też krótko potwierdzić, gdzie są materiały.
+3. **Wyślij ponownie ten sam build 2.** Wiadomość dla Pauseo wprost prosi o ponowne zgłoszenie po uzupełnieniu Notes. Użyj akcji ponownego zgłoszenia widocznej przy wersji lub w App Review → Resolve. Jeśli ASC udostępnia tylko odpowiedź, wyślij tam komplet i poproś o wznowienie review. Build 3 jest potrzebny dopiero przy poprawce w aplikacji. Zapisz datę, numer buildu i status po wysyłce. Po akceptacji obowiązuje dotychczasowy plan ręcznej publikacji.
+
+### Review Notes (EN)
+
+Wklej po uzupełnieniu danych z nagrania i potwierdzeniu punktu 6.
+
+```text
+Guideline 2.1 – Additional information for Pauseo 1.0.0 (build 2)
+
+1. Screen recording: [video link or attachment name and location]
+Recorded on a physical [iPhone model] running iOS [version], starting from the iPhone Home Screen and showing the first launch and typical user flows.
+
+2. Purpose and audience
+Pauseo is a free behavioral support app for adults who want to quit or reduce smoking, vaping, or other nicotine use. It offers a short, practical action when an urge hits and helps users choose a next step after a slip.
+
+3. Setup and testing
+No account, sign-in, credentials, or sample files are required. Complete the short welcome screen. On Home, tap “I'm having a craving,” choose a small action, and start the optional two-minute round. After the round, select an outcome and optionally select a trigger. From Home, tap “I've had a slip” to try the recovery flow, or “Privacy and data” to see the local data controls. Craving and slip entries stay on the device. The app has no shared or publicly posted user content and no paid features or in-app purchases.
+
+4. External services
+Core features work offline. The app uses standard iOS frameworks and on-device storage. It has no backend, external data feeds, authentication, payment processors, AI services, or third-party analytics SDKs. The public support and privacy pages are separate from the app's core functionality.
+
+5. Regions
+The same features are available across the supported storefronts. In-app content is localized in English and Polish. Regional availability is configured in App Store Connect.
+
+6. Regulated services and third-party content
+Pauseo offers general behavioral support. It does not provide diagnosis, medical advice, treatment, or dosing guidance. Support cards are bundled with the app and cite public health sources for general education. The app does not offer access to third-party media or services.
+```
+
+Możliwa odpowiedź w wątku po zapisaniu materiałów: “Thank you for your message. We’ve added the requested information and the physical-device recording to App Review Information for Pauseo 1.0.0 (build 2).”
+
+Źródła: wiadomość Apple z 30.11 oraz [odpowiadanie na wiadomości App Review](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/reply-to-app-review-messages/) i [status zgłoszenia](https://developer.apple.com/help/app-review/after-submitting-for-review/review-status/).
+
 ## Ścieżka krytyczna (dlaczego ta kolejność)
 
 Listing PL i EN musi być gotowy do ~08.12 (ADR-016). ADR-017 każe przed tym sprawdzić w rozmowach, jakimi słowami ludzie mówią o cravingu. Rozmowy wymagają testerów z zewnątrz, a ci wymagają **External TestFlight**. External TestFlight potrzebuje adresu e-mail do feedbacku i (najpewniej) URL polityki prywatności. Dlatego **e-mail w domenie i minimalna strona pauseo.app trzeba zrobić przed betą, nie przed review.**
