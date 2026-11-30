@@ -4,6 +4,15 @@
 
 ---
 
+## Start nowej sesji po App Review (instrukcja dla Claude)
+
+1. Przeczytaj: `CLAUDE.md`, ten plik (sekcja „Stan na 30.11 i plan”), `docs/Current_State.md` (Release readiness), `docs/AppStore_Listing_v1.0.md`, `docs/Launch_Plan_v0.1.md` sekcja D1, `docs/Research_Potrzeb_2026-11.md`. `git log -15`, `git status`.
+2. Ustal z founderem wynik review i idź właściwą ścieżką:
+   - **Zatwierdzone („Ready for Distribution”):** przygotuj zmiany na stronie (`web/`): „w App Store” zamiast „w grudniu 2026” (PL i EN, wszystkie strony), Smart App Banner `<meta name="apple-itunes-app" content="app-id=6834943400">`, `downloadUrl` w JSON-LD `MobileApplication`, link do App Store w `llms.txt`. Link: `https://apps.apple.com/app/id6834943400` [DO WERYFIKACJI: działa dopiero po publikacji]. Plan → zgoda → zmiany → `git diff` → commit → push → weryfikacja na żywo (`curl`). Dopiero potem founder klika Release. Potem tekst wiadomości do testerów z prośbą o uczciwą ocenę (bez proszenia o 5★, bez nagród).
+   - **Odrzucone:** przeczytaj treść od Apple (wklei founder), wskaż guideline, zaproponuj odpowiedź w Resolution Center albo najmniejszą poprawkę. Poprawka w kodzie = build 3 (`CURRENT_PROJECT_VERSION` +1 w `project.yml` i pbxproj, QA 15/17/20) i tylko w zakresie wskazanym przez Apple.
+   - **Wciąż czeka:** nie ruszaj aplikacji; pracuj nad ścieżkami 2–4 (beta, marketing, SEO).
+3. Zasady: odpowiadaj po polsku; nie commituj `Pauseo/Localizable.xcstrings`; przed każdym commitem `git diff` (edytor potrafi nadpisać plik starą wersją); bez nowych funkcji bez zgody foundera; claims policy (bez obietnic skuteczności, liczb zdrowotnych w marketingu, nazw konkurencji).
+
 ## Stan na 30.11.2026 i plan (NADRZĘDNE)
 
 ### Gdzie jesteśmy
