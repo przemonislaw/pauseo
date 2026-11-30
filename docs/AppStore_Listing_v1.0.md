@@ -107,7 +107,10 @@ Napisy przycisków sprawdzone w `Pauseo/Home` i `Localizable.xcstrings` (2026-11
 - **Copyright:** 2026 Przemysław Pietruszewski
 - **Build:** 1.0.0 (2)
 - **Sign-in required:** odznaczone
-- **App Store Version Release:** Manually release this version (premiera ręcznie, w dniu zaplanowanym w kalendarzu, przed 27.12)
+- **App Store Version Release:** Manually release this version (ustawione 30.11; alternatywa: „no earlier than” 18.12)
+- **Pricing and Availability:** Free, 174 kraje bez Chin kontynentalnych, Mac i Vision Pro wyłączone
+- **App Compliance:** „not a regulated medical device” (wszystkie kraje). Brak danych dla Chin jest bez znaczenia, bo aplikacja nie jest tam dostępna
+- **Kategoria:** Health & Fitness, druga Lifestyle. Content Rights: brak treści stron trzecich
 
 **Notes dla App Review (EN):**
 
@@ -131,6 +134,19 @@ The app offers general behavioral support only. It gives no medical advice and n
 - Cena: Free.
 - Dostępność: wszystkie kraje **bez Chin kontynentalnych** (wymagania Security Assessment i AIGC dla CN; zgodnie z planem).
 
-## Zrzuty ekranu (08–10.12, z buildu 2)
+## Zrzuty ekranu (zrobione 2026-11-30, build 1.0.0 (2))
 
-Kolejność z badania: (1) moment cravingu i 2 minuty, (2) wpadka niczego nie zeruje, (3) wyzwalacze, (4) prywatnie, bez konta, za darmo. Bez licznika dni jako pierwszego zrzutu i bez obrazów papierosów.
+Wgrane do ASC: Required → „iPhone with Dynamic Island (medium display)”, 1206×2622, PL i EN po 6 sztuk. Pliki: `docs/assets/appstore/final-pl-6.3/`, `final-en-6.3/`.
+
+| # | Ekran | PL | EN |
+|---|---|---|---|
+| 1 | runda 2 min (koło + karta) | Chce Ci się zapalić? Przejdźmy przez te 2 minuty. | Want to smoke? Let's get through 2 minutes. |
+| 2 | ekran po slipie | Wpadka niczego nie zeruje. | A slip doesn't reset anything. |
+| 3 | lista małych akcji | Jedna mała akcja zamiast walki. | One small action instead of a fight. |
+| 4 | pytanie o wyzwalacz | Jedno pytanie: co to uruchomiło? | One question: what set it off? |
+| 5 | ekran końcowy (✓ + licznik) | Każdy przetrwany craving się liczy. | Every craving you get through counts. |
+| 6 | Prywatność i dane | Bez konta. Dane zostają w telefonie. | No account. Your data stays on your phone. |
+
+**Jak odtworzyć po zmianie UI:** symulator iPhone 17 Pro Max (1320×2868), `xcrun simctl status_bar <id> override --time 9:41 --batteryState discharging --batteryLevel 100 --wifiBars 3 --cellularBars 4`, język przez `xcrun simctl launch <id> app.pauseo -AppleLanguages "(pl)"`, zrzuty ⌘S do `~/Desktop/pauseo-screens/raw-pl|raw-en/` z nazwami jak w skrypcie, potem `python3 docs/assets/appstore/compose.py pl|en` i `sips -z 2622 1206`. Licznik na zrzucie 5 musi pochodzić z realnego przejścia flow, nie z ręcznej edycji.
+
+Nie wgrywać do sekcji „Home Button” (750×1334), bo ASC odrzuci pliki.

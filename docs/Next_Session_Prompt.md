@@ -11,6 +11,8 @@
 - **Wątek B (badanie potrzeb) zrobiony:** `docs/Research_Potrzeb_2026-11.md`. Wniosek: żadnej zmiany w aplikacji. Wynik idzie do listingu, zrzutów i na stronę. Najmocniejszy komunikat: „Wpadka niczego nie zeruje”, potem „za darmo, bez reklam, bez konta, po polsku”. Okno noworoczne potwierdzone w Trends, a Wielki Post nie daje sygnału (Growth Brief poprawiony).
 - QA: dopisane sekcje 14b i 20b (build 2) w `docs/QA_Checklist_v0.1.md`.
 
+**Zrobione 29–30.11:** build 1.0.0 (2) wgrany i przetestowany; ASC kompletne (listing PL/EN w `docs/AppStore_Listing_v1.0.md`, Primary Language EN, zrzuty PL/EN, cena Free, bez Chin, bez Mac/Vision Pro, deklaracja „nie wyrób medyczny”, Manual release); zewnętrzny TestFlight i Beta App Review zgłoszone (founder, 30.11). Cel bety: `docs/Launch_Plan_v0.1.md` sekcja D1. Następny krok: rekrutacja 15–30 osób i 5–10 rozmów (01–07.12).
+
 **Plan (kolejność obowiązuje):**
 
 | Kiedy | Co | Kto |
