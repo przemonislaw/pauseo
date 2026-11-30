@@ -1,35 +1,62 @@
 # Prompt na następną sesję (wklej na start nowego wątku)
 
-> Wersja z 2026-11-26 (sekcja „Stan na 26.11 i plan do premiery” jest nadrzędna wobec listy „Do zrobienia” niżej). Poprzednia wersja: 2026-11-22.
+> Wersja z 2026-11-30. Sekcja „Stan na 30.11 i plan” jest nadrzędna wobec wszystkiego niżej (niższe sekcje to historia i zasady z 22.11).
 
 ---
 
-## Stan na 26.11.2026 i plan do premiery (NADRZĘDNE)
+## Stan na 30.11.2026 i plan (NADRZĘDNE)
 
-**Zrobione 26.11:**
-- **Wątek A (grafika w momencie cravingu) zamknięty.** Wypełniające się koło w rundzie 2 min (`4bc016b`), mocniejsza, rosnąca potrójna haptyka na zakończeniu (`09afe8d`), rysujący się pierścień i ✓ na ekranie końcowym tylko po dobrym wyniku (`60f1303`; Reduce Motion: bez animacji; VoiceOver pomija). Odrzucone: „płuco”, „minuty życia”, ikonki zaciągnięć (claims policy, obraz papierosa wywołuje craving). Na symulatorze build przechodzi, **na iPhonie jeszcze niesprawdzone.**
-- **Wątek B (badanie potrzeb) zrobiony:** `docs/Research_Potrzeb_2026-11.md`. Wniosek: żadnej zmiany w aplikacji. Wynik idzie do listingu, zrzutów i na stronę. Najmocniejszy komunikat: „Wpadka niczego nie zeruje”, potem „za darmo, bez reklam, bez konta, po polsku”. Okno noworoczne potwierdzone w Trends, a Wielki Post nie daje sygnału (Growth Brief poprawiony).
-- QA: dopisane sekcje 14b i 20b (build 2) w `docs/QA_Checklist_v0.1.md`.
+### Gdzie jesteśmy
 
-**Zrobione 29–30.11:** build 1.0.0 (2) wgrany i przetestowany; ASC kompletne (listing PL/EN w `docs/AppStore_Listing_v1.0.md`, Primary Language EN, zrzuty PL/EN, cena Free, bez Chin, bez Mac/Vision Pro, deklaracja „nie wyrób medyczny”, Manual release); zewnętrzny TestFlight i Beta App Review zgłoszone (founder, 30.11). Cel bety: `docs/Launch_Plan_v0.1.md` sekcja D1. Następny krok: rekrutacja 15–30 osób i 5–10 rozmów (01–07.12).
+- **Wersja 1.0.0 (2) jest w App Review** od 30.11, 01:38 CET („Waiting for Review”). Release: **Manual**, więc zatwierdzenie niczego nie publikuje.
+- **ASC kompletne:** listing PL/EN (`docs/AppStore_Listing_v1.0.md`), zrzuty w `docs/assets/appstore/` (z instrukcją odtworzenia), Primary Language EN (ADR-016), Free, bez Chin, bez Mac/Vision Pro, „Data Not Collected”, „nie wyrób medyczny”, 13+.
+- **Build 2:** koło w rundzie 2 min, haptyka, pierścień i ✓ na zakończeniu (wątek A zamknięty). QA 14b/20b zaliczone, test wśród znajomych zrobiony.
+- **Badanie potrzeb (wątek B):** `docs/Research_Potrzeb_2026-11.md`. Komunikaty w kolejności: (1) pomoc w chwili cravingu, (2) wpadka niczego nie zeruje, (3) za darmo, bez reklam, bez konta, po polsku. Styczeń to jedyny potwierdzony szczyt popytu; Wielki Post bez sygnału.
+- **Cel bety:** `docs/Launch_Plan_v0.1.md` sekcja D1 (ryzyko „pamięci” vs „wartości”, progi, ścieżki decyzji o v1.1).
 
-**Plan (kolejność obowiązuje):**
+### Plan według ścieżek
+
+**1. Wydanie (najbliższe dni)**
 
 | Kiedy | Co | Kto |
 |---|---|---|
-| 26–27.11 | Test na iPhonie (Debug z Xcode): QA 14b i 20b | founder |
-| po „OK” | Podbić `CURRENT_PROJECT_VERSION` do **2** (project.yml + `xcodegen`), commit | Claude |
-| 27–28.11 | Archive i upload buildu 1.0.0 (2). Po instalacji z TestFlight powtórzyć QA 15, 17 i 20 | founder |
-| 27–28.11 (równolegle) | **ASC:** wersja 1.0.0, URL-e (privacy/support/marketing), bez Chin kontynentalnych, „Data Not Collected”, odznaczone „Sign-in required” | founder |
-| do 30.11 | Zewnętrzny TestFlight: grupa, publiczny link, Test Information, **Beta App Review z buildem 2** | founder (+ Claude: tekst opisu bety) |
-| 01–07.12 | Beta 15–30 osób, 5–10 rozmów. Pytania z `Launch_Plan` sekcja D, plus: (1) jakim słowem nazywasz tę chwilę (głód, ssanie, chęć, craving)? (2) co robiłeś w aplikacjach po wpadce? (3) czy licznik dni coś dla Ciebie znaczy? | founder |
-| **06.12** | **Zamrożenie UI** | — |
-| 08–10.12 | Zrzuty z buildu 2 w kolejności: (1) moment cravingu i 2 min, (2) wpadka niczego nie zeruje, (3) wyzwalacze, (4) za darmo, bez konta, prywatnie. Listing PL i EN; słowa kluczowe: „rzucić e-papierosa”, „vape”, „saszetki”, bez gołego „e-papieros”. Podmiana makiet CSS na stronie | Claude + founder |
-| ~~~15.12~~ **30.11** | Wysyłka do App Review (decyzja foundera 30.11: testy wśród znajomych zrobione, nie czekamy). Release: Manual, więc zatwierdzenie nie publikuje. Problemy z bety → build 3 przed publikacją | founder |
-| po zatwierdzeniu | Publikacja, gdy gotowe: strona (`w App Store` zamiast `w grudniu 2026`, Smart App Banner, `downloadUrl`), prośba do testerów o ocenę w dniu premiery. Rekomendacja: wcześnie w grudniu, żeby ranking ASO dojrzał przed oknem 1–15.01 | founder + Claude |
-| przed 27.12 | Premiera. Okno popytu 1–15.01 | — |
+| 1–3.12 | Czekać na review. Odrzucenie → wkleić treść od Apple, Claude przygotuje odpowiedź lub poprawkę (build 3). | founder → Claude |
+| po „Ready for Distribution” | Strona przed publikacją (pkt 9b-d): „w App Store” zamiast „w grudniu 2026”, `<meta name="apple-itunes-app" content="app-id=6834943400">`, link do sklepu w JSON-LD (`downloadUrl`) i w `llms.txt`. Deploy i weryfikacja `curl`. | Claude (kod), founder (OK) |
+| tego samego dnia | **Release** w ASC. Wiadomość do testerów i znajomych z prośbą o uczciwą ocenę (bez proszenia o 5★, bez nagród). | founder |
+| rekomendacja | Publikować wcześnie w grudniu: ranking ASO dojrzewa z opóźnieniem (lekcja WowCow), a szczyt popytu to 1–15.01. | — |
 
-**Wolne sloty (15–30 min, kiedy jest czas):** Google Search Console i Bing (pkt 9b), rezerwacja nazw kont social (pkt 8), wyłączenie Lambdy IG z WowCow (pkt 9).
+**2. Beta i testy (01–08.12)**
+
+- Gdy Beta App Review przejdzie: publiczny link TestFlight + rekrutacja 15–30 osób (szablony wiadomości: rozmowa 30.11; zasada: bez obietnic skuteczności).
+- 5–10 rozmów po 15 min, pytania 1–9 z sekcji D1. Po każdej notować 3 rzeczy: użył w prawdziwym cravingu? wrócił? jakim słowem nazywa tę chwilę?
+- **08.12: raport z bety** (okres, liczba osób, źródło) → decyzja o v1.1 według ścieżek z D1. Słowo użytkowników → ewentualna zmiana podtytułu lub słów kluczowych (Promotional Text można zmieniać bez review).
+- Błąd krytyczny z bety przed publikacją → build 3 (podbić `CURRENT_PROJECT_VERSION`, QA 15/17/20, podmiana buildu w wersji).
+
+**3. Marketing (budżet 5–6 h/tydz., 1 kanał + 1 eksperyment naraz)**
+
+- **Kanał:** ASO (gotowe) + strona. **Eksperyment:** IG Reels ręcznie, twarz jako twórca (ADR-018), hook w 1 s, demo „co zrobić w 2 minuty, gdy chcesz zapalić”. Kryterium porzucenia: brak 1000 wyświetleń na post po 6 postach albo brak pobrań z Web Referrer w ASC.
+- Rezerwacja nazw kont (IG, TikTok, YT, FB), jedno konto aktywne.
+- Plan na **15.12–15.01** (premiera to proces): 1–2 rolki/tydz. do 31.12, potem 3/tydz. w oknie 1–15.01; 1.01 zmiana Promotional Text na noworoczny (bez review).
+- PR (pierwszy do cięcia przy braku czasu): 10–20 mediów PL, temat „darmowa, prywatna aplikacja bez wstydu po wpadce”, wysyłka po publikacji.
+- Bez płatnych kampanii do bramki z Growth Brief (≥200 instalacji, mierzalna retencja, hook ≥25%).
+
+**4. SEO (strona pauseo.app)**
+
+- Teraz: Google Search Console (właściwość domeny, sitemap, prośba o indeksację 4 stron) i Bing Webmaster Tools (pkt 9b a–c).
+- Po publikacji: zmiany z ścieżki 1.
+- Po sprawdzeniu w GSC, że pierwsze 2 podstrony się indeksują: kolejna podstrona **„Ile trwa głód nikotynowy i co zrobić teraz”** (pytania z „Więcej pytań” w Google, źródło NHS; badanie, sekcja 3), potem „Co robić po wpadce”.
+- Linki zwrotne: katalogi aplikacji i zdrowia, profile social z linkiem do strony.
+
+**5. Kolejne iteracje (bez zgody foundera nic nie wchodzi)**
+
+- **v1.0.1 (kandydaci):** poprawki z bety; „Kończę na teraz” na zaproszeniu nie zapisuje wyniku (obserwacja z 21.11).
+- **v1.1 (wybór po 08.12 wg D1):** brak sięgania po aplikację → widżet na ekranie blokady / Action Button; nie wracają → wartość pierwszej sesji (karty, ekran końcowy); pytają o wzorce → lokalne podsumowanie wyzwalaczy. Budować nowym Xcode (ostrzeżenie 90725).
+- **Bramka 31.01.2027:** ASC (pobrania kompletne, sesje opt-in), rozmowy, decyzja o v1.1 i dalszym kierunku.
+
+### Kalendarz w skrócie
+
+1–3.12 review · po zatwierdzeniu: strona + release · 01–07.12 beta i rozmowy · 06.12 zamrożenie UI · 08.12 raport z bety · 15.12–15.01 plan treści · 01.01 noworoczny Promotional Text · 31.01 bramka decyzyjna.
+
 
 ---
 

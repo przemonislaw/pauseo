@@ -120,24 +120,24 @@ Full PL/EN localization, per ADR-011's update, covers onboarding, Home, the full
 - No account, backend, sync, remote content, or in-app language-switcher setting was added. Language selection is the standard iOS per-app mechanism (Settings → Pauseo → Language).
 - Verified: `xcodegen generate`, Debug and Release builds (iOS Simulator destination) both succeed with no new warnings; the built app bundle contains `en.lproj/Localizable.strings` and `pl.lproj/Localizable.strings` (111 keys each); a Simulator smoke test confirmed the app actually renders in Polish and English depending on the device language and falls back correctly. Full manual QA (real device, all flows, both languages, accessibility, VoiceOver, Reduce Motion, language switching, fallback) has passed — see `docs/QA_Checklist_v0.1.md` section 15.
 
-## Release readiness (Phase 2: Internal TestFlight done, public launch in preparation)
+## Release readiness (Phase 3: submitted to App Review 2026-11-30)
 
-Packaging, signing and compliance (no feature work). Status 2026-11-22:
+Packaging, signing and compliance (no feature work). Status 2026-11-30:
 
 Done:
-- App ID `app.pauseo` registered; app record created in App Store Connect ("Pauseo", primary language Polish).
-- `DEVELOPMENT_TEAM` is `36WKZ8Q4L5` (corrected 2026-11-21). The certificate's `OU` and Xcode's only team are `36WKZ8Q4L5`; `5T4Z65558R` is just the per-person ID in the certificate name. `CODE_SIGN_STYLE: Automatic` pinned in `project.yml`.
-- `TARGETED_DEVICE_FAMILY` = `1` (iPhone only), see ADR-012.
-- `MARKETING_VERSION` = `1.0.0`, `CURRENT_PROJECT_VERSION` = `1` (increase with every upload).
-- `Pauseo/PrivacyInfo.xcprivacy` and `ITSAppUsesNonExemptEncryption: false`, see ADR-013.
-- App icon and native launch screen added.
-- **Archive and upload done 2026-11-21:** build 1.0.0 (1) processed in App Store Connect, TestFlight Complete. Warning 90725 (SDK iOS 26.5; Xcode 27 required from 04.2027) is informational: build v1.1 with the new Xcode.
-- **Internal TestFlight QA passed on a physical iPhone** (`docs/QA_Checklist_v0.1.md` section 17 closed).
+- App ID `app.pauseo`; App Store Connect record "Pauseo: Quit Smoking & Vaping". **Primary Language English (U.S.)** with Polish and English (U.K.) localizations (ADR-016 update 2026-11-30).
+- `DEVELOPMENT_TEAM` = `36WKZ8Q4L5`, `CODE_SIGN_STYLE: Automatic`, `TARGETED_DEVICE_FAMILY` = `1` (iPhone only, ADR-012).
+- `MARKETING_VERSION` = `1.0.0`, **`CURRENT_PROJECT_VERSION` = `2`** (increase with every upload).
+- `Pauseo/PrivacyInfo.xcprivacy` and `ITSAppUsesNonExemptEncryption: false` (ADR-013). App icon and launch screen.
+- Build 1.0.0 (1) uploaded 2026-11-21; **build 1.0.0 (2) uploaded 2026-11-29** (filling circle in the 2-minute round, rising triple-tap haptic, ring and checkmark on the completion screen after a good outcome; QA 14b/20b passed on device). Warning 90725 (SDK iOS 26.5; Xcode 27 required from 04.2027) is informational: build v1.1 with the new Xcode.
+- App Store Connect complete (2026-11-30): listing PL/EN (`docs/AppStore_Listing_v1.0.md`), 6 screenshots per language (1206×2622, `docs/assets/appstore/`), Free, 174 countries without mainland China, Mac and Vision Pro off, App Privacy "Data Not Collected", age rating 13+ (12+ in some regions), category Health & Fitness / Lifestyle, declared not a regulated medical device, sign-in not required, reviewer notes, **Manual release**.
+- External TestFlight group and Beta App Review submitted (2026-11-30). Founder tested build 2 with friends.
+- **Submitted to App Review 2026-11-30 01:38 CET** (version 1.0.0 (2), status "Waiting for Review", submission ID `156e6a10-2945-426c-a904-467a4e5dcb86`).
 
-Still to do before public release (task list and dates: `docs/Launch_Plan_v0.1.md`):
-- App Store Connect: version "1.0" → 1.0.0, Privacy Policy / Support / Marketing URLs, exclude mainland China, App Privacy "Data Not Collected", "Sign-in required" off, age-rating questionnaire (tobacco references: verify), reviewer note.
-- External TestFlight group + public link + Beta App Review, then beta conversations.
-- Listing PL and EN with screenshots, submission to App Review ~2026-12-15.
+Still to do (dates and owners: `docs/Next_Session_Prompt.md`, top section):
+- Wait for review; on rejection, answer or fix and resubmit.
+- After approval: website release changes, then manual release (recommended early December).
+- Beta conversations with the goal and thresholds in `docs/Launch_Plan_v0.1.md` section D1.
 
 ## Website, email, SEO (2026-11-21/22)
 
@@ -153,7 +153,7 @@ Not part of the app bundle. Lives in `web/` in this repo.
 
 ## Recommended next step
 
-No app feature is locked as the next step. QA passed on TestFlight 1.0.0 (1). Until launch the work is ASC, external beta, listing and marketing (`docs/Launch_Plan_v0.1.md`). New app scope only after beta feedback and with explicit founder approval.
+No app feature is locked as the next step. Version 1.0.0 (2) is in App Review (2026-11-30). Until launch the work is review follow-up, website release changes, external beta conversations and marketing (`docs/Next_Session_Prompt.md`, `docs/Launch_Plan_v0.1.md`). New app scope only after beta feedback and with explicit founder approval.
 
 Candidates after QA:
 - Progress / top trigger summary — EventStore has data but no UI reads it yet.
