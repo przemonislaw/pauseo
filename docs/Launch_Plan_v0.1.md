@@ -7,6 +7,8 @@
 
 ## Priorytet wydania · App Review 2.1 (30.11.2026)
 
+> **Wykonane 2026-12-02:** kroki 1–3 poniżej są zrobione, build 2 ma status „Waiting for Review” od 00:51 CET. Nie powtarzać; treść zostaje jako historia i wzór na wypadek kolejnego pytania Apple. Aktualny stan: `docs/Next_Session_Prompt.md`.
+
 Wersja 1.0.0 (2) wysłana 30.11 o 01:38 CET. Odpowiedź Apple: **Guideline 2.1 – Information Needed – New App Submission**. Apple wymienia sześć elementów do uzupełnienia. Sekcja „Prevent Common Issues” zawiera ogólne wskazówki. W wiadomości brak wskazanego crasha, błędu zrzutów lub innego defektu buildu. QA 14b i 20b na urządzeniu zaliczono dla buildu 2.
 
 1. **Nagraj build 1.0.0 (2) z TestFlight na fizycznym iPhonie z najnowszym publicznym iOS.** Sprawdź w ASC, czy zgłoszenie nadal ma przypisany build 2. Zacznij nagranie na ekranie początkowym iPhone’a, stuknij ikonę Pauseo i pokaż pierwszy start z onboardingiem. Najczytelniejsza będzie wersja EN. Pokaż Home → „I'm having a craving” → mikroakcja (opcjonalnie oddychanie) → pełna runda 2 min i zmiana kart → wynik → opcjonalny trigger → Home → „I've had a slip” → kontekst i akcja → Home → „Privacy and data” oraz opcja usunięcia lokalnych danych. Użyj przykładowych wyborów i włącz tryb skupienia na czas nagrania.
