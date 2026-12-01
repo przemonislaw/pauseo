@@ -15,6 +15,8 @@
 
 ## Stan na 30.11.2026 i plan (NADRZĘDNE)
 
+> **Aktualizacja 2026-12-02:** po odrzuceniu 2.1 (Information Needed) uzupełniono 6 punktów w wątku i w App Review Information → Notes (nagranie z iPhone 18 Pro, iOS 27.2) i ponownie zgłoszono build 2: **„Waiting for Review” od 02.12, 00:51 CET**. Nie pisać więcej w wątku. Brak zmiany statusu do 04.12 → developer.apple.com/contact → App Review → status, Submission ID `156e6a10-2945-426c-a904-467a4e5dcb86`.
+
 ### Gdzie jesteśmy
 
 - **Wersja 1.0.0 (2) ma status Rejected** od 30.11, 03:33 CET. Apple prosi o nagranie i informacje (Guideline 2.1). Procedura i gotowe Notes są w [planie premiery](Launch_Plan_v0.1.md#priorytet-wydania--app-review-21-30112026). Release: **Manual**, więc zatwierdzenie niczego nie publikuje.
