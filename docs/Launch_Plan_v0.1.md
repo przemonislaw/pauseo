@@ -90,7 +90,7 @@ e-mail + strona min. (do 28.11) ─┴→ External TF (~29.11) → rozmowy (01�
 
 ## D. Beta i rozmowy (29.11–10.12)
 
-- [ ] Grupa zewnętrzna + publiczny link TestFlight; Beta App Review [DO WERYFIKACJI: aktualny czas, zwykle ~1–2 dni].
+- [ ] Grupa zewnętrzna + publiczny link TestFlight; Beta App Review [DO WERYFIKACJI: aktualny czas, zwykle ~1–2 dni]. **02.12:** grupa `BetaPauseoGroup` i link utworzone, build 2 wysłany do Beta App Review; czekamy na zatwierdzenie.
 - [ ] Rekrutacja, realnie 15–30 osób, a nie 50–100 [SZACUNEK: bez widowni źródłem są tylko znajomi i znajomi znajomych]: osobiste wiadomości do palących lub wapujących znajomych, prośba „podeślij komuś, kto próbuje rzucić”, zapisy ze strony.
 - [ ] Grupy FB „rzucam palenie”: najpierw zgoda admina, potem jeden post od foundera jako twórcy, z prośbą o testerów, a nie o pobrania [DO WERYFIKACJI: regulaminy grup].
 - [ ] **5–10 rozmów (01–07.12)**, 15 min każda. Pytania:

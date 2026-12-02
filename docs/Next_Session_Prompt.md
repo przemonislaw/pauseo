@@ -38,7 +38,7 @@
 
 **2. Beta i testy (01–08.12)**
 
-- Gdy Beta App Review przejdzie: publiczny link TestFlight + rekrutacja 15–30 osób (szablony wiadomości: rozmowa 30.11; zasada: bez obietnic skuteczności).
+- **02.12:** grupa `BetaPauseoGroup`, build 2 wysłany do Beta App Review, publiczny link utworzony (adres poza repo; działa dopiero po zatwierdzeniu). Po zatwierdzeniu: wysłać wiadomości do 15–30 osób naraz (szablony DM, post FB, scenariusz rozmowy 15 min i szablon notatki: rozmowa 02.12; w rekrutacji nie używać słowa „craving”, bo pytanie 1 bada słownik). Termin raportu z bety (08.12 czy 12.12): decyzja foundera, rekomendacja 12.12.
 - 5–10 rozmów po 15 min, pytania 1–9 z sekcji D1. Po każdej notować 3 rzeczy: użył w prawdziwym cravingu? wrócił? jakim słowem nazywa tę chwilę?
 - **08.12: raport z bety** (okres, liczba osób, źródło) → decyzja o v1.1 według ścieżek z D1. Słowo użytkowników → ewentualna zmiana podtytułu lub słów kluczowych (Promotional Text można zmieniać bez review).
 - Błąd krytyczny z bety przed publikacją → build 3 (podbić `CURRENT_PROJECT_VERSION`, QA 15/17/20, podmiana buildu w wersji).
