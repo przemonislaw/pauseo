@@ -64,4 +64,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pauseo.app/en/what-to-do-when-you-want-to-smoke"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pauseo.app/co-robic-gdy-chce-sie-zapalic"/>
   </url>
+  <url>
+    <loc>https://pauseo.app/ile-trwa-glod-nikotynowy</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pauseo.app/ile-trwa-glod-nikotynowy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pauseo.app/en/how-long-do-nicotine-cravings-last"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pauseo.app/ile-trwa-glod-nikotynowy"/>
+  </url>
+  <url>
+    <loc>https://pauseo.app/en/how-long-do-nicotine-cravings-last</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pauseo.app/ile-trwa-glod-nikotynowy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pauseo.app/en/how-long-do-nicotine-cravings-last"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pauseo.app/ile-trwa-glod-nikotynowy"/>
+  </url>
 </urlset>

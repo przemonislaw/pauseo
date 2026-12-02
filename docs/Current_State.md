@@ -150,7 +150,8 @@ Not part of the app bundle. Lives in `web/` in this repo.
 - **Content pages:** `/co-robic-gdy-chce-sie-zapalic` and `/en/what-to-do-when-you-want-to-smoke` (7 steps, NHS/NCI/WHO sources, no doses or medication). Author line: "twórca Pauseo" (founder decision 2026-11-21).
 - **Decision 2026-11-22:** the "what happens in the body after quitting" section (WHO/NHS) stays on educational pages only, with sources. No health figures in the listing, ads or video.
 - **Search engines (2026-12-02):** Google Search Console domain property `pauseo.app` verified by DNS TXT (`google-site-verification`, keep the record; it sits next to the ImprovMX SPF TXT). `sitemap.xml` submitted: Success, 8 pages discovered. URL Inspection: `/`, `/en`, `/co-robic-gdy-chce-sie-zapalic`, `/en/what-to-do-when-you-want-to-smoke` all "URL is on Google" (indexed before any manual request; Breadcrumbs valid). Bing Webmaster Tools: site imported from GSC; sitemap to submit manually in Bing (import showed 0 sitemaps).
-- **Open:** backlinks, Smart App Banner and App Store link after launch, next content page (condition "first two content pages indexed" met on 2026-12-02).
+- **Third content page (2026-12-02):** `/ile-trwa-glod-nikotynowy` and `/en/how-long-do-nicotine-cravings-last` (founder's own first-person text, NHS/HSE/NCI sources, author "twórca Pauseo" without a name by founder decision). Linked from the 7-step pages and the home footers; in `sitemap.xml` and `llms.txt`.
+- **Open:** backlinks, Smart App Banner and App Store link after launch, "what to do after a slip" page after the third page is indexed. Founder idea (deferred): user stories on the site, conditions in `docs/Launch_Plan_v0.1.md` section F.
 
 ## Recommended next step
 
