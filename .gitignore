@@ -43,3 +43,8 @@ Carthage/Build/
 
 # Editor
 .idea/
+
+# content-kit: video files stay local
+marketing/**/*.mp4
+marketing/**/*.mov
+marketing/**/*.wav

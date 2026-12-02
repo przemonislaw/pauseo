@@ -46,7 +46,7 @@
 **3. Marketing (budżet 5–6 h/tydz., 1 kanał + 1 eksperyment naraz)**
 
 - **Kanał:** ASO (gotowe) + strona. **Eksperyment:** IG Reels ręcznie, twarz jako twórca (ADR-018), hook w 1 s, demo „co zrobić w 2 minuty, gdy chcesz zapalić”. Kryterium porzucenia: brak 1000 wyświetleń na post po 6 postach albo brak pobrań z Web Referrer w ASC.
-- Rezerwacja nazw kont (IG, TikTok, YT, FB). **Decyzja 02.12:** ten sam plik ręcznie na IG, TikTok i YT Shorts (IG główne), publikacja ręczna do bramki; pełny plan: `docs/Marketing_Plan_v0.1.md` (pipeline, kalendarz, pomiar, bramka automatyzacji, 3 rolki). Skill `content-kit` + `marketing/brief.md`: następny krok, test na rolce 1.
+- Rezerwacja nazw kont (IG, TikTok, YT, FB). **Decyzja 02.12:** ten sam plik ręcznie na IG, TikTok i YT Shorts (IG główne), publikacja ręczna do bramki; pełny plan: `docs/Marketing_Plan_v0.1.md` (pipeline, kalendarz, pomiar, bramka automatyzacji, 3 rolki). Skill `content-kit` gotowy (02.12) + `marketing/brief.md`, `marketing/reels/rolka-1/script.md`; następnie: instalacja ffmpeg/whisper (za zgodą), nagranie rolki 1 przez foundera, test end-to-end.
 - Plan na **15.12–15.01** (premiera to proces): 1–2 rolki/tydz. do 31.12, potem 3/tydz. w oknie 1–15.01; 1.01 zmiana Promotional Text na noworoczny (bez review).
 - PR (pierwszy do cięcia przy braku czasu): 10–20 mediów PL, temat „darmowa, prywatna aplikacja bez wstydu po wpadce”, wysyłka po publikacji.
 - Bez płatnych kampanii do bramki z Growth Brief (≥200 instalacji, mierzalna retencja, hook ≥25%).

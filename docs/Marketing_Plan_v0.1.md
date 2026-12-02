@@ -23,7 +23,9 @@
 - [ ] Rezerwacja nazw (10 min): IG, TikTok, YouTube, FB. Ta sama nazwa wszędzie [DO WERYFIKACJI: dostępność `pauseo.app` / `pauseoapp`]. Bio: jedno zdanie + `pauseo.app`.
 - [ ] IG: konto profesjonalne (twórca), żeby mieć statystyki. TikTok: konto osobiste lub twórcy. YouTube: kanał marki „Pauseo”.
 - [ ] Link w bio: `pauseo.app` (strona ma Smart App Banner po premierze). Linki App Store z `ct=` dopiero, gdy będzie provider token z ASC [DO WERYFIKACJI: generator kampanii w App Analytics].
-- [ ] Skill `content-kit` + `marketing/brief.md` dla Pauseo (Claude). Test end-to-end na rolce 1.
+- [x] Skill `content-kit` (globalny, `~/.claude/skills/content-kit/`: SKILL.md, szablon briefu, skrypty normalize/concat/captions/burn_captions/check_env) + `marketing/brief.md`, `marketing/log.md`, `marketing/reels/rolka-1/script.md` (2026-12-02). Pliki wideo w `.gitignore`.
+- [ ] Jednorazowo na Macu (za zgodą foundera): `brew install ffmpeg whisper-cpp` + model `ggml-medium.bin` (~1,5 GB, polecenie wypisuje `check_env.sh`). Uwaga: Homebrew jest w `/usr/local` (wersja Intel pod Rosettą na M1), więc transkrypcja będzie wolniejsza, ale wystarczy.
+- [ ] Test end-to-end na rolce 1 (nagranie foundera → montaż → napisy → opisy → kontrola claims).
 - [ ] Nagranie rolek 1–3 w jednej sesji (ok. 1 h): twarz + nagranie ekranu z TestFlight lub wersji z App Store.
 
 ## B. Pipeline jednej rolki (cel: ≤30 min pracy foundera)
