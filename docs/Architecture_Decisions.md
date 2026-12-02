@@ -610,6 +610,12 @@ The founder appears on camera as the **maker** of Pauseo (face + screen recordin
 - Format to test first: 15–30 s, hook in the first second, screen demo of the 2-minute flow.
 - Manual recording only; no automation until a format is proven (growth brief B6).
 
+## Update (2026-12-02)
+
+- **Personal story allowed.** The founder published their own reason for building Pauseo (stress, boredom, breaks from mental work) on `/ile-trwa-glod-nikotynowy`. That published version may be used in video. Still never "I quit thanks to this app" or any efficacy claim.
+- **Production help is not automation.** Recording and publishing stay manual until the gate in `docs/Marketing_Plan_v0.1.md` section E. Scripts, captions, editing and claims checks may be automated (content-kit).
+- **Publishing:** the same file goes manually to IG Reels, TikTok and YouTube Shorts; IG is the main account for comments and measurement. Still one experiment (one format), per growth brief B7.
+
 ---
 
 # Open questions

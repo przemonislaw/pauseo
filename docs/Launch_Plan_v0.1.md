@@ -153,7 +153,7 @@ Druga bramka decyzyjna: **31.01.2027**, po oknie noworocznym (ASC: pobrania komp
 
 - [ ] Eksperyment: 5 wideo foundera do 14.12, ręcznie (ADR-018): twarz jako twórca + nagranie ekranu, hook w 1. sekundzie, bez papierosa w kadrze. Aktywnie jedna platforma, rekomendacja: IG Reels [HIPOTEZA: grupa 25–45 w PL]. Ten sam plik można wrzucić też na TikToka, ale bez prowadzenia dwóch kanałów.
 - [ ] Realistyczne oczekiwania: konto od zera do premiery nie zbuduje zasięgu [SZACUNEK]. Cel eksperymentu to sprawdzić hooki i mieć gotowe materiały na szczyt 1–15.01.
-- [ ] Kill criteria (brief 6.1): po 10 wideo średnio <500 wyświetleń → zmiana formatu.
+- [ ] Kill criteria (zmiana 2026-12-02): po 6 wideo <1000 wyświetleń średnio na każdej platformie i 0 pobrań z Web Referrer → zmiana formatu. Szczegóły i kalendarz rolek: `docs/Marketing_Plan_v0.1.md`.
 - [ ] PR: lista 10–20 mediów (zdrowie, tech, lokalne) do 10.12; pitch 14–17.12 z datą premiery, temat „darmowa, prywatna aplikacja bez wstydu po wpadce, na postanowienia noworoczne”.
 - [ ] Dzień premiery: mail do listy, wiadomość do beta-testerów z prośbą o ocenę (prośba w aplikacji działa tylko po wyniku „Nie zapaliłem/am”).
 - [ ] Raport po 2 tygodniach według szablonu z briefu (9.3).

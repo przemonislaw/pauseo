@@ -46,7 +46,7 @@
 **3. Marketing (budżet 5–6 h/tydz., 1 kanał + 1 eksperyment naraz)**
 
 - **Kanał:** ASO (gotowe) + strona. **Eksperyment:** IG Reels ręcznie, twarz jako twórca (ADR-018), hook w 1 s, demo „co zrobić w 2 minuty, gdy chcesz zapalić”. Kryterium porzucenia: brak 1000 wyświetleń na post po 6 postach albo brak pobrań z Web Referrer w ASC.
-- Rezerwacja nazw kont (IG, TikTok, YT, FB), jedno konto aktywne.
+- Rezerwacja nazw kont (IG, TikTok, YT, FB). **Decyzja 02.12:** ten sam plik ręcznie na IG, TikTok i YT Shorts (IG główne), publikacja ręczna do bramki; pełny plan: `docs/Marketing_Plan_v0.1.md` (pipeline, kalendarz, pomiar, bramka automatyzacji, 3 rolki). Skill `content-kit` + `marketing/brief.md`: następny krok, test na rolce 1.
 - Plan na **15.12–15.01** (premiera to proces): 1–2 rolki/tydz. do 31.12, potem 3/tydz. w oknie 1–15.01; 1.01 zmiana Promotional Text na noworoczny (bez review).
 - PR (pierwszy do cięcia przy braku czasu): 10–20 mediów PL, temat „darmowa, prywatna aplikacja bez wstydu po wpadce”, wysyłka po publikacji.
 - Bez płatnych kampanii do bramki z Growth Brief (≥200 instalacji, mierzalna retencja, hook ≥25%).
@@ -100,7 +100,7 @@ Najpierw przeczytaj: `CLAUDE.md`, `docs/Current_State.md`, `docs/Launch_Plan_v0.
 5. **Zrzuty ekranu z TestFlight** (Home, karta w sekwencji, zakończenie z licznikiem, slip). Wstawić je na stronę zamiast makiet CSS i do listingu (6 zrzutów, każdy z jedną korzyścią, #1 = moment cravingu, bez nazw konkurencji).
 6. **Rekrutacja bety (15–30 osób) i 5–10 rozmów** (01–07.12): słownik („craving” czy „głód/ssanie/chęć zapalenia”), gdzie się zatrzymali, co z „Kończę na teraz”. Pytania są w `docs/Launch_Plan_v0.1.md`, sekcja D.
 7. **Listing PL i EN** (do 08.12 wg ADR-016, inaczej fallback PL-only): tytuł, podtytuł, słowa kluczowe, opis, promo text, copyright; audyt top 10 konkurencji w PL (wewnętrznie).
-8. **Konta social**: zarezerwować nazwy (IG, TikTok, YouTube, FB), jedno konto aktywne (rekomendacja: IG Reels), ręcznie, twarz jako twórca (ADR-018), bez automatyzacji.
+8. **Konta social**: zarezerwować nazwy (IG, TikTok, YouTube, FB), ~~jedno konto aktywne~~ (zmiana 02.12: IG + TikTok + YT Shorts tym samym plikiem, ręcznie; `docs/Marketing_Plan_v0.1.md`), twarz jako twórca (ADR-018, aktualizacja 02.12).
 9. **Higiena**: wyłączyć martwą Lambdę IG z WowCow (brief Q11).
 9b. **SEO (kod gotowy 2026-11-21, do zrobienia ręcznie po deployu):** (a) Google Search Console: dodać właściwość domeny `pauseo.app` (weryfikacja TXT w GoDaddy), wysłać `https://pauseo.app/sitemap.xml`, poprosić o indeksację `/`, `/en`, `/co-robic-gdy-chce-sie-zapalic` i `/en/what-to-do-when-you-want-to-smoke` (podstrony treściowe są na razie bez imienia autora, podpis „twórca Pauseo”, decyzja foundera 2026-11-21); (b) Bing Webmaster Tools (import z GSC), bo z Bingiem korzysta m.in. ChatGPT Search; (c) po deployu sprawdzić `https://pauseo.app/robots.txt`, `/sitemap.xml`, `/llms.txt`, test „Rich Results” dla FAQPage/MobileApplication; (d) po premierze: dodać `<meta name="apple-itunes-app" content="app-id=...">` (Smart App Banner), link do App Store w JSON-LD (`downloadUrl`) i w `llms.txt`, a w tekstach zamienić „w grudniu 2026” na „w App Store”; (e) linki zwrotne (to one budują widoczność w Google i cytowania AI): wpis w katalogach aplikacji/zdrowia, wzmianki w społecznościach i mediach PL, profile IG/YT z linkiem do pauseo.app; (f) ~~podstrony treściowe~~ zrobione 22.11; kolejne (np. „ile trwa głód nikotynowy”, „co robić po wpadce”) dopiero po sprawdzeniu w Search Console, czy pierwsze dwie się indeksują.
 
