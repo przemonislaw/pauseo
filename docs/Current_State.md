@@ -149,7 +149,8 @@ Not part of the app bundle. Lives in `web/` in this repo.
 - **SEO shipped:** canonical and hreflang (pl/en/x-default), OG/Twitter with `og-image.png`, JSON-LD (Organization, WebSite, MobileApplication, FAQPage; Article and BreadcrumbList on content pages), `robots.txt` (AI crawlers allowed), `sitemap.xml`, `llms.txt`, `vercel.json`.
 - **Content pages:** `/co-robic-gdy-chce-sie-zapalic` and `/en/what-to-do-when-you-want-to-smoke` (7 steps, NHS/NCI/WHO sources, no doses or medication). Author line: "twórca Pauseo" (founder decision 2026-11-21).
 - **Decision 2026-11-22:** the "what happens in the body after quitting" section (WHO/NHS) stays on educational pages only, with sources. No health figures in the listing, ads or video.
-- **Open:** Google Search Console and Bing Webmaster Tools (manual), backlinks, Smart App Banner and App Store link after launch.
+- **Search engines (2026-12-02):** Google Search Console domain property `pauseo.app` verified by DNS TXT (`google-site-verification`, keep the record; it sits next to the ImprovMX SPF TXT). `sitemap.xml` submitted: Success, 8 pages discovered. URL Inspection: `/`, `/en`, `/co-robic-gdy-chce-sie-zapalic`, `/en/what-to-do-when-you-want-to-smoke` all "URL is on Google" (indexed before any manual request; Breadcrumbs valid). Bing Webmaster Tools: site imported from GSC; sitemap to submit manually in Bing (import showed 0 sitemaps).
+- **Open:** backlinks, Smart App Banner and App Store link after launch, next content page (condition "first two content pages indexed" met on 2026-12-02).
 
 ## Recommended next step
 

@@ -53,7 +53,7 @@
 
 **4. SEO (strona pauseo.app)**
 
-- Teraz: Google Search Console (właściwość domeny, sitemap, prośba o indeksację 4 stron) i Bing Webmaster Tools (pkt 9b a–c).
+- ~~Teraz: Google Search Console i Bing Webmaster Tools~~ **zrobione 02.12:** GSC zweryfikowane TXT, sitemap Success (8 stron), `/`, `/en` i obie podstrony treściowe „URL is on Google”; Bing: import z GSC (sitemap dodać ręcznie w Bing). Warunek dla kolejnej podstrony spełniony.
 - Po publikacji: zmiany z ścieżki 1.
 - Po sprawdzeniu w GSC, że pierwsze 2 podstrony się indeksują: kolejna podstrona **„Ile trwa głód nikotynowy i co zrobić teraz”** (pytania z „Więcej pytań” w Google, źródło NHS; badanie, sekcja 3), potem „Co robić po wpadce”.
 - Linki zwrotne: katalogi aplikacji i zdrowia, profile social z linkiem do strony.

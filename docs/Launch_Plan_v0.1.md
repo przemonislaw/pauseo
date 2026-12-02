@@ -162,10 +162,10 @@ Druga bramka decyzyjna: **31.01.2027**, po oknie noworocznym (ASC: pobrania komp
 
 Zrobione: canonical i hreflang, OG, JSON-LD, FAQ, `robots.txt`, `sitemap.xml`, `llms.txt`, dwie podstrony treściowe (PL/EN), wszystko 200 na żywo.
 
-- [ ] **Google Search Console (ręcznie, ~15 min):** właściwość domeny `pauseo.app` (weryfikacja TXT w GoDaddy; po dodaniu sprawdzić na serwerze autorytatywnym), wysłać `https://pauseo.app/sitemap.xml`, poprosić o indeksację `/`, `/en`, `/co-robic-gdy-chce-sie-zapalic`, `/en/what-to-do-when-you-want-to-smoke`.
-- [ ] **Bing Webmaster Tools** (import z GSC; z Bingiem korzysta m.in. ChatGPT Search).
+- [x] **Google Search Console (ręcznie, ~15 min):** właściwość domeny `pauseo.app` (weryfikacja TXT w GoDaddy; po dodaniu sprawdzić na serwerze autorytatywnym), wysłać `https://pauseo.app/sitemap.xml`, poprosić o indeksację `/`, `/en`, `/co-robic-gdy-chce-sie-zapalic`, `/en/what-to-do-when-you-want-to-smoke`. **Zrobione 02.12:** weryfikacja TXT, sitemap Success (8 stron), wszystkie 4 adresy „URL is on Google”.
+- [x] **Bing Webmaster Tools** (import z GSC; z Bingiem korzysta m.in. ChatGPT Search). **Zrobione 02.12:** import `pauseo.app` z GSC; sitemap dodać w Bing ręcznie (import pokazał 0 map).
 - [ ] Test „Rich Results” dla FAQPage i MobileApplication.
-- [ ] Kolejne podstrony treściowe (np. „ile trwa głód nikotynowy”, „co robić po wpadce”) dopiero po sprawdzeniu w GSC, czy pierwsze dwie się indeksują. Metryka: indeksacja i wyświetlenia w GSC (kompletna dla Google). Kryterium stop: brak indeksacji po 4 tygodniach → przegląd treści.
+- [ ] Kolejne podstrony treściowe (np. „ile trwa głód nikotynowy”, „co robić po wpadce”) dopiero po sprawdzeniu w GSC, czy pierwsze dwie się indeksują. Metryka: indeksacja i wyświetlenia w GSC (kompletna dla Google). Kryterium stop: brak indeksacji po 4 tygodniach → przegląd treści. **02.12: warunek spełniony** (obie podstrony zaindeksowane); następna „Ile trwa głód nikotynowy i co zrobić teraz” po akceptacji szkicu przez foundera.
 - [ ] Po premierze: `<meta name="apple-itunes-app" content="app-id=...">`, `downloadUrl` w JSON-LD i link App Store w `llms.txt`; w tekstach „w grudniu 2026” → „w App Store”.
 - [ ] Linki zwrotne (budują widoczność w Google i cytowania AI): katalogi aplikacji i zdrowia, wzmianki w społecznościach i mediach PL, profile IG/YT z linkiem.
 - [ ] Autor podstron: dziś „twórca Pauseo”; imię i nazwisko dodać tylko decyzją foundera.
