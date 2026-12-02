@@ -90,7 +90,7 @@ e-mail + strona min. (do 28.11) ─┴→ External TF (~29.11) → rozmowy (01�
 
 ## D. Beta i rozmowy (29.11–10.12)
 
-- [ ] Grupa zewnętrzna + publiczny link TestFlight; Beta App Review [DO WERYFIKACJI: aktualny czas, zwykle ~1–2 dni]. **02.12:** grupa `BetaPauseoGroup` i link utworzone, build 2 wysłany do Beta App Review; czekamy na zatwierdzenie.
+- [ ] Grupa zewnętrzna + publiczny link TestFlight; Beta App Review [DO WERYFIKACJI: aktualny czas, zwykle ~1–2 dni]. **02.12:** grupa `BetaPauseoGroup` i link utworzone, build 2 wysłany do Beta App Review, status „Waiting for Review”. Raport z bety 12.12.
 - [ ] Rekrutacja, realnie 15–30 osób, a nie 50–100 [SZACUNEK: bez widowni źródłem są tylko znajomi i znajomi znajomych]: osobiste wiadomości do palących lub wapujących znajomych, prośba „podeślij komuś, kto próbuje rzucić”, zapisy ze strony.
 - [ ] Grupy FB „rzucam palenie”: najpierw zgoda admina, potem jeden post od foundera jako twórcy, z prośbą o testerów, a nie o pobrania [DO WERYFIKACJI: regulaminy grup].
 - [ ] **5–10 rozmów (01–07.12)**, 15 min każda. Pytania:
@@ -98,7 +98,7 @@ e-mail + strona min. (do 28.11) ─┴→ External TF (~29.11) → rozmowy (01�
   2. „Kiedy ostatnio to było i co wtedy zrobiłeś/aś?”
   3. Po pierwszym użyciu: „Gdzie się zatrzymałeś/aś?”, „Czy pytanie o to, co uruchomiło craving, pojawiło się za późno?”
   4. „Jak opisałbyś/opisałabyś Pauseo komuś w jednym zdaniu?” (gotowe copy do listingu)
-- [ ] Wynik do 08.12: słownik użytkownika → decyzja o słowach w podtytule, słowach kluczowych i screenshotach. Zmiany w aplikacji (np. „Mam craving teraz”) dopiero w v0.1.x, za zgodą foundera.
+- [ ] Wynik do 12.12 (przesunięte z 08.12, decyzja foundera 02.12): słownik użytkownika → decyzja o słowach w podtytule, słowach kluczowych i screenshotach. Zmiany w aplikacji (np. „Mam craving teraz”) dopiero w v0.1.x, za zgodą foundera.
 - [ ] Trigger po zmianie kolejności flow: pytać w rozmowach (ADR-014: bez analityki).
 
 ### D1. Cel bety: które ryzyko jest prawdziwe (dopisane 2026-11-30)
@@ -118,7 +118,7 @@ Dodatkowe pytania do rozmów (obok 1–4 wyżej):
 
 Pomiar (ADR-014, bez analityki): rozmowy + sesje testerów w ASC → TestFlight [DO WERYFIKACJI: jakie metryki testerów pokazuje ASC]. Raport podaje okres i liczbę osób.
 
-**Progi (przy 15–30 testerach, do 08.12):**
+**Progi (przy 15–30 testerach, do 12.12):**
 
 | Pytanie | Próg „OK” |
 |---|---|

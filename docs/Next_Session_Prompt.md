@@ -36,11 +36,11 @@
 | tego samego dnia | **Release** w ASC. Wiadomość do testerów i znajomych z prośbą o uczciwą ocenę (bez proszenia o 5★, bez nagród). | founder |
 | rekomendacja | Publikować wcześnie w grudniu: ranking ASO dojrzewa z opóźnieniem (lekcja WowCow), a szczyt popytu to 1–15.01. | — |
 
-**2. Beta i testy (01–08.12)**
+**2. Beta i testy (03–12.12; decyzja foundera 02.12: raport 12.12)**
 
-- **02.12:** grupa `BetaPauseoGroup`, build 2 wysłany do Beta App Review, publiczny link utworzony (adres poza repo; działa dopiero po zatwierdzeniu). Po zatwierdzeniu: wysłać wiadomości do 15–30 osób naraz (szablony DM, post FB, scenariusz rozmowy 15 min i szablon notatki: rozmowa 02.12; w rekrutacji nie używać słowa „craving”, bo pytanie 1 bada słownik). Termin raportu z bety (08.12 czy 12.12): decyzja foundera, rekomendacja 12.12.
+- **02.12:** grupa `BetaPauseoGroup`, build 2 wysłany do Beta App Review, publiczny link utworzony (adres poza repo; działa dopiero po zatwierdzeniu). Po zatwierdzeniu: wysłać wiadomości do 15–30 osób naraz (szablony DM, post FB, scenariusz rozmowy 15 min i szablon notatki: rozmowa 02.12; w rekrutacji nie używać słowa „craving”, bo pytanie 1 bada słownik). Build 2 w Beta App Review: „Waiting for Review” (02.12). Raport z bety: **12.12** (decyzja foundera 02.12, żeby testerzy mieli ~tydzień używania); rozmowy 08–11.12.
 - 5–10 rozmów po 15 min, pytania 1–9 z sekcji D1. Po każdej notować 3 rzeczy: użył w prawdziwym cravingu? wrócił? jakim słowem nazywa tę chwilę?
-- **08.12: raport z bety** (okres, liczba osób, źródło) → decyzja o v1.1 według ścieżek z D1. Słowo użytkowników → ewentualna zmiana podtytułu lub słów kluczowych (Promotional Text można zmieniać bez review).
+- **12.12: raport z bety** (okres, liczba osób, źródło) → decyzja o v1.1 według ścieżek z D1. Słowo użytkowników → ewentualna zmiana podtytułu lub słów kluczowych (Promotional Text można zmieniać bez review).
 - Błąd krytyczny z bety przed publikacją → build 3 (podbić `CURRENT_PROJECT_VERSION`, QA 15/17/20, podmiana buildu w wersji).
 
 **3. Marketing (budżet 5–6 h/tydz., 1 kanał + 1 eksperyment naraz)**
@@ -61,12 +61,12 @@
 **5. Kolejne iteracje (bez zgody foundera nic nie wchodzi)**
 
 - **v1.0.1 (kandydaci):** poprawki z bety; „Kończę na teraz” na zaproszeniu nie zapisuje wyniku (obserwacja z 21.11).
-- **v1.1 (wybór po 08.12 wg D1):** brak sięgania po aplikację → widżet na ekranie blokady / Action Button; nie wracają → wartość pierwszej sesji (karty, ekran końcowy); pytają o wzorce → lokalne podsumowanie wyzwalaczy. Budować nowym Xcode (ostrzeżenie 90725).
+- **v1.1 (wybór po 12.12 wg D1):** brak sięgania po aplikację → widżet na ekranie blokady / Action Button; nie wracają → wartość pierwszej sesji (karty, ekran końcowy); pytają o wzorce → lokalne podsumowanie wyzwalaczy. Budować nowym Xcode (ostrzeżenie 90725).
 - **Bramka 31.01.2027:** ASC (pobrania kompletne, sesje opt-in), rozmowy, decyzja o v1.1 i dalszym kierunku.
 
 ### Kalendarz w skrócie
 
-02.12: build 2 ponownie w review (04.12: sprawdzić status) · po zatwierdzeniu: strona + release · 01–07.12 beta i rozmowy · 06.12 zamrożenie UI · 08.12 raport z bety · 15.12–15.01 plan treści · 01.01 noworoczny Promotional Text · 31.01 bramka decyzyjna.
+02.12: build 2 ponownie w review (04.12: sprawdzić status) · po zatwierdzeniu: strona + release · po zatwierdzeniu bety: rekrutacja · 08–11.12 rozmowy · 06.12 zamrożenie UI · 12.12 raport z bety · 15.12–15.01 plan treści · 01.01 noworoczny Promotional Text · 31.01 bramka decyzyjna.
 
 
 ---
