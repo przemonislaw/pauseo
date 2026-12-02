@@ -8,7 +8,7 @@
 
 1. Przeczytaj: `CLAUDE.md`, ten plik (sekcja „Stan na 30.11 i plan”), `docs/Current_State.md` (Release readiness), `docs/AppStore_Listing_v1.0.md`, `docs/Launch_Plan_v0.1.md` sekcja D1, `docs/Research_Potrzeb_2026-11.md`. `git log -15`, `git status`.
 2. Ustal z founderem wynik review i idź właściwą ścieżką:
-   - **Zatwierdzone („Ready for Distribution”):** przygotuj zmiany na stronie (`web/`): „w App Store” zamiast „w grudniu 2026” (PL i EN, wszystkie strony), Smart App Banner `<meta name="apple-itunes-app" content="app-id=6834943400">`, `downloadUrl` w JSON-LD `MobileApplication`, link do App Store w `llms.txt`. Link: `https://apps.apple.com/app/id6834943400` [DO WERYFIKACJI: działa dopiero po publikacji]. Plan → zgoda → zmiany → `git diff` → commit → push → weryfikacja na żywo (`curl`). Dopiero potem founder klika Release. Potem tekst wiadomości do testerów z prośbą o uczciwą ocenę (bez proszenia o 5★, bez nagród).
+   - **Zatwierdzone („Ready for Distribution”):** zmiany na stronie są **gotowe na gałęzi `release-web`** (commit `9eedfda`, 02.12): CTA „Pobierz z App Store” zamiast „Chcę testować”, FAQ „Gdzie pobrać Pauseo”, Smart App Banner na wszystkich 10 stronach, `downloadUrl`/`installUrl` w JSON-LD, link w `llms.txt`. **Kolejność (zmiana 02.12):** founder klika Release → Claude sprawdza `curl -L https://apps.apple.com/app/id6834943400` aż do 200 (przed publikacją 404, propagacja do kilku godzin) → `git merge release-web` na `main` (najpierw `git diff main...release-web`) → push → weryfikacja `curl` na żywo. Wcześniejszy merge dałby 404 na przyciskach. Potem wiadomość do testerów z prośbą o uczciwą ocenę (bez proszenia o 5★, bez nagród).
    - **Odrzucone:** przeczytaj treść od Apple (wklei founder), wskaż guideline, zaproponuj odpowiedź w Resolution Center albo najmniejszą poprawkę. Poprawka w kodzie = build 3 (`CURRENT_PROJECT_VERSION` +1 w `project.yml` i pbxproj, QA 15/17/20) i tylko w zakresie wskazanym przez Apple.
    - **Wciąż czeka:** nie ruszaj aplikacji; pracuj nad ścieżkami 2–4 (beta, marketing, SEO).
 3. Zasady: odpowiadaj po polsku; nie commituj `Pauseo/Localizable.xcstrings`; przed każdym commitem `git diff` (edytor potrafi nadpisać plik starą wersją); bez nowych funkcji bez zgody foundera; claims policy (bez obietnic skuteczności, liczb zdrowotnych w marketingu, nazw konkurencji).
@@ -32,8 +32,8 @@
 | Kiedy | Co | Kto |
 |---|---|---|
 | od 02.12 | Czekać na wynik review buildu 2 (nagranie, Notes i ponowne zgłoszenie **zrobione 02.12**). Brak zmiany statusu do 04.12 → kontakt z App Review. Nowe pytanie lub odrzucenie → founder wkleja treść. | founder → Claude |
-| po „Ready for Distribution” | Strona przed publikacją (pkt 9b-d): „w App Store” zamiast „w grudniu 2026”, `<meta name="apple-itunes-app" content="app-id=6834943400">`, link do sklepu w JSON-LD (`downloadUrl`) i w `llms.txt`. Deploy i weryfikacja `curl`. | Claude (kod), founder (OK) |
-| tego samego dnia | **Release** w ASC. Wiadomość do testerów i znajomych z prośbą o uczciwą ocenę (bez proszenia o 5★, bez nagród). | founder |
+| po „Ready for Distribution” | Release w ASC → link App Store zwraca 200 → merge gałęzi `release-web` (gotowa 02.12) → weryfikacja `curl`. Nie mergować przed publikacją (404 na przyciskach). | founder (Release), Claude (merge, weryfikacja) |
+| po merge strony | Wiadomość do testerów i znajomych z prośbą o uczciwą ocenę (bez proszenia o 5★, bez nagród). | founder |
 | rekomendacja | Publikować wcześnie w grudniu: ranking ASO dojrzewa z opóźnieniem (lekcja WowCow), a szczyt popytu to 1–15.01. | — |
 
 **2. Beta i testy (03–12.12; decyzja foundera 02.12: raport 12.12)**
