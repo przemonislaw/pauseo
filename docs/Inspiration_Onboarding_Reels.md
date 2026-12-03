@@ -1,6 +1,6 @@
 # Inspiracje: rolki i film o onboardingu, konwersji i wzroście → co bierzemy do Pauseo
 
-> **Data:** 2026-11-20 (rolki 1–3), 2026-11-25 (film 4) · **Status:** materiał inspiracyjny, nie zatwierdzony zakres. Zmiany w kodzie wymagają pozycji w `docs/Backlog_v0.1.md` albo zgody foundera.
+> **Data:** 2026-11-20 (rolki 1–3), 2026-11-25 (film 4), 2026-12-03 (rolka 5) · **Status:** materiał inspiracyjny, nie zatwierdzony zakres. Zmiany w kodzie wymagają pozycji w `docs/Backlog_v0.1.md` albo zgody foundera.
 > **Źródło:** rolki 1–2: dokument „Onboarding – transkrypcje 2 rolek (inspiracje dla Pauseo)”: https://claude.ai/artifact/SpXG9h5oBeYCcwGQih7sEF (pełne transkrypcje EN/PL i opis ekranów). Rolka 3: transkrypcja w sekcji 6 tego pliku. Film 4 („Waterllama → Steppybara”): analiza, klatki i transkrypcja w sekcji 7.
 > **Pierwszeństwo:** kanon produktu (`CLAUDE.md`, `docs/UX_Principles.md`, `docs/Privacy_Safety.md`, ADR-007, ADR-014, ADR-015) wygrywa z taktykami z rolek.
 
@@ -12,6 +12,7 @@
 | **2 — @app.launchpad, „Comment FLOW”** | Większość użytkowników zobaczy tylko onboarding, więc każdy ekran musi coś dać. | 4 zasady: pierwszy ekran sprzedaje efekt, daj zanim poprosisz, każde pytanie musi coś zmieniać, paywall po pierwszym sukcesie. Ćwiczenie: zrzut każdego ekranu i dopisek „co użytkownik dostał?”. Fragment o Buildercult.ai to reklama płatnego kursu, pomijamy. |
 | **3 — @edward.builds, „simplify your conversion pages”** | Na ekranach konwersji (rejestracja, paywall) wygrywa wersja prostsza i konkretniejsza, nie „ładna” ani „urocza”. | Pokazane testy A/B: Ring (prosty ekran rejestracji wygrał z ładnym), Audible („1 miesiąc” zamiast „30 dni”), Headway (konkretne „#1 most downloaded book summary app” zamiast „Let's start your fun and easy growth!”), „Premium” vs „Boss up, go premium” (wygrało „Premium”). Zasada: każdy ekran mówi prosto, co to jest i co użytkownik na tym zyska [HIPOTEZA: autor nie podaje liczb, próby ani źródeł testów, tylko „won by far”]. |
 | **4 — film „Waterllama → Steppybara” (4:55, konto buildercult)** | Aplikacja z prostą funkcją wygrywa postacią, którą się zbiera, i zachętą do udostępniania. Autor kopiuje to z apki do wody na apkę do kroków. | Trzy decyzje: postęp jest postacią, codziennie nowe zwierzę, paywall sprzedaje kolekcję. Marketing: mali twórcy na TikToku, listy „best apps”, karta do udostępnienia. Na końcu reklama Buildercult AI. **Dla Pauseo większość mechanik odpada** (kolekcja, seria dni, paywall), ale zostają: ramka „trzy decyzje”, zasada „rusza się tylko w odpowiedzi na działanie użytkownika”, miękkie domknięcie sukcesu i droga do udostępnienia karty wsparcia. Szczegóły: sekcja 7. |
+| **5 — @ayoships, katalogi alternatyw (37 s)** | Obecność w katalogach może ułatwiać znalezienie aplikacji osobom i asystentom porównującym znane produkty. | Przykład Notion → AppFlowy; AlternativeTo i SaaSHub jako dwa kanały do przetestowania po premierze. Wpływ na rekomendacje AI i pobrania jest hipotezą. Szczegóły: sekcja 8. |
 
 ## 2. Audyt obecnego onboardingu Pauseo (ćwiczenie z rolki 2)
 
@@ -273,3 +274,29 @@ Transkrypcja automatyczna (Whisper small), poprawiona według napisów i ekranó
 - **3:57** Są też malutkie konta prawie bez obserwujących, które otwierają tak samo: „Pobierz Waterllama”, a potem hook „glow up” albo „energia”. „Lama robi się smutna, jeśli nie skończę.” To wygląda jak program UGC, ale prawdziwy zasięg dają listy „najlepszych apek” od twórców. Jedna ma 780 tys. wyświetleń. Nawet konkurenci używają jej nazwy w swoich hookach.
 - **4:19** Więc playbook jest prosty. Zrób z postępu postać. Daj ludziom coś nowego do zbierania. Sprzedaj kolekcję planem lifetime. Zalej TikToka małymi twórcami. I ułatw udostępnianie. Wszystko to zrobisz w Buildercult AI od pierwszego dnia.
 - **4:29** Dodałem Steppybarę jako swoją apkę. Zrobił filmy UGC z reakcjami, które kończą się biegnącą Steppybarą, karuzele z nią na każdym slajdzie i epicki film promocyjny, gotowy do publikacji. A jeśli wolisz pominąć promptowanie i poprawki, Buildercult buduje też apkę: wybierasz wygląd, a on projektuje postać i apkę wokół niej. Chcesz całość? Napisz w komentarzu „Steppy”, a wyślę ci pełny dokument z budową: każdy prompt, każdy krok i linki.
+
+## 8. Rolka 5: katalogi aplikacji jako kanał odkrywania (@ayoships, 37 s)
+
+**Źródło:** [Instagram, @ayoships](https://www.instagram.com/reel/DdYdT_gR142/) · odczyt 2026-12-03. Poniżej parafraza z odczytanych napisów i plansz, nie pełna transkrypcja.
+
+| Czas | Co mówi lub pokazuje autor |
+|---|---|
+| 0:00–0:11 | Autor przedstawia katalogi jako sposób na odkrywanie nowych aplikacji i wiąże go z pytaniami o rekomendacje zadawanymi ChatGPT i Claude. |
+| 0:11–0:24 | Na przykładzie Notion i AppFlowy pokazuje, jak porównywarka może połączyć mniej znaną aplikację z produktem, którego nazwy ludzie już szukają. |
+| 0:24–0:29 | Wymienia AlternativeTo i SaaSHub jako miejsca przyjmujące bezpłatne zgłoszenia. |
+| 0:29–0:37 | Pokazuje repozytorium `awesome-submitlist` i sugeruje wykorzystanie asystenta AI do wyszukania katalogów i przygotowania zgłoszeń. |
+
+Krótki fragment napisów ok. 0:25: “is sites like AlternativeTo”. Nazwy AlternativeTo i SaaSHub są też widoczne na planszy.
+
+**Co bierzemy:** dwa trafne wpisy po premierze zamiast masowych zgłoszeń. Rolka nie pokazuje danych o przyroście pobrań ani o tym, że wpis spowodował rekomendację przez model. Katalog jest miejscem dotarcia do osób porównujących aplikacje, nie gwarancją udziału w odpowiedziach AI.
+
+1. **Najpierw działające pobieranie.** Potwierdzić, że publiczna karta działa na polskim koncie App Store i że przycisk na `pauseo.app` prowadzi do aplikacji. Stan 2026-12-03: Apple zakończyło review, polska karta nie wyświetla produktu, a strona kieruje do testów. W `release-web` jest już przygotowane CTA; stosujemy sekwencję z planu premiery.
+2. **AlternativeTo jako pierwszy test.** Po uruchomieniu pobierania dodać darmową aplikację na iOS i powiązać ją tylko z rzeczywiście porównywalnymi narzędziami, np. z [QuitSmokeSchedule i innymi alternatywami](https://alternativeto.net/software/quitsmokeschedule/). Wpis powinien wyjaśnić różnicę funkcjonalną (pomoc w chwili ochoty, bez serii dni), nie orzekać, że Pauseo jest skuteczniejsze. [Zasady dodawania aplikacji](https://alternativeto.net/faq/).
+3. **SaaSHub jako drugi test.** Są już aplikacje z tej kategorii, np. [Smokoff](https://www.saashub.com/smokoff-app) i [Smoke Free](https://www.saashub.com/smoke-free). SaaSHub nie przyjmuje produktów przed premierą; przygotować angielskie copy i dwa zrzuty bez danych użytkownika, a zgłoszenie przekazać founderowi do ręcznego wysłania. [Zasady zgłoszeń](https://www.saashub.com/services/submit). [Awesome Submitlist](https://github.com/alvinunreal/awesome-submitlist) potraktować później jako listę do selekcji, nie listę do masowej wysyłki.
+4. **Sprawdzenie po dwóch tygodniach od publikacji wpisów.** Zanotować status wpisów, wejścia z katalogów, jeśli są widoczne w dostępnych danych, i sprawdzić, czy wpis pojawia się w cytowanych źródłach na kilku naturalnych zapytaniach PL/EN. Nie przypisywać instalacji katalogom, jeśli nie ma wiarygodnej atrybucji. Bez dodawania SDK do aplikacji.
+
+**Gotowy opis do katalogów (EN, po premierze)**
+
+> Pauseo is a free iPhone app for people who are quitting or cutting back on smoking or vaping. When a craving hits, tap once for a small action and two minutes of guidance. If you smoke or vape anyway, nothing resets. No account or ads. Your data stays on your phone. Available in English and Polish.
+
+**Materiały do wpisu:** ikona, zrzut ekranu startowego i zrzut z aktywnej sekwencji. Na start wystarczy jeden bezpłatny kanał i porównanie wyniku; bez płatnej promocji, fikcyjnych głosów ani obietnic zdrowotnych. Nic nie zostało zgłoszone.
