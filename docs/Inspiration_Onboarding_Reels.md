@@ -277,7 +277,7 @@ Transkrypcja automatyczna (Whisper small), poprawiona według napisów i ekranó
 
 ## 8. Rolka 5: katalogi aplikacji jako kanał odkrywania (@ayoships, 37 s)
 
-**Źródło:** [Instagram, @ayoships](https://www.instagram.com/reel/DdYdT_gR142/) · odczyt 2026-12-03. Poniżej parafraza z odczytanych napisów i plansz, nie pełna transkrypcja.
+**Źródło:** [Instagram, @ayoships](https://www.instagram.com/reel/DdYdT_gR142/) · odczyt 2026-12-03. Tabela poniżej to parafraza z napisów i plansz. Pełna transkrypcja z nagrania ekranu (EN i PL) jest na końcu tej sekcji.
 
 | Czas | Co mówi lub pokazuje autor |
 |---|---|
@@ -300,3 +300,33 @@ Krótki fragment napisów ok. 0:25: “is sites like AlternativeTo”. Nazwy Alt
 > Pauseo is a free iPhone app for people who are quitting or cutting back on smoking or vaping. When a craving hits, tap once for a small action and two minutes of guidance. If you smoke or vape anyway, nothing resets. No account or ads. Your data stays on your phone. Available in English and Polish.
 
 **Materiały do wpisu:** ikona, zrzut ekranu startowego i zrzut z aktywnej sekwencji. Na start wystarczy jeden bezpłatny kanał i porównanie wyniku; bez płatnej promocji, fikcyjnych głosów ani obietnic zdrowotnych. Nic nie zostało zgłoszone.
+
+### Transkrypcja rolki 5 (nagranie ekranu, 39 s)
+
+Nagłówek rolki na ekranie: „Things I set up for every app launch to get free downloads, part 5”. Transkrypcja automatyczna (Whisper small), poprawiona według napisów i plansz w nagraniu: „ChatGPT” i „Claude” (model usłyszał „clod”), „AlternativeTo”, „SaaSHub”, „AI leans on” (model usłyszał „ai lanes on”). Nagranie kończy się powtórzeniem pierwszego zdania, bo rolka zapętla się; pominąłem je. Czasy dotyczą tego nagrania.
+
+**Oryginał (EN)**
+
+- **0:00** So this new trick amongst app developers is getting them free users.
+- **0:03** See, every day millions of people search for products using AIs like ChatGPT or Claude, and developers have actually figured out a way to get their app to show up in those answers.
+- **0:11** See, AI leans on established sources, and those sources are full of information from the biggest apps already.
+- **0:16** But some of these sources are comparison sites that let you add your app as an alternative to one of the apps they already cover.
+- **0:21** Now AI can find your app next to a name it already knows, with a reason to recommend it.
+- **0:25** And the best part is sites like AlternativeTo and SaaSHub let you submit these listings for free.
+- **0:29** There is this list here that has hundreds of sites for you to submit your product, including comparison sites.
+- **0:33** So you can send this video to your AI, have it do the proper research, and then submit your app for you.
+
+**Tłumaczenie (PL)**
+
+- **0:00** Ten nowy trik wśród twórców aplikacji daje im darmowych użytkowników.
+- **0:03** Codziennie miliony ludzi szukają produktów, pytając AI, takie jak ChatGPT czy Claude, a twórcy znaleźli sposób, żeby ich aplikacja pojawiała się w tych odpowiedziach.
+- **0:11** AI opiera się na ugruntowanych źródłach, a te źródła są już pełne informacji o największych aplikacjach.
+- **0:16** Niektóre z nich to porównywarki, w których możesz dodać swoją aplikację jako alternatywę dla jednej z aplikacji, które już opisują.
+- **0:21** Dzięki temu AI może znaleźć twoją aplikację obok nazwy, którą już zna, z powodem, żeby ją polecić.
+- **0:25** Najlepsze jest to, że serwisy takie jak AlternativeTo i SaaSHub pozwalają zgłaszać takie wpisy za darmo.
+- **0:29** Jest też lista, na której są setki serwisów do zgłoszenia produktu, w tym porównywarki.
+- **0:33** Możesz więc wysłać ten film swojemu AI, niech zrobi porządny research, a potem zgłosi za ciebie twoją aplikację.
+
+**Co widać na ekranie:** postać autora mówiącą do kamery, logo ChatGPT i Claude (ok. 0:06–0:10), kartę Notion z tagami „Freemium” i „Proprietary” (ok. 0:12–0:17), listę „The Best Notion Alternatives” z wpisem AppFlowy (ok. 0:18–0:26), logo AlternativeTo i SaaSHub z przyciskiem „Submit Product” (ok. 0:27–0:29) oraz repozytorium GitHub `awesome-submitlist` z opisem: „Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.” (od ok. 0:30). Czasy z podglądu co 3 s, więc przybliżone.
+
+**Uwaga:** twierdzenie, że wpis w porównywarce sprawia, że modele AI polecają aplikację, nie jest w rolce poparte żadnymi danymi. Traktujemy je jako hipotezę do sprawdzenia po premierze, zgodnie z punktem 4 powyżej.
