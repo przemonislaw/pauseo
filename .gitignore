@@ -48,3 +48,6 @@ Carthage/Build/
 marketing/**/*.mp4
 marketing/**/*.mov
 marketing/**/*.wav
+
+# Claude Code local settings
+.claude/settings.local.json

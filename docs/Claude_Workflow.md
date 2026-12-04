@@ -101,3 +101,35 @@ Prohibited without explicit request:
 - monetization, paywall, in-app purchase,
 - medication or NRT guidance,
 - remote push notification infrastructure.
+## Founder working preferences (mirrored from local Claude memory, 2026-12-05)
+
+Cloud sessions (Claude Code on the web / iPhone) do not see the local memory on the founder's Mac, so the rules that matter live here.
+
+- **Language:** Polish by default.
+- **Flow:** plan → founder approval → changes → `git diff` → commit → push. No files before approval for new scope. Do not ask for permission to edit files, commit or push once a change is approved: the founder is the only developer.
+- **Always `git diff` before committing:** the editor has overwritten files with stale buffers before.
+- **Never commit `Pauseo/Localizable.xcstrings` noise** ("stale" markers, empty `%@` entries). Never press "Remove stale" in Xcode.
+- **Verify, don't trust "done":** DNS on the authoritative server (`dig ... @ns19.domaincontrol.com`), site with `scripts/check_web.sh` (add `--release` after launch), live `curl` after every deploy.
+- **Manual steps:** the founder does ASC, GoDaddy, Google/Bing consoles and social accounts. Give exact click paths, ask for a screenshot, then verify independently.
+- **Founder's voice:** public copy (site pages, posts, reels) is written in the founder's own words. Claude fixes only facts against sources, safety and no-shame wording, typos; proposes changes as a table (their text → fix → why). Never invent personal experience; leave `[TWOJE]`.
+- **Decisions:** short founder answers ("tak", "zostaje", "daj drugie") are decisions; record them in docs with date and conditions.
+- **Handoff:** when a thread gets long, update `docs/Next_Session_Prompt.md` and start a new session.
+
+## Lessons from "Use AI like Karpathy" (2026-12-05)
+
+Source: a YouTube summary of Karpathy's posts (secondary, unverified numbers). What we adopt:
+
+1. **One task per session, short starting prompt.** Long threads lose rules ("context rot"). `docs/Next_Session_Prompt.md` holds only the current state and plan; history moves to `docs/archive/`.
+2. **Short prompts inside the project, structured prompts on cold start.** In this repo the context is in `CLAUDE.md` and `docs/`, so "zrób punkt 1" is enough. The `strategic` skill is for new projects, claude.ai without files, or big decisions. Test it once with and without on the same task; keep it only if it helps.
+3. **Pass/fail tests beat "double-check".** Site: `scripts/check_web.sh` before and after every web merge. Video: content-kit renders a short test clip before real footage. App: QA checklist on device.
+4. **Corrections become rules.** When something goes wrong, add one line here, to `CLAUDE.md` or to the relevant skill, not only to the chat.
+5. **Skills from our own work, kept small.** `strategic` (prompt upgrade) and `content-kit` (video pipeline) come from repeated tasks; edit them after each mistake.
+6. **Automation only for operations, not audience (yet).** Publishing stays manual until the gate in `docs/Marketing_Plan_v0.1.md` E. A weekly health check (site, App Store link, sitemap) is a fair candidate after launch.
+7. **The moat is data and taste, not code.** Beta conversations, users' own words, the founder's voice and the privacy stance matter more than new features.
+
+## Working from iPhone (cloud sessions)
+
+- Use Claude Code on the web (claude.ai/code, also in the Claude iOS app) with the GitHub repo `pauseo`. Start each session by pasting `docs/Next_Session_Prompt.md`.
+- Works from a cloud session: docs, website (`web/`, Vercel deploys from `main`), marketing texts and scripts, `scripts/check_web.sh`, merges such as `release-web`.
+- Does not work from a cloud session: building, signing or uploading the iOS app (needs Xcode on the Mac), local memory, local video files on the Mac. App changes wait for the Mac.
+- Project skills are in `.claude/skills/` in this repo so cloud sessions can use them.
