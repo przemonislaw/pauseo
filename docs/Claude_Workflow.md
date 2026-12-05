@@ -132,4 +132,5 @@ Source: a YouTube summary of Karpathy's posts (secondary, unverified numbers). W
 - Use Claude Code on the web (claude.ai/code, also in the Claude iOS app) with the GitHub repo `pauseo`. Start each session by pasting `docs/Next_Session_Prompt.md`.
 - Works from a cloud session: docs, website (`web/`, Vercel deploys from `main`), marketing texts and scripts, `scripts/check_web.sh`, merges such as `release-web`.
 - Does not work from a cloud session: building, signing or uploading the iOS app (needs Xcode on the Mac), local memory, local video files on the Mac. App changes wait for the Mac.
+- Cloud environment: use **`pauseo`** (created 2026-12-04; allows `pauseo.app`, `www.pauseo.app`, `apps.apple.com` plus package registries). `Default` blocks those hosts (proxy 403), so site checks and the App Store link check fail there.
 - Project skills are in `.claude/skills/` in this repo so cloud sessions can use them.

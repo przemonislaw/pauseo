@@ -18,6 +18,7 @@ Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `do
 
 ## Procedura Release (07.12, z iPhone'a)
 
+0. Sesja w chmurze w środowisku **`pauseo`** (dopuszcza `pauseo.app`, `www.pauseo.app`, `apps.apple.com`). W środowisku `Default` curl i `check_web.sh` dostają 403 z proxy.
 1. Founder: App Store Connect → Pauseo → iOS App 1.0.0 → **Release This Version** (Safari w trybie „wersja na komputer” [DO WERYFIKACJI: czy aplikacja App Store Connect na iPhone'a ma ten przycisk]).
 2. Claude: co ok. 15 min `curl -s -o /dev/null -L -w '%{http_code}' https://apps.apple.com/app/id6834943400` aż do **200** (zwykle do kilku godzin).
 3. Claude: `git diff main...release-web` → `git merge release-web` → push na `main` (Vercel wdraża) → `scripts/check_web.sh --release` musi przejść → wpis w `docs/Current_State.md`.
