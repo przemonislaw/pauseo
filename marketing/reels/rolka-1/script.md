@@ -6,7 +6,7 @@ Długość 18–22 s · pion 9:16 · język PL · status: scenariusz do nagrania
 |---|---|---|
 | 0–1 s | twarz, zbliżenie, patrzysz w obiektyw | „Chce Ci się zapalić? To potrwa kilka minut.” |
 | 1–4 s | twarz | „Nie musisz teraz decydować o całym dniu. Tylko o tych minutach.” |
-| 4–16 s | ekran: „Mam craving teraz” → mała akcja → koło 2 minut (przyspieszone ok. 8×) | napis: „jedno dotknięcie · jedna mała akcja · 2 minuty” |
+| 4–16 s | ekran: „Mam craving teraz” → mała akcja → koło 2 minut (w CapCut: Prędkość ok. 8×) | napis: „jedno dotknięcie · jedna mała akcja · 2 minuty” |
 | 16–20 s | ekran końcowy z ✓ (albo twarz) | „Pauseo. Za darmo, bez konta.” · napis: „link w bio” |
 
 Słowa mów po swojemu, sens zostaje. Nie mów „rzucisz”, „działa”, „skuteczne”.
@@ -21,8 +21,16 @@ Słowa mów po swojemu, sens zostaje. Nie mów „rzucisz”, „działa”, „
 **B. Ekran** (`ekran.mov`)
 - iPhone: Centrum sterowania → Nagrywanie ekranu. Tryb Skupienia włączony (bez powiadomień).
 - Pauseo w wersji PL: Home → „Mam craving teraz” → „Pomóż mi teraz” → wybierz małą akcję → „Zostań ze mną” (zaproszenie do 2 minut) → poczekaj, aż koło się zapełni (pełne 2 min, przyspieszymy) → wynik „Nie zapaliłem/am” → ekran końcowy z ✓.
+- Nie klikaj „Kończę na teraz” (nie zapisuje wyniku, poprawka w v1.0.1). Nie wchodź na ekran podsumowania (tekst roboczy „Placeholder”). Pytanie „Co uruchomiło craving?”: wybierz cokolwiek, wytniemy.
+- Wersja z TestFlight wystarczy (ten sam build co w App Store).
 
-**C. Pliki** → `~/Downloads/pauseo-rolka1/` (twarz.mov, ekran.mov). Wideo nie trafia do repo.
+**C. Pliki** → Zdjęcia na iPhonie, album „Pauseo rolka 1” (twarz, ekran). Wideo nie trafia do repo.
+
+**D. Montaż (13–14.12, CapCut na iPhonie, bez Maca)**
+- Cięcia: twarz 0–4 s → ekran → końcówka.
+- Fragment z kołem: Prędkość ok. 8×.
+- Napisy automatyczne PL, potem Claude poprawia je według scenariusza i robi kontrolę claims.
+- Montaż przez `content-kit` (ffmpeg) dopiero po powrocie do Maca.
 
 ## Opisy (szkic, finał po montażu)
 
