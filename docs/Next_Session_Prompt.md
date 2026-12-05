@@ -1,7 +1,7 @@
 # Next session prompt (wklej na start nowej sesji)
 
 > Wersja 2026-12-05. Tylko stan bieżący i plan. Historia: `docs/archive/Next_Session_Prompt_2026-12-05.md`.
-> Do ~19.12 founder pracuje **tylko z iPhone'a** (Claude Code w chmurze, repo `pauseo` z GitHuba). Mac z Xcode niedostępny.
+> Do 07.12 founder pracuje **tylko z iPhone'a** (Claude Code w chmurze, repo `pauseo` z GitHuba). Mac z Xcode wraca ok. 07.12 (korekta foundera 05.12; wcześniej zapisane ~19.12).
 
 ---
 
@@ -35,13 +35,13 @@ Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `do
 | śr 09.12 | SaaSHub (ręcznie); nagranie rolki 1 telefonem | scenariusze rolek 2–3 w głosie foundera; opisy IG/TikTok/YT; kontrola claims |
 | 08–11.12 | 5–10 rozmów po 15 min, notatka po każdej (bez nazwisk) | — |
 | sob 12.12 | wkleić zbiorcze notatki | **raport z bety** → decyzja o v1.1 według `docs/Launch_Plan_v0.1.md` D1 |
-| 13–14.12 | montaż rolki 1 w CapCut na iPhonie (automatyczne napisy) | poprawić napisy według scenariusza, kontrola claims |
+| 13–14.12 | akceptacja montażu rolki 1 | montaż przez `content-kit` na Macu (zapasowo CapCut na iPhonie), napisy według scenariusza, kontrola claims |
 | pon 14.12 | pierwszy przegląd metryk (15 min) | podsumowanie tygodnia, wpis w `marketing/log.md` |
 | **wt 15.12** | **publikacja rolki 1** na IG, TikTok, YT Shorts | — |
 | 16–31.12 | 1–2 rolki/tydz. | scenariusze, opisy, cotygodniowy przegląd |
 | 01.01 | noworoczny Promotional Text w ASC (bez review) | szkic tekstu |
 | 01–15.01 | 3 rolki/tydz. (szczyt popytu) | jw. |
-| po powrocie do Maca | instalacja ffmpeg/Whisper (za zgodą), test `content-kit`; v1.1 według decyzji z 12.12 (nowy Xcode, ostrzeżenie 90725) | — |
+| od ok. 07.12 (Mac) | zgoda na instalację ffmpeg/Whisper; nagrania rolki 1 z iPhone'a na Maca | instalacja i test `content-kit` przed 13.12; v1.1 według decyzji z 12.12 (nowy Xcode, ostrzeżenie 90725) |
 | 31.01.2027 | **bramka decyzyjna**: ASC (pobrania, źródła), rozmowy, dalszy kierunek | raport |
 
 ## Rozmowy (15 min, scenariusz)
