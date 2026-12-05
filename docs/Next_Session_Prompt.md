@@ -2,6 +2,8 @@
 
 > Wersja 2026-12-05. Tylko stan bieżący i plan. Historia: `docs/archive/Next_Session_Prompt_2026-12-05.md`.
 > Do ~19.12 founder pracuje **tylko z iPhone'a** (Claude Code w chmurze, repo `pauseo` z GitHuba). Mac z Xcode niedostępny.
+> **Sesje w chmurze zakładaj w środowisku „pauseo”** (nie „Default”): ma dostęp do `pauseo.app`, `www.pauseo.app`, `apps.apple.com`; bez tego `check_web.sh` i sprawdzanie linku są blokowane.
+> **Gałęzie:** sesja w chmurze pracuje na własnej gałęzi `claude/...`. Strona wdraża się tylko z `main`, więc zmiana na stronie = push na `main` (jeśli sesja może) albo PR do `main` i merge w aplikacji GitHub na iPhonie. Na początku sesji `git pull` z `main`.
 
 ---
 
@@ -20,7 +22,7 @@ Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `do
 
 1. Founder: App Store Connect → Pauseo → iOS App 1.0.0 → **Release This Version** (Safari w trybie „wersja na komputer” [DO WERYFIKACJI: czy aplikacja App Store Connect na iPhone'a ma ten przycisk]).
 2. Claude: co ok. 15 min `curl -s -o /dev/null -L -w '%{http_code}' https://apps.apple.com/app/id6834943400` aż do **200** (zwykle do kilku godzin).
-3. Claude: `git diff main...release-web` → `git merge release-web` → push na `main` (Vercel wdraża) → `scripts/check_web.sh --release` musi przejść → wpis w `docs/Current_State.md`.
+3. Claude: `git diff main...release-web` → `git merge release-web` → push na `main` (jeśli sesja nie może pushować na `main`: PR `release-web` → `main` i founder klika Merge w aplikacji GitHub) → Vercel wdraża → `scripts/check_web.sh --release` musi przejść → wpis w `docs/Current_State.md`.
 4. Founder: wiadomości z `marketing/recruitment.md` (znajomi od razu; grupy FB i Reddit po zgodzie adminów/moderatorów). Prośba o szczerą ocenę, bez 5★ i bez nagród.
 5. Nie mergować `release-web` przed 200 (przyciski prowadziłyby do 404).
 
