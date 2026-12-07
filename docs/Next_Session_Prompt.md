@@ -1,48 +1,53 @@
 # Next session prompt (wklej na start nowej sesji)
 
-> Wersja 2026-12-05. Tylko stan bieżący i plan. Historia: `docs/archive/Next_Session_Prompt_2026-12-05.md`.
-> Do 07.12 founder pracuje **tylko z iPhone'a** (Claude Code w chmurze, repo `pauseo` z GitHuba). Mac z Xcode wraca ok. 07.12 (korekta foundera 05.12; wcześniej zapisane ~19.12).
+> Wersja 2026-12-07. Tylko stan bieżący i plan. Historia: `docs/archive/Next_Session_Prompt_2026-12-05.md`.
+> Do ok. 07.12 founder pracował **tylko z iPhone'a** (Claude Code w chmurze, repo `pauseo` z GitHuba). Mac z Xcode wraca ok. 07.12 (korekta foundera 05.12; wcześniej zapisane ~19.12).
+> **Sesje w chmurze zakładaj w środowisku „pauseo”** (nie „Default”): ma dostęp do `pauseo.app`, `www.pauseo.app`, `apps.apple.com`; bez tego `check_web.sh` i sprawdzanie linku są blokowane.
+> **Gałęzie:** sesja w chmurze pracuje na własnej gałęzi `claude/...`. Strona wdraża się tylko z `main`, więc zmiana na stronie = push na `main` (jeśli sesja może) albo PR do `main` i merge w aplikacji GitHub na iPhonie. Na początku sesji `git pull` z `main`.
 
 ---
 
 Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `docs/Claude_Workflow.md` (moje zasady pracy, lekcje, praca z iPhone'a), `docs/Current_State.md` (Release readiness, Website), `docs/Marketing_Plan_v0.1.md`, `marketing/brief.md`. Potem `git log -10` i `git status`. Zrób tylko to, o co proszę w tej sesji; jedna sprawa na sesję.
 
-## Stan na 05.12.2026
+## Stan na 07.12.2026
 
-- **App Store:** 1.0.0 (2) zatwierdzone, status „Pending Developer Release” (Manual). **Release: pon 07.12 rano** (decyzja foundera).
-- **Strona pauseo.app:** 10 stron (PL/EN), Google: wszystko zaindeksowane poza najnowszą podstroną (prośba o indeksację 02.12), Bing: import + sitemap. Zmiany na dzień premiery czekają na gałęzi **`release-web`** (CTA App Store, Smart App Banner, `downloadUrl`, FAQ, `llms.txt`); merge bez konfliktów.
-- **Test strony:** `scripts/check_web.sh` (przed premierą przechodzi; po premierze `--release`).
-- **Beta:** TestFlight zatwierdzony, testował tylko founder. Od 07.12 rekrutujemy do **App Store** (teksty: `marketing/recruitment.md`). Raport z bety: **12.12**.
-- **Marketing:** plan `docs/Marketing_Plan_v0.1.md` (IG + TikTok + YT Shorts tym samym plikiem, ręcznie; bramka automatyzacji; kryterium: po 6 rolkach <1000 wyświetleń i 0 pobrań z Web Referrer → zmiana formatu). Scenariusz rolki 1: `marketing/reels/rolka-1/script.md`. Konta social: jeszcze niezałożone.
-- **Skille** (`.claude/skills/`): `strategic` (ulepszanie promptu, `/strategic`), `content-kit` (wideo; montaż lokalny wymaga Maca z ffmpeg).
+- **App Store:** 1.0.0 (2) **w sprzedaży od 07.12** (`apps.apple.com/app/id6834943400` zwraca 200, tytuł „Pauseo: Quit Smoking & Vaping”).
+- **Strona pauseo.app:** 10 stron (PL/EN), Google: wszystko zaindeksowane poza najnowszą podstroną (prośba o indeksację 02.12), Bing: import + sitemap. Zmiany na dzień premiery (`release-web`: CTA App Store, Smart App Banner, `downloadUrl`, FAQ, `llms.txt`) **scalone na `main` 07.12**.
+- **Test strony:** `scripts/check_web.sh` **od premiery zawsze z `--release`**; 07.12 po scaleniu: 0 błędów.
+- **Beta / rozmowy:** testował tylko founder. **Z nikim jeszcze nie rozmawiał**; wiadomości i rozmowy w tym tygodniu. Teksty: `marketing/recruitment.md` (zaproszenie do App Store, nie TestFlight).
+- **Marketing:** plan `docs/Marketing_Plan_v0.1.md`. Rolka 1 **jeszcze nienagrana** (scenariusz: `marketing/reels/rolka-1/script.md`), nagranie w tym tygodniu. Konta IG/TikTok/YT/FB: [DO WERYFIKACJI: czy założone 06.12; zapytaj foundera].
+- **Praca w chmurze 04–07.12 (gałąź `claude/magical-ramanujan-qy6ug7`):** środowisko „pauseo”; `script.md` rolki 1 z pułapkami nagrania (nie klikać „Kończę na teraz”, bez ekranu podsumowania); propozycja serii „Ochota” (founder gra swoją ochotę, scenka + ekran) oraz koncepcji „Nie przewijaj, przeczekaj ze mną” i „0 dni”: czeka na zgodę foundera na przepisanie `script.md`; `check_web.sh --release` nie traktuje daty „Zaktualizowano 2 grudnia 2026” jako tekstu sprzed premiery.
+- **Skille** (`.claude/skills/`): `strategic` (ulepszanie promptu, `/strategic`), `content-kit` (wideo; montaż lokalny wymaga Maca z ffmpeg, z iPhone'a montaż w CapCut).
 
-## Procedura Release (07.12, z iPhone'a)
+## Procedura Release (07.12): **wykonana** (link 200, `release-web` na `main`, `check_web.sh --release` 0 błędów). Zostaje dla historii.
 
-0. Sesja w chmurze w środowisku **`pauseo`** (dopuszcza `pauseo.app`, `www.pauseo.app`, `apps.apple.com`). W środowisku `Default` curl i `check_web.sh` dostają 403 z proxy.
-1. Founder: App Store Connect → Pauseo → iOS App 1.0.0 → **Release This Version** (Safari w trybie „wersja na komputer” [DO WERYFIKACJI: czy aplikacja App Store Connect na iPhone'a ma ten przycisk]).
-2. Claude: co ok. 15 min `curl -s -o /dev/null -L -w '%{http_code}' https://apps.apple.com/app/id6834943400` aż do **200** (zwykle do kilku godzin).
-3. Claude: `git diff main...release-web` → `git merge release-web` → push na `main` (Vercel wdraża) → `scripts/check_web.sh --release` musi przejść → wpis w `docs/Current_State.md`.
-4. Founder: wiadomości z `marketing/recruitment.md` (znajomi od razu; grupy FB i Reddit po zgodzie adminów/moderatorów). Prośba o szczerą ocenę, bez 5★ i bez nagród.
+1. Founder: App Store Connect → Pauseo → iOS App 1.0.0 → **Release This Version** → potwierdź. Status zmienia się na „Processing for App Store”, potem „Ready for Distribution”.
+2. Founder otwiera sesję w chmurze (środowisko „pauseo”) i pisze: **„Kliknąłem Release, zrób procedurę Release”**.
+3. Claude: `curl -s -o /dev/null -L -w '%{http_code}' https://apps.apple.com/app/id6834943400`. Jeśli nie 200: powiedz founderowi „wróć za godzinę i napisz «sprawdź link»” (nie trzymaj sesji w pętli godzinami). Zwykle do kilku godzin, czasem do 24 h.
+4. Po **200**: `git diff main...release-web` (szybki przegląd) → `git merge release-web` → push na `main` (albo PR `release-web` → `main`, founder klika Merge w aplikacji GitHub) → poczekaj na Vercel → `scripts/check_web.sh --release` musi przejść → wpis w `docs/Current_State.md` (data Release, wynik testu) → commit + push.
 5. Nie mergować `release-web` przed 200 (przyciski prowadziłyby do 404).
+6. Founder: od razu po 200 pierwsze wiadomości z `marketing/recruitment.md`.
 
-## Plan dzień po dniu
+## Plan tygodnia (07–13.12) i dalej
 
 | Dzień | Founder | Claude (sesja w chmurze) |
 |---|---|---|
-| nd 06.12 | konta IG, TikTok, YT, FB (ta sama nazwa, bio + pauseo.app); lista 15–30 osób do wiadomości | — |
-| **pon 07.12** | **Release** rano; wiadomości do znajomych; prośby do adminów FB / moderatorów Reddit | procedura Release (pkt 2–3) |
-| wt 08.12 | zgłoszenie do AlternativeTo (opis: `docs/Inspiration_Onboarding_Reels.md` sekcja 8) | sprawdzić indeksację nowej podstrony (founder wysyła zrzut z GSC); dopracować opis do SaaSHub |
-| śr 09.12 | SaaSHub (ręcznie); nagranie rolki 1 telefonem | scenariusze rolek 2–3 w głosie foundera; opisy IG/TikTok/YT; kontrola claims |
-| 08–11.12 | 5–10 rozmów po 15 min, notatka po każdej (bez nazwisk) | — |
-| sob 12.12 | wkleić zbiorcze notatki | **raport z bety** → decyzja o v1.1 według `docs/Launch_Plan_v0.1.md` D1 |
-| 13–14.12 | akceptacja montażu rolki 1 | montaż przez `content-kit` na Macu (zapasowo CapCut na iPhonie), napisy według scenariusza, kontrola claims |
-| pon 14.12 | pierwszy przegląd metryk (15 min) | podsumowanie tygodnia, wpis w `marketing/log.md` |
-| **wt 15.12** | **publikacja rolki 1** na IG, TikTok, YT Shorts | — |
+| **pon 07.12** | **Release**; lista 15–30 osób (palą / wapują / saszetki) | procedura Release (pkt 3–4) |
+| wt 08.12 | wiadomości do znajomych (DM); prośby do adminów FB / moderatorów Reddit | jeśli founder przepisze teksty po swojemu: kontrola faktów i claims |
+| śr 09.12 | **nagranie rolki 1** telefonem (według scenariusza, pliki zostają w telefonie) | — |
+| czw–pt 10–11.12 | odpowiedzi, umawianie rozmów; AlternativeTo (opis: `docs/Inspiration_Onboarding_Reels.md` sekcja 8) | opis do AlternativeTo/SaaSHub; scenariusze rolek 2–3 w głosie foundera |
+| sob–nd 12–13.12 | montaż rolki 1 w CapCut (automatyczne napisy) | poprawa napisów według scenariusza, opisy IG/TikTok/YT, kontrola claims |
+| pon 14.12 | pierwszy przegląd metryk ASC (15 min) | wpis w `marketing/log.md` |
+| **wt 15.12** | **publikacja rolki 1** (IG, TikTok, YT Shorts, ten sam plik) | — |
+| 14–18.12 | **5–10 rozmów po 15 min** (po ok. tygodniu używania), notatka po każdej, bez nazwisk | — |
+| **sob 19.12** | wkleić zbiorcze notatki | **raport z bety** (przesunięty z 12.12) → decyzja o v1.1 według `docs/Launch_Plan_v0.1.md` D1 |
 | 16–31.12 | 1–2 rolki/tydz. | scenariusze, opisy, cotygodniowy przegląd |
 | 01.01 | noworoczny Promotional Text w ASC (bez review) | szkic tekstu |
 | 01–15.01 | 3 rolki/tydz. (szczyt popytu) | jw. |
-| od ok. 07.12 (Mac) | zgoda na instalację ffmpeg/Whisper; nagrania rolki 1 z iPhone'a na Maca | instalacja i test `content-kit` przed 13.12; v1.1 według decyzji z 12.12 (nowy Xcode, ostrzeżenie 90725) |
+| po powrocie do Maca | `git pull`; instalacja ffmpeg/Whisper (za zgodą), test `content-kit`; v1.1 według decyzji z 19.12 (nowy Xcode, ostrzeżenie 90725) | — |
 | 31.01.2027 | **bramka decyzyjna**: ASC (pobrania, źródła), rozmowy, dalszy kierunek | raport |
+
+Jeśli coś się przesunie, ważna jest kolejność: Release → wiadomości → ok. tydzień używania → rozmowy → raport. Rolka 1 jest niezależna od rozmów.
 
 ## Rozmowy (15 min, scenariusz)
 
@@ -64,4 +69,5 @@ Notatka: `T01 · data · źródło · pali/wapuje/saszetki · użył w prawdziwe
 - Odpowiedź z indeksacji `/ile-trwa-glod-nikotynowy` (GSC) → dopiero potem podstrona „Co robić po wpadce”.
 - Miękkie domknięcie sukcesu i „Podeślij komuś” (`docs/Inspiration_Onboarding_Reels.md` 7.6): decyzje po raporcie z bety.
 - v1.0.1: „Kończę na teraz” na zaproszeniu nie zapisuje wyniku (obserwacja z 21.11).
+- Polityka prywatności wspomina TestFlight: po Release do przejrzenia (nie blokuje).
 - Pomysł: historie użytkowników na stronie (warunki: `docs/Launch_Plan_v0.1.md` F). Nie przed bramką 31.01.

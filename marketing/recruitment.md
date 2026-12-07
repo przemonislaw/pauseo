@@ -1,6 +1,6 @@
 # Rekrutacja testerów i rozmówców (od 07.12)
 
-> Szkice do przepisania po swojemu (zasada: głos foundera). Od 07.12 aplikacja jest w App Store, więc zapraszamy do **App Store**, nie do TestFlightu. Cel: 10–15 osób, które palą, wapują albo używają saszetek, i z nich 5–10 rozmów po 15 min (08–11.12), raport 12.12.
+> Szkice do przepisania po swojemu (zasada: głos foundera). Od 07.12 aplikacja jest w App Store, więc zapraszamy do **App Store**, nie do TestFlightu. Cel: 10–15 osób, które palą, wapują albo używają saszetek, i z nich 5–10 rozmów po 15 min (14–18.12, po ok. tygodniu używania), raport 19.12.
 > Zasady: piszesz jako twórca; bez obietnic skuteczności; bez proszenia o 5★; prośba o szczerą, także krytyczną opinię. W polskich tekstach bez słowa „craving” (pytanie 1 w rozmowie bada, jak ludzie nazywają ten moment).
 > Link: `https://apps.apple.com/app/id6834943400` (działa po Release). Kontakt: `support@pauseo.app` albo wiadomość prywatna.
 

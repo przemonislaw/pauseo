@@ -120,7 +120,9 @@ Full PL/EN localization, per ADR-011's update, covers onboarding, Home, the full
 - No account, backend, sync, remote content, or in-app language-switcher setting was added. Language selection is the standard iOS per-app mechanism (Settings → Pauseo → Language).
 - Verified: `xcodegen generate`, Debug and Release builds (iOS Simulator destination) both succeed with no new warnings; the built app bundle contains `en.lproj/Localizable.strings` and `pl.lproj/Localizable.strings` (111 keys each); a Simulator smoke test confirmed the app actually renders in Polish and English depending on the device language and falls back correctly. Full manual QA (real device, all flows, both languages, accessibility, VoiceOver, Reduce Motion, language switching, fallback) has passed — see `docs/QA_Checklist_v0.1.md` section 15.
 
-## Release readiness (Phase 3: in App Review, resubmitted 2026-12-02)
+## Release readiness (Phase 3: **released 2026-12-07**)
+
+**2026-12-07: 1.0.0 (2) live in the App Store** (`https://apps.apple.com/app/id6834943400` returns 200, title "Pauseo: Quit Smoking & Vaping"). Launch web changes (`release-web`) merged to `main` the same day; `scripts/check_web.sh --release`: 0 failures (the check no longer flags dated "Updated 2 December 2026" lines as pre-launch wording). Next: invitations from `marketing/recruitment.md`, talks after about a week of use, beta report 19.12.
 
 Packaging, signing and compliance (no feature work). Status 2026-12-02:
 
