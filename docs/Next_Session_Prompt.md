@@ -11,15 +11,15 @@ Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `do
 
 ## Stan na 07.12.2026
 
-- **App Store:** 1.0.0 (2) zatwierdzone, „Pending Developer Release” (Manual). **Release: dziś, 07.12** (founder klika sam).
-- **Strona pauseo.app:** 10 stron (PL/EN), Google: wszystko zaindeksowane poza najnowszą podstroną (prośba o indeksację 02.12), Bing: import + sitemap. Zmiany na dzień premiery czekają na gałęzi **`release-web`** (CTA App Store, Smart App Banner, `downloadUrl`, FAQ, `llms.txt`); merge bez konfliktów.
-- **Test strony:** `scripts/check_web.sh` (przed premierą przechodzi: 18/0; po premierze `--release`, które dziś jeszcze poprawnie pada).
+- **App Store:** 1.0.0 (2) **w App Store od 07.12, 19:13** (`https://apps.apple.com/app/id6834943400`).
+- **Strona pauseo.app:** 10 stron (PL/EN), Google: wszystko zaindeksowane poza najnowszą podstroną (prośba o indeksację 02.12), Bing: import + sitemap. Zmiany z dnia premiery (CTA App Store, Smart App Banner, `downloadUrl`, FAQ, `llms.txt`) scalone na `main` 07.12.
+- **Test strony:** `scripts/check_web.sh` (od 07.12 używaj `--release`; przechodzi).
 - **Beta / rozmowy:** testował tylko founder. **Z nikim jeszcze nie rozmawiał**; wiadomości i rozmowy w tym tygodniu. Teksty: `marketing/recruitment.md` (zaproszenie do App Store, nie TestFlight).
 - **Marketing:** plan `docs/Marketing_Plan_v0.1.md`. Rolka 1 **jeszcze nienagrana** (scenariusz: `marketing/reels/rolka-1/script.md`), nagranie w tym tygodniu. Konta IG/TikTok/YT/FB: [DO WERYFIKACJI: czy założone 06.12; zapytaj foundera].
 - **Praca w chmurze 05–06.12:** tylko konfiguracja środowiska „pauseo”, bez zmian w repo.
 - **Skille** (`.claude/skills/`): `strategic` (ulepszanie promptu, `/strategic`), `content-kit` (wideo; montaż lokalny wymaga Maca z ffmpeg, z iPhone'a montaż w CapCut).
 
-## Procedura Release (dziś, z iPhone'a)
+## Procedura Release (WYKONANA 07.12, zostawiona jako wzór na v1.1)
 
 1. Founder: App Store Connect → Pauseo → iOS App 1.0.0 → **Release This Version** → potwierdź. Status zmienia się na „Processing for App Store”, potem „Ready for Distribution”.
 2. Founder otwiera sesję w chmurze (środowisko „pauseo”) i pisze: **„Kliknąłem Release, zrób procedurę Release”**.
@@ -32,7 +32,7 @@ Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `do
 
 | Dzień | Founder | Claude (sesja w chmurze) |
 |---|---|---|
-| **pon 07.12** | **Release**; lista 15–30 osób (palą / wapują / saszetki) | procedura Release (pkt 3–4) |
+| pon 07.12 | ✓ Release (19:13), ✓ strona; lista 15–30 osób (palą / wapują / saszetki) | ✓ procedura Release |
 | wt 08.12 | wiadomości do znajomych (DM); prośby do adminów FB / moderatorów Reddit | jeśli founder przepisze teksty po swojemu: kontrola faktów i claims |
 | śr 09.12 | **nagranie rolki 1** telefonem (według scenariusza, pliki zostają w telefonie) | — |
 | czw–pt 10–11.12 | odpowiedzi, umawianie rozmów; AlternativeTo (opis: `docs/Inspiration_Onboarding_Reels.md` sekcja 8) | opis do AlternativeTo/SaaSHub; scenariusze rolek 2–3 w głosie foundera |

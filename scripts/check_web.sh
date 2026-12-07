@@ -59,7 +59,7 @@ for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re
 banner = 'name="apple-itunes-app"' in h
 if release:
     if not banner: errs.append("release: missing Smart App Banner")
-    if re.search(r"grud\w* 2026|December 2026|planowana na|planned for", h): errs.append("release: pre-launch wording left")
+    if re.search(r"(?<!\d )(grud\w* 2026|December 2026)|planowana na|planned for", h): errs.append("release: pre-launch wording left")
 if errs:
     print("FAIL  " + url + "\n      " + "\n      ".join(errs)); sys.exit(1)
 PY

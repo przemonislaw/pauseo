@@ -120,7 +120,7 @@ Full PL/EN localization, per ADR-011's update, covers onboarding, Home, the full
 - No account, backend, sync, remote content, or in-app language-switcher setting was added. Language selection is the standard iOS per-app mechanism (Settings → Pauseo → Language).
 - Verified: `xcodegen generate`, Debug and Release builds (iOS Simulator destination) both succeed with no new warnings; the built app bundle contains `en.lproj/Localizable.strings` and `pl.lproj/Localizable.strings` (111 keys each); a Simulator smoke test confirmed the app actually renders in Polish and English depending on the device language and falls back correctly. Full manual QA (real device, all flows, both languages, accessibility, VoiceOver, Reduce Motion, language switching, fallback) has passed — see `docs/QA_Checklist_v0.1.md` section 15.
 
-## Release readiness (Phase 3: in App Review, resubmitted 2026-12-02)
+## Release readiness (Phase 4: live on the App Store since 2026-12-07)
 
 Packaging, signing and compliance (no feature work). Status 2026-12-02:
 
@@ -133,10 +133,10 @@ Done:
 - App Store Connect complete (2026-11-30): listing PL/EN (`docs/AppStore_Listing_v1.0.md`), 6 screenshots per language (1206×2622, `docs/assets/appstore/`), Free, 174 countries without mainland China, Mac and Vision Pro off, App Privacy "Data Not Collected", age rating 13+ (12+ in some regions), category Health & Fitness / Lifestyle, declared not a regulated medical device, sign-in not required, reviewer notes, **Manual release**.
 - External TestFlight: the 2026-11-30 note that Beta App Review was submitted was wrong. **Group `BetaPauseoGroup` created and build 1.0.0 (2) sent to Beta App Review on 2026-12-02** (What to Test in EN and PL); public link created (URL kept out of the repo), joinable only after approval. Founder tested build 2 with friends.
 - **App Review:** 1.0.0 (2) submitted 2026-11-30 01:38 CET; rejected 03:33 CET under Guideline 2.1 (Information Needed, no app defect reported). Six requested items answered in the thread and in App Review Information > Notes (recording on iPhone 18 Pro, iOS 27.2). **Same build resubmitted 2026-12-02 00:51 CET** (submission ID `156e6a10-2945-426c-a904-467a4e5dcb86`). **Approved (~2026-12-03): status "Pending Developer Release"**, Manual release; the founder chooses the release day.
+- **Released 2026-12-07:** founder clicked Release This Version; `https://apps.apple.com/app/id6834943400` returned 200 at 19:13 CET. Branch `release-web` merged into `main` the same evening (App Store CTA, Smart App Banner on all 10 pages, `downloadUrl`, FAQ, `llms.txt`); `scripts/check_web.sh --release` passed on the live site (date-of-update lines are no longer flagged as pre-launch wording).
 
 Still to do (dates and owners: `docs/Next_Session_Prompt.md`, top section):
-- Wait for review; on rejection, answer or fix and resubmit.
-- After approval: website release changes, then manual release (recommended early December).
+- Recruitment from 2026-12-08 (`marketing/recruitment.md`), conversations 14–18.12, beta report 19.12.
 - Beta conversations with the goal and thresholds in `docs/Launch_Plan_v0.1.md` section D1.
 
 ## Website, email, SEO (2026-11-21/22)
@@ -151,11 +151,11 @@ Not part of the app bundle. Lives in `web/` in this repo.
 - **Decision 2026-11-22:** the "what happens in the body after quitting" section (WHO/NHS) stays on educational pages only, with sources. No health figures in the listing, ads or video.
 - **Search engines (2026-12-02):** Google Search Console domain property `pauseo.app` verified by DNS TXT (`google-site-verification`, keep the record; it sits next to the ImprovMX SPF TXT). `sitemap.xml` submitted: Success, 8 pages discovered. URL Inspection: `/`, `/en`, `/co-robic-gdy-chce-sie-zapalic`, `/en/what-to-do-when-you-want-to-smoke` all "URL is on Google" (indexed before any manual request; Breadcrumbs valid). Bing Webmaster Tools: site imported from GSC, sitemap submitted manually.
 - **Third content page (2026-12-02):** `/ile-trwa-glod-nikotynowy` and `/en/how-long-do-nicotine-cravings-last` (founder's own first-person text, NHS/HSE/NCI sources, author "twórca Pauseo" without a name by founder decision). Linked from the 7-step pages and the home footers; in `sitemap.xml` and `llms.txt`.
-- **Open:** backlinks, Smart App Banner and App Store link after launch, "what to do after a slip" page after the third page is indexed. Founder idea (deferred): user stories on the site, conditions in `docs/Launch_Plan_v0.1.md` section F.
+- **Open:** backlinks, "what to do after a slip" page after the third page is indexed. Founder idea (deferred): user stories on the site, conditions in `docs/Launch_Plan_v0.1.md` section F.
 
 ## Recommended next step
 
-No app feature is locked as the next step. Version 1.0.0 (2) is in App Review (resubmitted 2026-12-02). Until launch the work is review follow-up, website release changes, external beta conversations and marketing (`docs/Next_Session_Prompt.md`, `docs/Launch_Plan_v0.1.md`). New app scope only after beta feedback and with explicit founder approval.
+No app feature is locked as the next step. Version 1.0.0 (2) is live on the App Store (2026-12-07). The work now is recruitment, beta conversations and marketing (`docs/Next_Session_Prompt.md`, `docs/Launch_Plan_v0.1.md`). New app scope only after beta feedback and with explicit founder approval.
 
 Candidates after QA:
 - Progress / top trigger summary — EventStore has data but no UI reads it yet.
