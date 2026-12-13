@@ -1,6 +1,6 @@
 # Inspiracje: rolki i film o onboardingu, konwersji i wzroście → co bierzemy do Pauseo
 
-> **Data:** 2026-11-20 (rolki 1–3), 2026-11-25 (film 4), 2026-12-03 (rolka 5) · **Status:** materiał inspiracyjny, nie zatwierdzony zakres. Zmiany w kodzie wymagają pozycji w `docs/Backlog_v0.1.md` albo zgody foundera.
+> **Data:** 2026-11-20 (rolki 1–3), 2026-11-25 (film 4), 2026-12-03 (rolka 5), 2026-12-13 (wątek Reddit, sekcja 9) · **Status:** materiał inspiracyjny, nie zatwierdzony zakres. Zmiany w kodzie wymagają pozycji w `docs/Backlog_v0.1.md` albo zgody foundera.
 > **Źródło:** rolki 1–2: dokument „Onboarding – transkrypcje 2 rolek (inspiracje dla Pauseo)”: https://claude.ai/artifact/SpXG9h5oBeYCcwGQih7sEF (pełne transkrypcje EN/PL i opis ekranów). Rolka 3: transkrypcja w sekcji 6 tego pliku. Film 4 („Waterllama → Steppybara”): analiza, klatki i transkrypcja w sekcji 7.
 > **Pierwszeństwo:** kanon produktu (`CLAUDE.md`, `docs/UX_Principles.md`, `docs/Privacy_Safety.md`, ADR-007, ADR-014, ADR-015) wygrywa z taktykami z rolek.
 
@@ -330,3 +330,37 @@ Nagłówek rolki na ekranie: „Things I set up for every app launch to get free
 **Co widać na ekranie:** postać autora mówiącą do kamery, logo ChatGPT i Claude (ok. 0:06–0:10), kartę Notion z tagami „Freemium” i „Proprietary” (ok. 0:12–0:17), listę „The Best Notion Alternatives” z wpisem AppFlowy (ok. 0:18–0:26), logo AlternativeTo i SaaSHub z przyciskiem „Submit Product” (ok. 0:27–0:29) oraz repozytorium GitHub `awesome-submitlist` z opisem: „Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.” (od ok. 0:30). Czasy z podglądu co 3 s, więc przybliżone.
 
 **Uwaga:** twierdzenie, że wpis w porównywarce sprawia, że modele AI polecają aplikację, nie jest w rolce poparte żadnymi danymi. Traktujemy je jako hipotezę do sprawdzenia po premierze, zgodnie z punktem 4 powyżej.
+
+## 9. Wątek r/AppBusiness: solowy twórca z płatną aplikacją (2026-12-13)
+
+**Źródło:** post u/zorkidreams w r/AppBusiness (ok. 08–09.12.2026, 271 głosów, ok. 100 komentarzy), czytany z 17 zrzutów ekranu foundera (automatyczne tłumaczenie Reddita na PL). Link: https://www.reddit.com/r/AppBusiness/s/ufGedK4TLj. Liczby autora są nieweryfikowalne [HIPOTEZA].
+
+### 9.1 Co mówi autor
+
+- Wykres: ok. 7 964 USD **przychodu** w 7 dni (01–08.12.2026). Tytuł po tłumaczeniu: „20 000–30 000 zł miesięcznie”; to najpewniej błąd tłumaczenia (w oryginale raczej USD). Przychód, nie zysk: prowizja Apple 15–30%, ok. 50% przychodu idzie na reklamy.
+- Model: płatna subskrypcja, 9% pobrań płaci. Miesięczna miała zły odpływ (średnio 2,5 mies.), przeszedł na roczną.
+- Reklamy: Meta, optymalizacja pod rozpoczęcie okresu próbnego (nie instalację); ok. 6–7 USD za start próby wobec ok. 12 USD przychodu z próby; zwrot ok. 1,5–2×. Nauka reklam zajęła ok. 6 miesięcy i kosztowała dużo pieniędzy.
+- **Pierwszych 100 użytkowników: posty o postępach w bardzo specyficznych subredditach.** Problem znalazł, czytając Reddit.
+- „Mniej różnicowania, więcej pozycjonowania” (przykład: tysiące marek kawy).
+- Z budżetem 100 USD nie zaczynałby pracy nad aplikacją.
+
+### 9.2 Co mówią komentarze
+
+- J-a-x: reklamy Meta „ogromna liczba kliknięć i prawie brak pobrań za kilkaset dolarów”; płacący nigdy nie przychodzą z reklam.
+- Emilstyle1991: przy 2–3 USD za kliknięcie koszt płacącego użytkownika 200–300 USD.
+- Atrybucja na iOS (ATT) jest trudna; autor poleca AppsFlyer.
+- Influencerzy: propozycje podziału przychodu dały „niemal żadnych odpowiedzi”; ci, którzy się liczą, chcą płatności z góry.
+- Apple Search Ads: autor wspomina 100 USD darmowego kredytu na start [DO WERYFIKACJI: czy oferta obowiązuje w PL].
+
+### 9.3 Co bierzemy, czego nie bierzemy
+
+| Pomysł | Werdykt | Uzasadnienie |
+|---|---|---|
+| Płatne reklamy Meta, optymalizacja pod próbę | ⛔ nie teraz | Pauseo jest darmowe (ADR-015), reklama nie ma się z czego zwrócić. Bramka paid (brief B4, sekcja 8). WowCow: ok. 150 USD, 0 instalacji. |
+| SDK atrybucji (AppsFlyer itp.) | ⛔ nie bierzemy | ADR-014, „Data Not Collected”, prywatność jako wyróżnik. |
+| Podział przychodu z influencerami | ⛔ nie bierzemy | brak przychodu; autor sam pisze, że nie działało. |
+| **Posty o postępach w niszowych subredditach** | ✅ bierzemy | Jedyny darmowy kanał z historii autora. Sam post (szczere liczby + „pytajcie”) jest przykładem formatu. Pauseo: post za ok. 2 tygodnie po premierze w subreddicie dla twórców, z prawdziwymi (nawet małymi) liczbami i wyróżnikiem: za darmo, bez licznika dni, bez zbierania danych. Przygotować odpowiedź na „jak na tym zarobisz?” w głosie foundera, zgodną z ADR-015. Zasady każdego subreddita sprawdzić przed postem. |
+| Reddit jako miejsce słuchania | ✅ bierzemy | Wątki o radzeniu sobie z ochotą: materiał na serię „Ochota” i słownik do rozmów; pomocne odpowiedzi bez linku. |
+| Apple Search Ads | ↪️ decyzja foundera, najwcześniej po bramce 31.01 | Trafia do ludzi szukających w App Store, nie wymaga SDK (wyniki w ASC). Wyjątek tylko świadomie, np. na darmowy kredyt. |
+| Pozycjonowanie ponad różnicowanie | ✅ już jest | brief: 3 komunikaty, ADR-017. |
+
