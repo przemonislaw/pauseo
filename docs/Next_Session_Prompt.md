@@ -1,7 +1,7 @@
 # Next session prompt (wklej na start nowej sesji)
 
 > Wersja 2026-12-07. Tylko stan bieżący i plan. Historia: `docs/archive/Next_Session_Prompt_2026-12-05.md`.
-> Do ok. 07.12 founder pracował **tylko z iPhone'a** (Claude Code w chmurze, repo `pauseo` z GitHuba). Mac z Xcode wraca ok. 07.12 (korekta foundera 05.12; wcześniej zapisane ~19.12).
+> Founder ma znowu Maca (potwierdzone 13.12; korekta z 05.12: Mac niedostępny tylko do ok. 07.12). Sesje w chmurze nadal działają z iPhone'a.
 > **Sesje w chmurze zakładaj w środowisku „pauseo”** (nie „Default”): ma dostęp do `pauseo.app`, `www.pauseo.app`, `apps.apple.com`; bez tego `check_web.sh` i sprawdzanie linku są blokowane.
 > **Gałęzie:** sesja w chmurze pracuje na własnej gałęzi `claude/...`. Strona wdraża się tylko z `main`, więc zmiana na stronie = push na `main` (jeśli sesja może) albo PR do `main` i merge w aplikacji GitHub na iPhonie. Na początku sesji `git pull` z `main`.
 
@@ -11,15 +11,15 @@ Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `do
 
 ## Stan na 07.12.2026
 
-- **App Store:** 1.0.0 (2) **w sprzedaży od 07.12** (`apps.apple.com/app/id6834943400` zwraca 200, tytuł „Pauseo: Quit Smoking & Vaping”).
-- **Strona pauseo.app:** 10 stron (PL/EN), Google: wszystko zaindeksowane poza najnowszą podstroną (prośba o indeksację 02.12), Bing: import + sitemap. Zmiany na dzień premiery (`release-web`: CTA App Store, Smart App Banner, `downloadUrl`, FAQ, `llms.txt`) **scalone na `main` 07.12**.
-- **Test strony:** `scripts/check_web.sh` **od premiery zawsze z `--release`**; 07.12 po scaleniu: 0 błędów.
+- **App Store:** 1.0.0 (2) **w App Store od 07.12, 19:13** (`https://apps.apple.com/app/id6834943400`).
+- **Strona pauseo.app:** 10 stron (PL/EN), Google: wszystko zaindeksowane poza najnowszą podstroną (prośba o indeksację 02.12), Bing: import + sitemap. Zmiany z dnia premiery (CTA App Store, Smart App Banner, `downloadUrl`, FAQ, `llms.txt`) scalone na `main` 07.12.
+- **Test strony:** `scripts/check_web.sh` (od 07.12 używaj `--release`; przechodzi).
 - **Beta / rozmowy:** testował tylko founder. **Z nikim jeszcze nie rozmawiał**; wiadomości i rozmowy w tym tygodniu. Teksty: `marketing/recruitment.md` (zaproszenie do App Store, nie TestFlight).
-- **Marketing:** plan `docs/Marketing_Plan_v0.1.md`. Rolka 1 **jeszcze nienagrana** (scenariusz: `marketing/reels/rolka-1/script.md`), nagranie w tym tygodniu. Konta IG/TikTok/YT/FB: [DO WERYFIKACJI: czy założone 06.12; zapytaj foundera].
-- **Praca w chmurze 04–07.12 (gałąź `claude/magical-ramanujan-qy6ug7`):** środowisko „pauseo”; `script.md` rolki 1 z pułapkami nagrania (nie klikać „Kończę na teraz”, bez ekranu podsumowania); propozycja serii „Ochota” (founder gra swoją ochotę, scenka + ekran) oraz koncepcji „Nie przewijaj, przeczekaj ze mną” i „0 dni”: czeka na zgodę foundera na przepisanie `script.md`; `check_web.sh --release` nie traktuje daty „Zaktualizowano 2 grudnia 2026” jako tekstu sprzed premiery.
+- **Marketing:** plan `docs/Marketing_Plan_v0.1.md`. Rolka 1 **jeszcze nienagrana (13.12)**; scenariusz przepisany 13.12 na serię „Ochota”, odcinek 1 „Kawa” (`marketing/reels/rolka-1/script.md`, founder gra siebie i swoją ochotę), montaż na Macu przez `content-kit`. Konta IG/TikTok/YT/FB: [DO WERYFIKACJI: czy założone 06.12; zapytaj foundera].
+- **Odzew na zaproszenia (13.12):** wysłane do kilku osób i na fora, odzew bardzo niski.
 - **Skille** (`.claude/skills/`): `strategic` (ulepszanie promptu, `/strategic`), `content-kit` (wideo; montaż lokalny wymaga Maca z ffmpeg, z iPhone'a montaż w CapCut).
 
-## Procedura Release (07.12): **wykonana** (link 200, `release-web` na `main`, `check_web.sh --release` 0 błędów). Zostaje dla historii.
+## Procedura Release (WYKONANA 07.12, zostawiona jako wzór na v1.1)
 
 1. Founder: App Store Connect → Pauseo → iOS App 1.0.0 → **Release This Version** → potwierdź. Status zmienia się na „Processing for App Store”, potem „Ready for Distribution”.
 2. Founder otwiera sesję w chmurze (środowisko „pauseo”) i pisze: **„Kliknąłem Release, zrób procedurę Release”**.
@@ -32,7 +32,7 @@ Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `do
 
 | Dzień | Founder | Claude (sesja w chmurze) |
 |---|---|---|
-| **pon 07.12** | **Release**; lista 15–30 osób (palą / wapują / saszetki) | procedura Release (pkt 3–4) |
+| pon 07.12 | ✓ Release (19:13), ✓ strona; lista 15–30 osób (palą / wapują / saszetki) | ✓ procedura Release |
 | wt 08.12 | wiadomości do znajomych (DM); prośby do adminów FB / moderatorów Reddit | jeśli founder przepisze teksty po swojemu: kontrola faktów i claims |
 | śr 09.12 | **nagranie rolki 1** telefonem (według scenariusza, pliki zostają w telefonie) | — |
 | czw–pt 10–11.12 | odpowiedzi, umawianie rozmów; AlternativeTo (opis: `docs/Inspiration_Onboarding_Reels.md` sekcja 8) | opis do AlternativeTo/SaaSHub; scenariusze rolek 2–3 w głosie foundera |
