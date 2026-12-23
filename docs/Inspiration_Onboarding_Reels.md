@@ -1,6 +1,6 @@
 # Inspiracje: rolki i film o onboardingu, konwersji i wzroście → co bierzemy do Pauseo
 
-> **Data:** 2026-11-20 (rolki 1–3), 2026-11-25 (film 4), 2026-12-03 (rolka 5) · **Status:** materiał inspiracyjny, nie zatwierdzony zakres. Zmiany w kodzie wymagają pozycji w `docs/Backlog_v0.1.md` albo zgody foundera.
+> **Data:** 2026-11-20 (rolki 1–3), 2026-11-25 (film 4), 2026-12-03 (rolka 5), 2026-12-22 (rolka 6) · **Status:** materiał inspiracyjny, nie zatwierdzony zakres. Zmiany w kodzie wymagają pozycji w `docs/Backlog_v0.1.md` albo zgody foundera.
 > **Źródło:** rolki 1–2: dokument „Onboarding – transkrypcje 2 rolek (inspiracje dla Pauseo)”: https://claude.ai/artifact/SpXG9h5oBeYCcwGQih7sEF (pełne transkrypcje EN/PL i opis ekranów). Rolka 3: transkrypcja w sekcji 6 tego pliku. Film 4 („Waterllama → Steppybara”): analiza, klatki i transkrypcja w sekcji 7.
 > **Pierwszeństwo:** kanon produktu (`CLAUDE.md`, `docs/UX_Principles.md`, `docs/Privacy_Safety.md`, ADR-007, ADR-014, ADR-015) wygrywa z taktykami z rolek.
 
@@ -13,6 +13,7 @@
 | **3 — @edward.builds, „simplify your conversion pages”** | Na ekranach konwersji (rejestracja, paywall) wygrywa wersja prostsza i konkretniejsza, nie „ładna” ani „urocza”. | Pokazane testy A/B: Ring (prosty ekran rejestracji wygrał z ładnym), Audible („1 miesiąc” zamiast „30 dni”), Headway (konkretne „#1 most downloaded book summary app” zamiast „Let's start your fun and easy growth!”), „Premium” vs „Boss up, go premium” (wygrało „Premium”). Zasada: każdy ekran mówi prosto, co to jest i co użytkownik na tym zyska [HIPOTEZA: autor nie podaje liczb, próby ani źródeł testów, tylko „won by far”]. |
 | **4 — film „Waterllama → Steppybara” (4:55, konto buildercult)** | Aplikacja z prostą funkcją wygrywa postacią, którą się zbiera, i zachętą do udostępniania. Autor kopiuje to z apki do wody na apkę do kroków. | Trzy decyzje: postęp jest postacią, codziennie nowe zwierzę, paywall sprzedaje kolekcję. Marketing: mali twórcy na TikToku, listy „best apps”, karta do udostępnienia. Na końcu reklama Buildercult AI. **Dla Pauseo większość mechanik odpada** (kolekcja, seria dni, paywall), ale zostają: ramka „trzy decyzje”, zasada „rusza się tylko w odpowiedzi na działanie użytkownika”, miękkie domknięcie sukcesu i droga do udostępnienia karty wsparcia. Szczegóły: sekcja 7. |
 | **5 — @ayoships, katalogi alternatyw (37 s)** | Obecność w katalogach może ułatwiać znalezienie aplikacji osobom i asystentom porównującym znane produkty. | Przykład Notion → AppFlowy; AlternativeTo i SaaSHub jako dwa kanały do przetestowania po premierze. Wpływ na rekomendacje AI i pobrania jest hipotezą. Szczegóły: sekcja 8. |
+| **6 — [rolka z Instagrama](https://www.instagram.com/reel/Dg7ejWvARix/?bqrl=MXUzdXhmYjlvdnQ3YQ==)** | [DO WERYFIKACJI: treść nieodczytana] | Nowe źródło dodane przez foundera. Analiza i zastosowanie w Pauseo po obejrzeniu. Szczegóły: sekcja 9. |
 
 ## 2. Audyt obecnego onboardingu Pauseo (ćwiczenie z rolki 2)
 
@@ -330,3 +331,11 @@ Nagłówek rolki na ekranie: „Things I set up for every app launch to get free
 **Co widać na ekranie:** postać autora mówiącą do kamery, logo ChatGPT i Claude (ok. 0:06–0:10), kartę Notion z tagami „Freemium” i „Proprietary” (ok. 0:12–0:17), listę „The Best Notion Alternatives” z wpisem AppFlowy (ok. 0:18–0:26), logo AlternativeTo i SaaSHub z przyciskiem „Submit Product” (ok. 0:27–0:29) oraz repozytorium GitHub `awesome-submitlist` z opisem: „Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.” (od ok. 0:30). Czasy z podglądu co 3 s, więc przybliżone.
 
 **Uwaga:** twierdzenie, że wpis w porównywarce sprawia, że modele AI polecają aplikację, nie jest w rolce poparte żadnymi danymi. Traktujemy je jako hipotezę do sprawdzenia po premierze, zgodnie z punktem 4 powyżej.
+
+## 9. Rolka 6: inspiracja od foundera (22.12.2026)
+
+**Źródło:** [Instagram — rolka Dg7ejWvARix](https://www.instagram.com/reel/Dg7ejWvARix/?bqrl=MXUzdXhmYjlvdnQ3YQ==)
+
+**Status:** [DO WERYFIKACJI] link zapisany na prośbę foundera. Odczyt publiczny 22.12.2026 nie udostępnił treści filmu ani napisów. Nie ustalono autora, czasu trwania, tezy ani transkrypcji. Nie wyciągamy wniosków z samego adresu.
+
+**Do uzupełnienia po uzyskaniu nagrania:** transkrypcja oryginalna i ewentualne tłumaczenie PL, konkretne techniki narracyjne/wizualne, mechanizm akwizycji lub onboardingu (jeśli dotyczy) oraz werdykt: co bierzemy, co testujemy, czego nie kopiujemy. Weryfikacja względem aktualnego sprintu wzrostu 2027 i kanonu Pauseo; bez zmian produktu lub publikacji bez decyzji foundera.
