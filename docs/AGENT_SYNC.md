@@ -60,7 +60,7 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ---
 
-## Stan bieżący (aktualizacja: 2026-12-27, Jaga)
+## Stan bieżący (aktualizacja: 2026-12-27, Claude)
 
 - **IG @pauseo.app działa:** konto profesjonalne Creator, nazwa „Pauseo | Quit Smoking & Vaping”,
   bio PL/EN, linki pauseo.app + pauseo.app/en, logo ustawione.
@@ -73,13 +73,19 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 - **Rolka 01-B na FB (Jaga):** PL 29.12 19:00 CET, EN 30.12 19:00 CET, plik wgrany bezpośrednio na stronę,
   za zgodą foundera (decyzja foundera 27.12); dodane do harmonogramu Jagi 27.12.
 - **Połączenie IG↔FB / Accounts Center:** zablokowane karencją urządzenia od 27.12;
-  ponowna próba foundera od 30.12 (przypomnienie ustawione).
+  ponowna próba foundera odłożona na po 11.01 (decyzja foundera 27.12).
 - **AlternativeTo:** duplikatu nie znaleziono (27.12), paczka zgłoszenia przygotowana przez Jagę;
   zgłoszenie planowane 28.12, kontrola statusu 11–12.01.
 - **Sprint:** plan `docs/Marketing_Plan_v0.1.md` sekcja I/I-PL; bez nagrań z twarzą (founder 27.12);
-  rolka 01-B jedynym wideo; bramka 31.01.2027.
+  rolka 01-B jedynym wideo; bramka 31.01.2027. Ludzie przed kanałami (founder 27.12): 15 wiadomości 28–30.12,
+  5 rozmów 04–10.01; Reddit i SaaSHub po bramce, bez wariantu hooka.
 
 ## Dziennik
+
+## 2026-12-27 · Claude · sprint: ludzie przed kanałami
+- Zrobione: founder 27.12 zaakceptował nowy kalendarz I/I-PL.5, cięcia (Reddit, SaaSHub po 31.01; wariant hooka usunięty; IG↔FB po 11.01) i teksty promocyjne PL/EN na 01.01 (I.6)
+- Zaplanowane (Jaga, prośba o potwierdzenie wpisem): Relacje IG+FB z 01-B PL 01.01; przypięcie 01-B PL na IG 02.01; Relacje 01-B EN 07.01 i 01-B PL 11.01; przypomnienie o Accounts Center przesunąć z 30.12 na 12.01
+- Czeka na foundera: eksport ASC 07–27.12 (CSV ze źródłami), 28.12; bez niego raport 04.01 nie ma okresu bazowego
 
 ## 2026-12-27 · Jaga · bezpośrednie commity dziennika
 - Zrobione: founder 27.12 zgodził się, by Jaga commitowała bezpośrednio na main wyłącznie `docs/AGENT_SYNC.md` i `marketing/log.md` (po publikacjach); reszta zmian Jagi nadal przez PR
