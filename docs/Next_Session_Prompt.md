@@ -7,7 +7,7 @@
 
 ---
 
-Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `CLAUDE.md`, `docs/Claude_Workflow.md` (moje zasady pracy, lekcje, praca z iPhone'a), `docs/Current_State.md` (Release readiness, Website), `docs/Marketing_Plan_v0.1.md`, `marketing/brief.md`. Potem `git log -10` i `git status`. Zrób tylko to, o co proszę w tej sesji; jedna sprawa na sesję.
+Kontynuujemy Pauseo. Odpowiadaj po polsku. Najpierw przeczytaj: `docs/AGENT_SYNC.md` (Stan bieżący + ostatnie 5 wpisów), `CLAUDE.md`, `docs/Claude_Workflow.md` (moje zasady pracy, lekcje, praca z iPhone'a), `docs/Current_State.md` (Release readiness, Website), `docs/Marketing_Plan_v0.1.md`, `marketing/brief.md`. Potem `git log -10` i `git status`. Zrób tylko to, o co proszę w tej sesji; jedna sprawa na sesję. Na koniec zadania zaktualizuj Stan bieżący i dopisz wpis do dziennika w `docs/AGENT_SYNC.md` według formatu z tego pliku.
 
 ## Stan na 07.12.2026
 

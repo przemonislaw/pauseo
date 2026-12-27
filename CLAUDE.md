@@ -31,6 +31,7 @@ Use the following files as the source of truth:
 7. `docs/Privacy_Safety.md`
 8. `docs/Architecture_Decisions.md`
 9. `docs/Claude_Workflow.md`
+10. `docs/AGENT_SYNC.md` (stan bieżący i współpraca agentów Jaga ↔ Claude; nie jest źródłem prawdy produktowej)
 
 Marketing i growth: przeczytaj `docs/PAUSEO_GROWTH_BRIEF.md` przed jakąkolwiek pracą marketingową.
  

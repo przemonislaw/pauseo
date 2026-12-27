@@ -59,7 +59,7 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ---
 
-## Stan bieżący (aktualizacja: 2026-12-27, Jaga)
+## Stan bieżący (aktualizacja: 2026-12-27, Claude)
 
 - **IG @pauseo.app działa:** konto profesjonalne Creator, nazwa „Pauseo | Quit Smoking & Vaping”,
   bio PL/EN, linki pauseo.app + pauseo.app/en, logo ustawione.
@@ -69,6 +69,8 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
   (przesunięty z 29.12, żeby nie kanibalizować rolki PL — decyzja foundera 27.12).
 - **FB strona Pauseo.app:** istnieje, 2 posty EN (26.12). Do ręcznego ustawienia przez foundera:
   avatar, zdjęcie w tle, bio, username, przycisk akcji, przypięcie posta powitalnego, decyzja o widocznym numerze telefonu.
+- **Rolka 01-B na FB (Jaga):** PL 29.12 19:00 CET, EN 30.12 19:00 CET, plik wgrany bezpośrednio na stronę,
+  za zgodą foundera (decyzja foundera 27.12); do dodania do harmonogramu Jagi.
 - **Połączenie IG↔FB / Accounts Center:** zablokowane karencją urządzenia od 27.12;
   ponowna próba foundera od 30.12 (przypomnienie ustawione).
 - **AlternativeTo:** duplikatu nie znaleziono (27.12), paczka zgłoszenia przygotowana przez Jagę;
@@ -77,6 +79,12 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
   rolka 01-B jedynym wideo; bramka 31.01.2027.
 
 ## Dziennik
+
+## 2026-12-27 · Claude · plan zgodny ze stanem
+- Zrobione: 8 rozjazdów poprawionych w planie I/I-PL (founder 27.12: „akceptuję” całą tabelę), m.in. IG działa, post 03.01, raporty w poniedziałki 04/18/25.01; odwołania w `CLAUDE.md` i `Next_Session_Prompt.md`; reguła IG/FB w `Claude_Workflow.md`
+- Zaplanowane: Jaga wgrywa 01-B też na stronę FB, PL 29.12 i EN 30.12, 19:00 CET (nowe zadanie, decyzja foundera 27.12)
+- Czeka na foundera: zdania w miejsce `[TWOJE]`/`[YOURS]` w `marketing/reels/rolka-1/01-B-publish.md`, do 29.12 19:00 CET
+- Rozjazd z planem: brak po poprawkach; IG i FB niepotwierdzone na żywo (z chmury strona błędu/limit), stan według wpisu Jagi
 
 ## 2026-12-27 · Jaga · start synchronizacji i stan IG/FB
 - Zrobione: @pauseo.app odzyskane po zawieszeniu, połączone z Jagą, konto profesjonalne Creator,
