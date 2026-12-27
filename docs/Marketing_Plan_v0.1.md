@@ -161,7 +161,7 @@ On 31.01, decide per section E/F: continue, change the hook, change the format.
 | "Ochota / Kawa" script (founder on camera, two characters) | branch `claude/magical-ramanujan-qy6ug7`, `marketing/reels/rolka-1/script.md` | **on hold** (founder decision 2026-12-27: no face recordings for now) |
 | Reels 2 and 3 (section H) | this file | on hold |
 | AlternativeTo pack (EN text, icon, 4 screenshots) | `~/Downloads/Pauseo-AlternativeTo.zip`; text copied to `marketing/directories/alternativeto.md`; screenshots already in `docs/assets/appstore/final-en-6.3/` | ready, not submitted; no duplicate found (Jaga, 27.12) |
-| Promotional Text PL/EN for 01.01 | I.6 below | draft for the founder |
+| Promotional Text PL/EN for 01.01 | I.6 below | accepted 2026-12-27 |
 
 ### I.4 Known risks of reel 01-B (publish anyway, as a format test)
 
@@ -174,29 +174,32 @@ On-screen text claims check (both versions): no efficacy promise, no health numb
 
 ### I.5 Calendar
 
+> **Founder decision 2026-12-27:** people before channels (growth brief B1, B7). Main channel: App Store Search; one experiment: reel 01-B. Added: 15 personal messages and 5 new conversations. Moved past the 31.01 gate: Reddit, SaaSHub. Moved past 11.01: linking IG↔FB. Removed: the hook variant. Founder time: max 4 h/week. If time gets tight, cut TikTok and YT Shorts first, conversations last.
+
 | Date | Action | Founder time |
 |---|---|---|
-| Mon 28.12 | FB page, set by the founder: avatar, cover, bio, username, action button, pin the welcome post, decide whether the phone number is visible. AlternativeTo: submit (`marketing/directories/alternativeto.md`). | 30 min |
-| Tue 29.12, 19:00 CET | **01-B PL** (same file everywhere): IG Reels and FB page by Jaga (FB: direct upload, with founder's consent; founder decision 27.12), TikTok and YT Shorts by the founder. Row in `marketing/log.md`. | 20 min |
-| Wed 30.12, 19:00 CET | **01-B EN**: same split, YT title in EN. Row in the log. From 30.12: founder retries linking IG↔FB (Accounts Center). | 20 min |
+| Mon 28.12 | Founder: ASC export 07–27.12 (CSV, with sources), caption sentences for 01-B, FB page avatar, bio, phone number visibility. The other FB settings are optional. Jaga: AlternativeTo submission, 11:00 CET (`marketing/directories/alternativeto.md`). | 40 min |
+| 28–30.12 | 5 personal messages a day to people who smoke or vape (`marketing/recruitment.md`), 15 in total. | 45 min |
+| Tue 29.12, 19:00 CET | **01-B PL** (same file everywhere): IG Reels and FB page by Jaga (FB: direct upload, with founder's consent; founder decision 27.12), TikTok and YT Shorts by the founder. Row in `marketing/log.md`. | 10 min |
+| Wed 30.12, 19:00 CET | **01-B EN**: same split, YT title in EN. Row in the log. | 10 min |
 | Thu 31.12 | Nothing new. Reply to comments only. | 5 min |
-| Fri 01.01 | New Year Promotional Text PL + EN in ASC (I.6). Share 01-B PL to IG and FB Stories. New Year post EN on IG at 16:00 CET (10:00 EST), Jaga. | 10 min |
-| Sat 02.01 | Pin 01-B PL on the IG profile. Reply to comments; note words people use for cravings. | 10 min |
+| Fri 01.01 | New Year Promotional Text PL + EN in ASC (I.6), by the founder. Jaga: share 01-B PL to IG and FB Stories; New Year post EN on IG at 16:00 CET (10:00 EST). | 10 min |
+| Sat 02.01 | Jaga: pin 01-B PL on the IG profile. Founder: reply to comments; note words people use for cravings. | 10 min |
 | Sun 03.01, 19:00 CET | IG post "A slip is not a failure", Jaga (moved from 29.12 so it does not compete with reel 01-B PL; founder decision 27.12). | — |
 | Mon 04.01 | Report #1 + heartbeat (section D). | 15 min |
-| 06–11.01 | No new recordings. Stories: 01-B PL (Mon), 01-B EN (Thu). Optional, founder decides: a hook variant cut from the same 01-B material (e.g. start on „Chce Ci się zapalić?”), needs ffmpeg on the Mac. | 2 × 5 min |
-| ~Thu 07.01 | Reddit progress post in one builder subreddit: real numbers (even small), "ask me anything". Check the subreddit's rules first; have the "how will you make money" answer ready (ADR-015). Founder's own words. | 30 min |
-| Mon 11–12.01 | Report #2. AlternativeTo status (14 days after submit, no resubmitting). If live: SaaSHub as the second directory. | 20 min |
+| 04–10.01 | 5 new conversations, 15 min each (did they use it in a real craving, did they come back; Launch Plan D1). Notes without names, outside the repo. | 100 min |
+| 06–11.01 | No new recordings. Jaga: Stories, 01-B EN (Thu 07.01), 01-B PL (Mon 11.01). | — |
+| Mon 11.01 | Report #2 and decision: downloads per week vs 07–27.12 by source, 01-B hook, conversations. No growth and hook <25% → no new channels, conclusions come from the conversations. AlternativeTo status (Jaga, 11–12.01, no resubmitting). | 30 min |
 | 12–15.01 | End of the peak window. Comments, Stories. | — |
 | Mon 18.01, 25.01 | Reports #3, #4. | 15 min each |
 | Sun 31.01 | **Gate**: ASC (downloads, sources), 01-B metrics per platform and language, comments; decide the next format (more motion-graphics variants or a face format). | 1 h |
 
-Budget: 0 zł. If time gets tight, cut in this order: Reddit, Stories, the optional hook variant. Never the listing.
+Budget: 0 zł. If time gets tight, cut in this order: TikTok and YT Shorts, Stories, conversations last. Never the listing.
 
-### I.6 Promotional Text 01.01 (draft, ≤170 characters, no review)
+### I.6 Promotional Text 01.01 (accepted by the founder 2026-12-27, ≤170 characters, no review)
 
-- PL: „Nowy rok bez presji i bez liczenia dni. Gdy przychodzi ochota: jedno dotknięcie, jedna mała akcja i 2 minuty. Wpadka niczego nie zeruje. Za darmo, bez konta.”
-- EN: "A new year without pressure or day counters. When a craving hits: one tap, one small action, 2 minutes. A slip doesn't reset anything. Free, no account."
+- PL: „Nowy rok bez presji i bez liczenia dni. Gdy przychodzi ochota zapalić: jedno dotknięcie, jedna mała akcja i 2 minuty. Wpadka niczego nie zeruje. Za darmo, bez konta.”
+- EN: "A new year without pressure or day counters. When a craving to smoke or vape hits: one tap, one small action, 2 minutes. A slip doesn't reset anything. Free, no account."
 - Change it back to the v1.0 text (`docs/AppStore_Listing_v1.0.md`) around 01.02.
 
 ### I.7 Out of scope until 31.01
@@ -235,7 +238,7 @@ Paid ads (Meta), Apple Search Ads, attribution SDKs, influencer deals, AI avatar
 | Scenariusz „Ochota / Kawa” (founder w kadrze, dwie postacie) | branch `claude/magical-ramanujan-qy6ug7`, `marketing/reels/rolka-1/script.md` | **wstrzymany** (decyzja foundera 2026-12-27: na razie bez nagrań z twarzą) |
 | Rolki 2 i 3 (sekcja H) | ten plik | wstrzymane |
 | Paczka AlternativeTo (opis EN, ikona, 4 zrzuty) | `~/Downloads/Pauseo-AlternativeTo.zip`; tekst skopiowany do `marketing/directories/alternativeto.md`; zrzuty już są w `docs/assets/appstore/final-en-6.3/` | gotowa, niezgłoszona; duplikatu nie znaleziono (Jaga, 27.12) |
-| Promotional Text PL/EN na 01.01 | I-PL.6 | szkic dla foundera |
+| Promotional Text PL/EN na 01.01 | I-PL.6 | zaakceptowany 2026-12-27 |
 
 ### I-PL.4 Znane ryzyka rolki 01-B (publikujemy mimo to, jako test formatu)
 
@@ -248,26 +251,29 @@ Kontrola claims tekstów na ekranie (obie wersje): bez obietnic skuteczności, l
 
 ### I-PL.5 Kalendarz
 
+> **Decyzja foundera 2026-12-27:** ludzie przed kanałami (growth brief B1, B7). Kanał główny: wyszukiwarka App Store; jeden eksperyment: rolka 01-B. Dodane: 15 osobistych wiadomości i 5 nowych rozmów. Odłożone za bramkę 31.01: Reddit, SaaSHub. Odłożone za 11.01: łączenie IG↔FB. Usunięte: wariant hooka. Czas foundera: maks. 4 h/tydz. Gdy brakuje czasu, najpierw odpadają TikTok i YT Shorts, rozmowy na końcu.
+
 | Data | Działanie | Czas foundera |
 |---|---|---|
-| pon 28.12 | Strona FB, ustawia founder: avatar, zdjęcie w tle, bio, username, przycisk akcji, przypięcie posta powitalnego, decyzja o widocznym numerze telefonu. AlternativeTo: zgłoszenie (`marketing/directories/alternativeto.md`). | 30 min |
-| wt 29.12, 19:00 CET | **01-B PL** (wszędzie ten sam plik): IG Reels i strona FB – Jaga (FB: plik wgrany bezpośrednio, za zgodą foundera; decyzja foundera 27.12), TikTok i YT Shorts – founder. Wpis w `marketing/log.md`. | 20 min |
-| śr 30.12, 19:00 CET | **01-B EN**: ten sam podział, tytuł YT po angielsku. Wpis w dzienniku. Od 30.12: founder ponawia połączenie IG↔FB (Accounts Center). | 20 min |
+| pon 28.12 | Founder: eksport ASC 07–27.12 (CSV, ze źródłami), zdania do opisów 01-B, strona FB: avatar, bio, widoczność numeru telefonu. Pozostałe ustawienia FB opcjonalne. Jaga: zgłoszenie AlternativeTo, 11:00 CET (`marketing/directories/alternativeto.md`). | 40 min |
+| 28–30.12 | 5 osobistych wiadomości dziennie do osób, które palą lub wapują (`marketing/recruitment.md`), razem 15. | 45 min |
+| wt 29.12, 19:00 CET | **01-B PL** (wszędzie ten sam plik): IG Reels i strona FB – Jaga (FB: plik wgrany bezpośrednio, za zgodą foundera; decyzja foundera 27.12), TikTok i YT Shorts – founder. Wpis w `marketing/log.md`. | 10 min |
+| śr 30.12, 19:00 CET | **01-B EN**: ten sam podział, tytuł YT po angielsku. Wpis w dzienniku. | 10 min |
 | czw 31.12 | Nic nowego. Tylko odpowiedzi na komentarze. | 5 min |
-| pt 01.01 | Noworoczny Promotional Text PL + EN w ASC (I-PL.6). 01-B PL w Relacjach IG i FB. Post noworoczny EN na IG o 16:00 CET (10:00 EST), Jaga. | 10 min |
-| sob 02.01 | Przypięcie 01-B PL na profilu IG. Odpowiedzi na komentarze; notuj słowa, jakimi ludzie opisują ochotę. | 10 min |
+| pt 01.01 | Noworoczny Promotional Text PL + EN w ASC (I-PL.6), founder. Jaga: 01-B PL w Relacjach IG i FB; post noworoczny EN na IG o 16:00 CET (10:00 EST). | 10 min |
+| sob 02.01 | Jaga: przypięcie 01-B PL na profilu IG. Founder: odpowiedzi na komentarze; notuj słowa, jakimi ludzie opisują ochotę. | 10 min |
 | nd 03.01, 19:00 CET | Post na IG „A slip is not a failure”, Jaga (przesunięty z 29.12, żeby nie konkurował z rolką 01-B PL; decyzja foundera 27.12). | — |
 | pon 04.01 | Raport nr 1 + heartbeat (sekcja D). | 15 min |
-| 06–11.01 | Bez nowych nagrań. Relacje: 01-B PL (pon), 01-B EN (czw). Opcjonalnie, decyzja foundera: wariant hooka wycięty z tego samego materiału 01-B (np. start od „Chce Ci się zapalić?”), wymaga ffmpeg na Macu. | 2 × 5 min |
-| ok. czw 07.01 | Post o postępach w jednym subreddicie dla twórców: prawdziwe liczby (nawet małe), „pytajcie”. Najpierw zasady subreddita; gotowa odpowiedź na „jak na tym zarobisz” (ADR-015). Twoimi słowami. | 30 min |
-| pon 11–12.01 | Raport nr 2. Status AlternativeTo (14 dni po zgłoszeniu, bez ponawiania). Jeśli wpis jest: SaaSHub jako drugi katalog. | 20 min |
+| 04–10.01 | 5 nowych rozmów po 15 min (czy użyli w prawdziwej chwili, czy wrócili; Launch Plan D1). Notatki bez nazwisk, poza repo. | 100 min |
+| 06–11.01 | Bez nowych nagrań. Jaga: Relacje, 01-B EN (czw 07.01), 01-B PL (pon 11.01). | — |
+| pon 11.01 | Raport nr 2 i decyzja: pobrania/tydzień vs 07–27.12 według źródeł, hook 01-B, rozmowy. Brak wzrostu i hook <25% → bez nowych kanałów, wnioski z rozmów. Status AlternativeTo (Jaga, 11–12.01, bez ponawiania). | 30 min |
 | 12–15.01 | Koniec okna szczytu. Komentarze, Relacje. | — |
 | pon 18.01, 25.01 | Raporty nr 3 i 4. | po 15 min |
 | nd 31.01 | **Bramka**: ASC (pobrania, źródła), metryki 01-B według platformy i języka, komentarze; decyzja o kolejnym formacie (kolejne warianty motion graphics albo format z twarzą). | 1 h |
 
-Budżet: 0 zł. Gdy brakuje czasu, tniemy w tej kolejności: Reddit, Relacje, opcjonalny wariant hooka. Nigdy listing.
+Budżet: 0 zł. Gdy brakuje czasu, tniemy w tej kolejności: TikTok i YT Shorts, Relacje, rozmowy na końcu. Nigdy listing.
 
-### I-PL.6 Promotional Text 01.01 (szkic, ≤170 znaków, bez review)
+### I-PL.6 Promotional Text 01.01 (zaakceptowany przez foundera 2026-12-27, ≤170 znaków, bez review)
 
 Teksty PL i EN jak w I.6. Powrót do tekstu v1.0 (`docs/AppStore_Listing_v1.0.md`) ok. 01.02.
 
