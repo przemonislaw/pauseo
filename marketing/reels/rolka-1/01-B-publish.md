@@ -50,7 +50,7 @@ Claims check: ✅ (details in plan I.4). Open decision: label „Zbliżenie ekra
 - [ ] Unzip the right language file to the phone (AirDrop).
 - [ ] Add a quiet instrumental track from the in-app library (low volume). No synthetic voice.
 - [ ] Cover: first frame („Jedna wpadka. I co teraz?” / "One slip. Now what?").
-- [ ] "Also share to Facebook": off (FB is name reservation only).
+- [ ] Facebook page https://www.facebook.com/people/Pauseoapp/61598032984622/: same file (IG "Share to Facebook" once IG is linked to the page; until then upload on the page directly). Caption: IG text without hashtags or with 2–3.
 - [ ] Caption: your own words, no "rzucisz / działa / skuteczne", no health numbers.
 - [ ] After posting: row in `marketing/log.md` with links.
 - [ ] Reply to comments within the first hour. Do not argue, no medical advice; for medication questions, point to a doctor or pharmacist.

@@ -133,7 +133,7 @@ Rolka 3 odblokowana aktualizacją ADR-018 (2026-12-02).
 
 ## I. New Year sprint (28.12.2026 → 31.01.2027) · EN
 
-> Added 2026-12-27. Founder decisions this day: reel 01-B goes live on IG **29–30.12** with no budget; **plan and reels in English and Polish**. Replaces the 29.12–15.01 rows of section C. Everything else in this plan (B, D, E, F) still applies. Polish version below (I-PL).
+> Added 2026-12-27. Founder decisions this day: reel 01-B goes live on IG **29–30.12** with no budget; **plan and reels in English and Polish**. Replaces the 29.12–15.01 rows of section C. Everything else in this plan (B, D, E, F) still applies. Polish version below (I-PL). **Update 2026-12-27 (later):** no founder-on-camera recordings for now; reel 01-B is the only promo video in this sprint. FB page exists (https://www.facebook.com/people/Pauseoapp/61598032984622/); IG account is being set up. The 6-reel gate (E/F) cannot be reached in this sprint: on 31.01 we judge 01-B alone and decide the next format.
 
 ### I.1 Why now
 
@@ -158,14 +158,14 @@ On 31.01, decide per section E/F: continue, change the hook, change the format.
 | Asset | Where | State |
 |---|---|---|
 | Reel 01-B PL + EN, 21 s, 1080×1920, 30 fps, motion graphics, **no audio track** | branch `marketing/reels-01-b`, `marketing/reels/rolka-1/Pauseo-01-B-PL-EN.zip` | ready; publish pack: `marketing/reels/rolka-1/01-B-publish.md` |
-| "Ochota / Kawa" script (founder on camera, two characters) | branch `claude/magical-ramanujan-qy6ug7`, `marketing/reels/rolka-1/script.md` | not recorded; merge to main before the recording session |
-| Reels 2 and 3 (section H) | this file | not recorded |
+| "Ochota / Kawa" script (founder on camera, two characters) | branch `claude/magical-ramanujan-qy6ug7`, `marketing/reels/rolka-1/script.md` | **on hold** (founder decision 2026-12-27: no face recordings for now) |
+| Reels 2 and 3 (section H) | this file | on hold |
 | AlternativeTo pack (EN text, icon, 4 screenshots) | `~/Downloads/Pauseo-AlternativeTo.zip`; text copied to `marketing/directories/alternativeto.md`; screenshots already in `docs/assets/appstore/final-en-6.3/` | ready, not submitted |
 | Promotional Text PL/EN for 01.01 | I.6 below | draft for the founder |
 
 ### I.4 Known risks of reel 01-B (publish anyway, as a format test)
 
-1. **No face.** ADR-018 names founder face + screen demo as the first format to test. In WowCow, static automated graphics got ~9 views per post. So 01-B is a **test of the motion-graphics format** against the founder-on-camera reels in January. Count the two formats separately at the gate.
+1. **No face.** ADR-018 names founder face + screen demo as the first format to test, and in WowCow static automated graphics got ~9 views per post. Founder decision 2026-12-27: 01-B (motion graphics) is the only promo video for now. So this sprint is a **test of the motion-graphics format**; its numbers on 31.01 decide whether the next step is more motion-graphics variants or a face format.
 2. **No audio track.** At upload, add a quiet instrumental track from the IG/TikTok library (in-app, no license work). Do not add a synthetic voice (ADR-018).
 3. **Label "Pauseo screenshot" / "Zbliżenie ekranu Pauseo"** under the timer, around 6–10 s. It reads like an honesty label, but the circle is a stylised view, not a literal screenshot. Founder decides: keep it or remove it in a later cut. Not a blocker.
 4. **One IG account, two languages.** A mixed feed may confuse both audiences. To limit that: bilingual bio, two bio links (`pauseo.app`, `pauseo.app/en`), PL and EN measured in separate rows. At the gate, decide which language leads.
@@ -176,22 +176,21 @@ On-screen text claims check (both versions): no efficacy promise, no health numb
 
 | Date | Action | Founder time |
 |---|---|---|
-| Mon 28.12 | IG checklist: creator account (Insights), bio PL/EN, 2 links. AlternativeTo: duplicate check, then submit (`marketing/directories/alternativeto.md`). | 30 min |
-| Tue 29.12, ~19:00 | **01-B PL**: IG Reels → TikTok → YT Shorts (same file, section A decision 3). Row in `marketing/log.md`. | 15 min |
-| Wed 30.12, ~19:00 CET | **01-B EN**: IG Reels → YT Shorts (EN title) → TikTok. Row in the log. | 15 min |
+| Mon 28.12 | IG (when the account exists): creator account (Insights), bio PL/EN, links `pauseo.app` + `pauseo.app/en`. FB page: bio + link check. AlternativeTo: duplicate check, then submit (`marketing/directories/alternativeto.md`). | 30 min |
+| Tue 29.12, ~19:00 | **01-B PL**: IG Reels → TikTok → YT Shorts → FB page (same file). If IG is not ready yet: the other three now, IG on the day the account works. Row in `marketing/log.md`. | 20 min |
+| Wed 30.12, ~19:00 CET | **01-B EN**: same order, YT title in EN. Row in the log. | 20 min |
 | Thu 31.12 | Nothing new. Reply to comments only. | 5 min |
-| Fri 01.01 | New Year Promotional Text PL + EN in ASC (I.6). Share 01-B PL to IG Stories. | 10 min |
-| Sat 02.01 | Merge the "Ochota" script. Recording session (~1 h): "Ochota / Kawa", reel 3 "Why I made it", "Ochota" ep. 2 (another situation: boss's email, traffic jam, boredom). | 1 h |
-| Sun 04.01 | "Ochota / Kawa" PL. | 15 min |
+| Fri 01.01 | New Year Promotional Text PL + EN in ASC (I.6). Share 01-B PL to IG and FB Stories. | 10 min |
+| Sat 02.01 | Pin 01-B PL on the IG profile. Reply to comments; note words people use for cravings. | 10 min |
 | Mon 05.01 | Report #1 + heartbeat (section D). | 15 min |
-| 06–11.01 | 3 reels, Mon/Wed/Fri: reel 3, "Ochota" ep. 2, one EN version with burned-in EN subtitles. | 3 × 15 min |
+| 06–11.01 | No new recordings. Stories: 01-B PL (Mon), 01-B EN (Thu). Optional, founder decides: a hook variant cut from the same 01-B material (e.g. start on „Chce Ci się zapalić?”), needs ffmpeg on the Mac. | 2 × 5 min |
 | ~Wed 07.01 | Reddit progress post in one builder subreddit: real numbers (even small), "ask me anything". Check the subreddit's rules first; have the "how will you make money" answer ready (ADR-015). Founder's own words. | 30 min |
 | Mon 11–12.01 | Report #2. AlternativeTo status (14 days after submit, no resubmitting). If live: SaaSHub as the second directory. | 20 min |
-| 12–15.01 | 1–2 reels. End of the peak window. | — |
+| 12–15.01 | End of the peak window. Comments, Stories. | — |
 | 19.01, 26.01 | Reports #3, #4. | 15 min each |
-| Sat 31.01 | **Gate**: ASC (downloads, sources), reel metrics per format and language, interviews, next direction. | 1 h |
+| Sat 31.01 | **Gate**: ASC (downloads, sources), 01-B metrics per platform and language, comments; decide the next format (more motion-graphics variants or a face format). | 1 h |
 
-Budget: 0 zł. If time gets tight, cut in this order: Reddit, EN versions of founder reels, number of reels (3 → 2 per week). Never the listing.
+Budget: 0 zł. If time gets tight, cut in this order: Reddit, Stories, the optional hook variant. Never the listing.
 
 ### I.6 Promotional Text 01.01 (draft, ≤170 characters, no review)
 
@@ -207,7 +206,7 @@ Paid ads (Meta), Apple Search Ads, attribution SDKs, influencer deals, AI avatar
 
 ## I-PL. Sprint noworoczny (28.12.2026 → 31.01.2027)
 
-> Dodane 2026-12-27. Decyzje foundera z tego dnia: rolka 01-B idzie na IG **29–30.12**, bez budżetu; **plan i rolki po angielsku i po polsku**. Zastępuje wiersze 29.12–15.01 z sekcji C. Reszta planu (B, D, E, F) obowiązuje.
+> Dodane 2026-12-27. Decyzje foundera z tego dnia: rolka 01-B idzie na IG **29–30.12**, bez budżetu; **plan i rolki po angielsku i po polsku**. Zastępuje wiersze 29.12–15.01 z sekcji C. Reszta planu (B, D, E, F) obowiązuje. **Aktualizacja 2026-12-27 (później):** na razie bez nagrań z twarzą foundera; rolka 01-B to jedyne wideo promocyjne w tym sprincie. Strona FB istnieje (https://www.facebook.com/people/Pauseoapp/61598032984622/); konto IG jest w trakcie zakładania. Bramki 6 rolek (E/F) nie da się osiągnąć w tym sprincie: 31.01 oceniamy samą 01-B i decydujemy o kolejnym formacie.
 
 ### I-PL.1 Dlaczego teraz
 
@@ -232,14 +231,14 @@ Paid ads (Meta), Apple Search Ads, attribution SDKs, influencer deals, AI avatar
 | Materiał | Gdzie | Stan |
 |---|---|---|
 | Rolka 01-B PL + EN, 21 s, 1080×1920, 30 kl./s, motion graphics, **bez ścieżki audio** | branch `marketing/reels-01-b`, `marketing/reels/rolka-1/Pauseo-01-B-PL-EN.zip` | gotowa; pakiet publikacji: `marketing/reels/rolka-1/01-B-publish.md` |
-| Scenariusz „Ochota / Kawa” (founder w kadrze, dwie postacie) | branch `claude/magical-ramanujan-qy6ug7`, `marketing/reels/rolka-1/script.md` | nienagrany; merge do main przed sesją nagraniową |
-| Rolki 2 i 3 (sekcja H) | ten plik | nienagrane |
+| Scenariusz „Ochota / Kawa” (founder w kadrze, dwie postacie) | branch `claude/magical-ramanujan-qy6ug7`, `marketing/reels/rolka-1/script.md` | **wstrzymany** (decyzja foundera 2026-12-27: na razie bez nagrań z twarzą) |
+| Rolki 2 i 3 (sekcja H) | ten plik | wstrzymane |
 | Paczka AlternativeTo (opis EN, ikona, 4 zrzuty) | `~/Downloads/Pauseo-AlternativeTo.zip`; tekst skopiowany do `marketing/directories/alternativeto.md`; zrzuty już są w `docs/assets/appstore/final-en-6.3/` | gotowa, niezgłoszona |
 | Promotional Text PL/EN na 01.01 | I-PL.6 | szkic dla foundera |
 
 ### I-PL.4 Znane ryzyka rolki 01-B (publikujemy mimo to, jako test formatu)
 
-1. **Brak twarzy.** ADR-018 jako pierwszy format do testu wskazuje twarz foundera + demo ekranu. W WowCow statyczne automatyczne grafiki miały ok. 9 wyświetleń na post. Dlatego 01-B to **test formatu motion graphics** przeciw rolkom z founderem w styczniu. Na bramce liczymy oba formaty osobno.
+1. **Brak twarzy.** ADR-018 jako pierwszy format do testu wskazuje twarz foundera + demo ekranu, a w WowCow statyczne automatyczne grafiki miały ok. 9 wyświetleń na post. Decyzja foundera 2026-12-27: 01-B (motion graphics) to na razie jedyne wideo promocyjne. Sprint jest więc **testem formatu motion graphics**; jego wyniki 31.01 zdecydują, czy dalej robimy warianty motion graphics, czy format z twarzą.
 2. **Brak ścieżki audio.** Przy publikacji dodaj cichy instrumentalny podkład z biblioteki IG/TikToka (w aplikacji, bez licencji). Bez syntetycznego głosu (ADR-018).
 3. **Podpis „Zbliżenie ekranu Pauseo” / „Pauseo screenshot”** pod zegarem, ok. 6–10 s. Wygląda jak etykieta uczciwości, ale koło to stylizacja, nie dosłowny zrzut. Decyzja foundera: zostawić albo usunąć w kolejnej wersji montażu. Nie blokuje publikacji.
 4. **Jedno konto IG, dwa języki.** Mieszany feed może mylić obie grupy. Żeby to ograniczyć: bio PL/EN, dwa linki w bio (`pauseo.app`, `pauseo.app/en`), PL i EN mierzone w osobnych wierszach. Na bramce decyzja, który język prowadzi.
@@ -250,22 +249,21 @@ Kontrola claims tekstów na ekranie (obie wersje): bez obietnic skuteczności, l
 
 | Data | Działanie | Czas foundera |
 |---|---|---|
-| pon 28.12 | Checklista IG: konto twórcy (Insights), bio PL/EN, 2 linki. AlternativeTo: sprawdzenie duplikatu, zgłoszenie (`marketing/directories/alternativeto.md`). | 30 min |
-| wt 29.12, ok. 19:00 | **01-B PL**: IG Reels → TikTok → YT Shorts (ten sam plik, decyzja 3 z sekcji A). Wpis w `marketing/log.md`. | 15 min |
-| śr 30.12, ok. 19:00 | **01-B EN**: IG Reels → YT Shorts (tytuł EN) → TikTok. Wpis w dzienniku. | 15 min |
+| pon 28.12 | IG (gdy konto będzie gotowe): konto twórcy (Insights), bio PL/EN, linki `pauseo.app` + `pauseo.app/en`. Strona FB: sprawdzenie bio i linku. AlternativeTo: sprawdzenie duplikatu, zgłoszenie (`marketing/directories/alternativeto.md`). | 30 min |
+| wt 29.12, ok. 19:00 | **01-B PL**: IG Reels → TikTok → YT Shorts → strona FB (ten sam plik). Jeśli IG jeszcze nie działa: pozostałe trzy teraz, IG w dniu, gdy konto ruszy. Wpis w `marketing/log.md`. | 20 min |
+| śr 30.12, ok. 19:00 | **01-B EN**: ta sama kolejność, tytuł YT po angielsku. Wpis w dzienniku. | 20 min |
 | czw 31.12 | Nic nowego. Tylko odpowiedzi na komentarze. | 5 min |
-| pt 01.01 | Noworoczny Promotional Text PL + EN w ASC (I-PL.6). 01-B PL udostępniona w Relacjach IG. | 10 min |
-| sob 02.01 | Merge scenariusza „Ochota”. Sesja nagraniowa (ok. 1 h): „Ochota / Kawa”, rolka 3 „Dlaczego to zrobiłem”, „Ochota” odc. 2 (inna sytuacja: mail od szefa, korek, nuda). | 1 h |
-| nd 04.01 | „Ochota / Kawa” PL. | 15 min |
+| pt 01.01 | Noworoczny Promotional Text PL + EN w ASC (I-PL.6). 01-B PL w Relacjach IG i FB. | 10 min |
+| sob 02.01 | Przypięcie 01-B PL na profilu IG. Odpowiedzi na komentarze; notuj słowa, jakimi ludzie opisują ochotę. | 10 min |
 | pon 05.01 | Raport nr 1 + heartbeat (sekcja D). | 15 min |
-| 06–11.01 | 3 rolki, pon/śr/pt: rolka 3, „Ochota” odc. 2, jedna wersja EN z wypalonymi napisami EN. | 3 × 15 min |
+| 06–11.01 | Bez nowych nagrań. Relacje: 01-B PL (pon), 01-B EN (czw). Opcjonalnie, decyzja foundera: wariant hooka wycięty z tego samego materiału 01-B (np. start od „Chce Ci się zapalić?”), wymaga ffmpeg na Macu. | 2 × 5 min |
 | ok. śr 07.01 | Post o postępach w jednym subreddicie dla twórców: prawdziwe liczby (nawet małe), „pytajcie”. Najpierw zasady subreddita; gotowa odpowiedź na „jak na tym zarobisz” (ADR-015). Twoimi słowami. | 30 min |
 | pon 11–12.01 | Raport nr 2. Status AlternativeTo (14 dni po zgłoszeniu, bez ponawiania). Jeśli wpis jest: SaaSHub jako drugi katalog. | 20 min |
-| 12–15.01 | 1–2 rolki. Koniec okna szczytu. | — |
+| 12–15.01 | Koniec okna szczytu. Komentarze, Relacje. | — |
 | 19.01, 26.01 | Raporty nr 3 i 4. | po 15 min |
-| sob 31.01 | **Bramka**: ASC (pobrania, źródła), metryki rolek według formatu i języka, rozmowy, dalszy kierunek. | 1 h |
+| sob 31.01 | **Bramka**: ASC (pobrania, źródła), metryki 01-B według platformy i języka, komentarze; decyzja o kolejnym formacie (kolejne warianty motion graphics albo format z twarzą). | 1 h |
 
-Budżet: 0 zł. Gdy brakuje czasu, tniemy w tej kolejności: Reddit, wersje EN rolek z founderem, liczba rolek (3 → 2 tygodniowo). Nigdy listing.
+Budżet: 0 zł. Gdy brakuje czasu, tniemy w tej kolejności: Reddit, Relacje, opcjonalny wariant hooka. Nigdy listing.
 
 ### I-PL.6 Promotional Text 01.01 (szkic, ≤170 znaków, bez review)
 
