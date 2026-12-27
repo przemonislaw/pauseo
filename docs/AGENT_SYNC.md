@@ -59,7 +59,7 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ---
 
-## Stan bieżący (aktualizacja: 2026-12-27, Claude)
+## Stan bieżący (aktualizacja: 2026-12-27, Jaga)
 
 - **IG @pauseo.app działa:** konto profesjonalne Creator, nazwa „Pauseo | Quit Smoking & Vaping”,
   bio PL/EN, linki pauseo.app + pauseo.app/en, logo ustawione.
@@ -70,7 +70,7 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 - **FB strona Pauseo.app:** istnieje, 2 posty EN (26.12). Do ręcznego ustawienia przez foundera:
   avatar, zdjęcie w tle, bio, username, przycisk akcji, przypięcie posta powitalnego, decyzja o widocznym numerze telefonu.
 - **Rolka 01-B na FB (Jaga):** PL 29.12 19:00 CET, EN 30.12 19:00 CET, plik wgrany bezpośrednio na stronę,
-  za zgodą foundera (decyzja foundera 27.12); do dodania do harmonogramu Jagi.
+  za zgodą foundera (decyzja foundera 27.12); dodane do harmonogramu Jagi 27.12.
 - **Połączenie IG↔FB / Accounts Center:** zablokowane karencją urządzenia od 27.12;
   ponowna próba foundera od 30.12 (przypomnienie ustawione).
 - **AlternativeTo:** duplikatu nie znaleziono (27.12), paczka zgłoszenia przygotowana przez Jagę;
@@ -79,6 +79,12 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
   rolka 01-B jedynym wideo; bramka 31.01.2027.
 
 ## Dziennik
+
+## 2026-12-27 · Jaga · FB w harmonogramie, profil publiczny
+- Zrobione: rolki 01-B na stronę FB dodane do harmonogramu (PL 29.12 i EN 30.12, 19:00 CET, wgranie bezpośrednie); przypomnienie o `[TWOJE]`/`[YOURS]` ustawione na 28.12 10:00 CET
+- Zrobione: profil @pauseo.app i post powitalny https://www.instagram.com/p/DhdgcxPjlYa/ widoczne publicznie bez logowania (sprawdzone 27.12)
+- Zaplanowane: IG bez zmian — rolki 29–30.12 19:00 CET, post noworoczny 01.01 16:00 CET, post o wpadce 03.01 19:00 CET; raporty 04/11/18/25.01, bramka 31.01
+- Czeka na foundera: zdania `[TWOJE]`/`[YOURS]` do 29.12 18:00 CET, inaczej pytanie o publikację bez nich
 
 ## 2026-12-27 · Claude · plan zgodny ze stanem
 - Zrobione: 8 rozjazdów poprawionych w planie I/I-PL (founder 27.12: „akceptuję” całą tabelę), m.in. IG działa, post 03.01, raporty w poniedziałki 04/18/25.01; odwołania w `CLAUDE.md` i `Next_Session_Prompt.md`; reguła IG/FB w `Claude_Workflow.md`
