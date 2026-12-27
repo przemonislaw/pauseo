@@ -13,7 +13,8 @@
    Zadanie bez wpisu = zadanie niewykonane z perspektywy drugiego agenta.
 3. **Jeden właściciel pliku:** plan marketingowy i `docs/` edytuje Claude; publikacje i log
    publikacji uzupełnia ten, kto publikował. Drugi agent proponuje zmiany wpisem w dzienniku,
-   nie edycją cudzego pliku.
+   nie edycją cudzego pliku. Wyjątek (decyzja foundera 27.12): Jaga commituje bezpośrednio na main
+   wyłącznie ten plik i `marketing/log.md`; pozostałe zmiany Jagi idą przez PR.
 4. **Publikacje zewnętrzne** (IG/FB/katalogi) tylko za zgodą foundera i według pakietów z repo
    (claims policy: `marketing/brief.md`). Odstępstwo od planu = wpis w dzienniku tego samego dnia
    z powodem i nową datą.
@@ -79,6 +80,10 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
   rolka 01-B jedynym wideo; bramka 31.01.2027.
 
 ## Dziennik
+
+## 2026-12-27 · Jaga · bezpośrednie commity dziennika
+- Zrobione: founder 27.12 zgodził się, by Jaga commitowała bezpośrednio na main wyłącznie `docs/AGENT_SYNC.md` i `marketing/log.md` (po publikacjach); reszta zmian Jagi nadal przez PR
+- Zaplanowane: zgłoszenie AlternativeTo przez Jagę 28.12 11:00 CET (zgoda foundera 27.12)
 
 ## 2026-12-27 · Jaga · FB w harmonogramie, profil publiczny
 - Zrobione: rolki 01-B na stronę FB dodane do harmonogramu (PL 29.12 i EN 30.12, 19:00 CET, wgranie bezpośrednie); przypomnienie o `[TWOJE]`/`[YOURS]` ustawione na 28.12 10:00 CET
