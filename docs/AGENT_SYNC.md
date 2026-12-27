@@ -1,0 +1,89 @@
+# AGENT_SYNC — synchronizacja Jaga ↔ Claude Code
+
+> Cel: żaden agent nie zgaduje stanu projektu. Repo jest jedynym wspólnym źródłem prawdy;
+> czaty i pamięci agentów nie są widoczne dla drugiego agenta.
+> Ten plik ma dwie części: **Stan bieżący** (nadpisywany, max 30 linii) i **Dziennik** (dopisywany, najnowsze na górze).
+
+## Kontrakt (obowiązuje obu agentów)
+
+1. **Start sesji:** przeczytaj ten plik (Stan + ostatnie 5 wpisów dziennika), potem `CLAUDE.md`
+   i dokument właściwy dla zadania. Jeśli wpis jest starszy niż 7 dni i dotyczy Twojego zadania,
+   zweryfikuj go u źródła (konto, strona, repo), zanim na nim polegasz.
+2. **Koniec zadania:** zaktualizuj Stan bieżący i dopisz wpis do dziennika w formacie poniżej.
+   Zadanie bez wpisu = zadanie niewykonane z perspektywy drugiego agenta.
+3. **Jeden właściciel pliku:** plan marketingowy i `docs/` edytuje Claude; publikacje i log
+   publikacji uzupełnia ten, kto publikował. Drugi agent proponuje zmiany wpisem w dzienniku,
+   nie edycją cudzego pliku.
+4. **Publikacje zewnętrzne** (IG/FB/katalogi) tylko za zgodą foundera i według pakietów z repo
+   (claims policy: `marketing/brief.md`). Odstępstwo od planu = wpis w dzienniku tego samego dnia
+   z powodem i nową datą.
+5. **Decyzje foundera** zapisuj z datą i zakresem („founder 27.12: bez nagrań z twarzą w sprincie”).
+   Krótka odpowiedź foundera („tak”, „przesuń”) jest decyzją — dopisz, czego dotyczyła.
+6. **Konflikt plan ↔ rzeczywistość:** zgłoś wpisem `⚠ ROZJAZD` i zapytaj foundera. Nie poprawiaj
+   po cichu cudzego obszaru. Rozjazd bez decyzji foundera po 48 h blokuje tylko zależne zadanie,
+   nie cały sprint.
+7. **Definicja „zrobione”:** link lub dowód weryfikacji (URL posta, wynik testu, status zgłoszenia).
+   „Zaplanowane” podaje datę, godzinę i strefę. „Czeka na foundera” podaje dokładnie jedną decyzję
+   do podjęcia i termin, po którym zadanie traci sens.
+
+## Podział ról (RACI w skrócie)
+
+| Obszar | Jaga | Claude | Founder |
+|---|---|---|---|
+| Kod, testy, CI, strona | weryfikuje na żywo | wykonuje | akceptuje zakres |
+| `docs/`, plany, pakiety publikacji | czyta, zgłasza rozjazdy | pisze | decyduje |
+| IG/FB: profil, posty, rolki, harmonogram, przypomnienia | wykonuje | przygotowuje materiały | zgoda na publikację |
+| TikTok/YT Shorts | przypomina, opisuje pakiet | pakiet w repo | publikuje ręcznie |
+| Katalogi (AlternativeTo…), research, metryki social | przygotowuje, raportuje | wpisuje do planu | zgoda na zgłoszenie |
+| App Store Connect, konta, płatności | — | instrukcje krok po kroku | wykonuje |
+
+## Format wpisu dziennika
+
+```
+## RRRR-MM-DD · Jaga|Claude · <temat w 3–6 słowach>
+- Zrobione: <co + link/dowód>
+- Zaplanowane: <co, data, godzina, strefa> (opcjonalnie)
+- Czeka na foundera: <jedna decyzja + termin> (opcjonalnie)
+- Rozjazd z planem: <co i dlaczego> (opcjonalnie)
+```
+
+Max 6 linii na wpis. Bez historii czatu, bez uzasadnień dłuższych niż zdanie.
+Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.md` przy bramce decyzyjnej.
+
+## Kadencja
+
+- **Po każdym zadaniu:** wpis w dzienniku (ten sam dzień).
+- **Poniedziałek:** raport tygodniowy sprintu (metryki wg `docs/Marketing_Plan_v0.1.md` D) —
+  Jaga zbiera liczby social, Claude wpisuje wnioski do planu.
+- **Bramka 31.01.2027:** przegląd tego pliku, archiwizacja, decyzja o formacie i języku wiodącym.
+
+---
+
+## Stan bieżący (aktualizacja: 2026-12-27, Jaga)
+
+- **IG @pauseo.app działa:** konto profesjonalne Creator, nazwa „Pauseo | Quit Smoking & Vaping”,
+  bio PL/EN, linki pauseo.app + pauseo.app/en, logo ustawione.
+  Post powitalny EN: https://www.instagram.com/p/DhdgcxPjlYa/ (27.12).
+- **Zaplanowane publikacje IG (Jaga):** rolka 01-B PL 29.12 19:00 CET; rolka 01-B EN 30.12 19:00 CET;
+  post noworoczny EN 01.01 10:00 EST; post „A slip is not a failure” 03.01 19:00 CET
+  (przesunięty z 29.12, żeby nie kanibalizować rolki PL — decyzja foundera 27.12).
+- **FB strona Pauseo.app:** istnieje, 2 posty EN (26.12). Do ręcznego ustawienia przez foundera:
+  avatar, zdjęcie w tle, bio, username, przycisk akcji, przypięcie posta powitalnego, decyzja o widocznym numerze telefonu.
+- **Połączenie IG↔FB / Accounts Center:** zablokowane karencją urządzenia od 27.12;
+  ponowna próba foundera od 30.12 (przypomnienie ustawione).
+- **AlternativeTo:** duplikatu nie znaleziono (27.12), paczka zgłoszenia przygotowana przez Jagę;
+  zgłoszenie planowane 28.12, kontrola statusu 11–12.01.
+- **Sprint:** plan `docs/Marketing_Plan_v0.1.md` sekcja I/I-PL; bez nagrań z twarzą (founder 27.12);
+  rolka 01-B jedynym wideo; bramka 31.01.2027.
+
+## Dziennik
+
+## 2026-12-27 · Jaga · start synchronizacji i stan IG/FB
+- Zrobione: @pauseo.app odzyskane po zawieszeniu, połączone z Jagą, konto profesjonalne Creator,
+  bio PL/EN + 2 linki, post powitalny https://www.instagram.com/p/DhdgcxPjlYa/
+- Zaplanowane: rolki 01-B PL 29.12 19:00 CET i EN 30.12 19:00 CET (IG); post noworoczny 01.01 10:00 EST;
+  post o wpadce 03.01 19:00 CET; przypomnienia godzinę przed publikacjami
+- Czeka na foundera: zgłoszenie AlternativeTo 28.12 (paczka gotowa); TikTok/YT Shorts 29–30.12 ręcznie;
+  ręczne ustawienia strony FB; próba Accounts Center od 30.12
+- Rozjazd z planem: plan zakładał IG „w trakcie zakładania” i post o wpadce 29.12 — IG działa,
+  post przesunięty na 03.01 za zgodą foundera
