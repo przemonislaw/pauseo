@@ -60,7 +60,7 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ---
 
-## Stan bieżący (aktualizacja: 2026-12-28, Jaga)
+## Stan bieżący (aktualizacja: 2026-12-28, Claude)
 
 - **IG @pauseo.app działa:** konto profesjonalne Creator, nazwa „Pauseo | Quit Smoking & Vaping”,
   bio PL/EN, linki pauseo.app + pauseo.app/en, logo ustawione.
@@ -68,20 +68,24 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 - **Zaplanowane publikacje IG (Jaga):** rolka 01-B PL 29.12 19:00 CET; rolka 01-B EN 30.12 19:00 CET;
   post noworoczny EN 01.01 10:00 EST; post „A slip is not a failure” 03.01 19:00 CET
   (przesunięty z 29.12, żeby nie kanibalizować rolki PL — decyzja foundera 27.12).
-- **FB strona Pauseo.app:** istnieje, 2 posty EN (26.12). Do ręcznego ustawienia przez foundera:
-  avatar, zdjęcie w tle, bio, username, przycisk akcji, przypięcie posta powitalnego, decyzja o widocznym numerze telefonu.
+- **FB strona Pauseo.app:** ustawiona 28.12 (avatar, tło, bio EN, przycisk do App Store, przypięty post powitalny,
+  bez publicznego numeru telefonu). Brak nazwy użytkownika i długiego opisu: FB nie pokazuje tych pól.
 - **Rolka 01-B na FB (Jaga):** PL 29.12 19:00 CET, EN 30.12 19:00 CET, plik wgrany bezpośrednio na stronę,
   za zgodą foundera (decyzja foundera 27.12); dodane do harmonogramu Jagi 27.12.
 - **Połączenie IG↔FB / Accounts Center:** zablokowane karencją urządzenia od 27.12;
   ponowna próba foundera odłożona na po 11.01 (decyzja foundera 27.12).
-- **AlternativeTo:** NIE zgłoszone — próba 28.12 zatrzymana na logowaniu (brak zapisanego loginu,
-  sesja zaplanowana bez bezpiecznego formularza); nic nie wysłano, duplikatu w „My submissions” nie sprawdzono.
-  Czeka na foundera: logowanie w czacie z Jagą albo ręczne zgłoszenie z paczki; kontrola statusu 14 dni po zgłoszeniu.
+- **AlternativeTo:** zgłoszone 28.12, status „Normal queue”; kontrola ok. 11.01, bez ponawiania.
+- **App Store:** za mało ocen, żeby sklep pokazał średnią (PL i US, sprawdzone 28.12); danych o pobraniach jeszcze nie ma (founder 28.12).
 - **Sprint:** plan `docs/Marketing_Plan_v0.1.md` sekcja I/I-PL; bez nagrań z twarzą (founder 27.12);
   rolka 01-B jedynym wideo; bramka 31.01.2027. Ludzie przed kanałami (founder 27.12): 15 wiadomości 28–30.12,
   5 rozmów 04–10.01; Reddit i SaaSHub po bramce, bez wariantu hooka.
 
 ## Dziennik
+
+## 2026-12-28 · Claude · Stan bieżący zgodny z dziennikiem
+- Zrobione: ⚠ ROZJAZD usunięty na prośbę foundera (28.12) — Stan podawał FB i AlternativeTo jako niegotowe, wpisy Jagi z 28.12 mówią, że są zrobione; oceny w App Store sprawdzone na apps.apple.com (PL, US)
+- Zaplanowane: bez zmian w harmonogramie; po 7 dniach od publikacji (05–06.01) Jaga zbiera wyświetlenia i % widzów po 3 s dla 01-B PL i EN
+- Czeka na foundera: pobrania 07–27.12 z App Store Connect → Trends (zero też jest wynikiem), do raportu 04.01
 
 ## 2026-12-28 · Jaga · strona FB ustawiona
 - Zrobione: strona FB Pauseo.app ustawiona 28.12 — avatar, zdjęcie w tle, bio EN, przycisk „Learn more” do App Store, przypięty post powitalny, publiczny numer telefonu usunięty
