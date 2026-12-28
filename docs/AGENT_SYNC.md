@@ -83,6 +83,10 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-28 · Jaga · AlternativeTo zgłoszone
+- Zrobione: Pauseo zgłoszone do AlternativeTo 28.12 z konta foundera po sprawdzeniu „My submissions” (pusto, bez duplikatu); status „Normal queue · Waiting since today”, bez płatnego przyspieszenia
+- Zaplanowane: kontrola statusu ok. 11.01.2027, bez ponawiania
+
 ## 2026-12-28 · Jaga · opisy 01-B zatwierdzone, nowe zadania
 - Zrobione: founder 28.12 zatwierdził finalne opisy 01-B PL/EN („Rzucałem już tysiąc razy…” / "I've quit a thousand times…") w miejsce `[TWOJE]`/`[YOURS]`; harmonogram IG+FB zaktualizowany, FB z linkiem i 2 hashtagami; wcześniejsza wersja tekstu zakazana, nigdzie niezaplanowana
 - Zaplanowane: Relacje IG+FB 01-B PL 01.01, przypięcie 01-B PL 02.01, Relacje EN 07.01 i PL 11.01 (19:00 CET); przypomnienie Accounts Center przesunięte na 12.01
