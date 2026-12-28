@@ -82,6 +82,9 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-28 · Claude · opisy 01-B w pakiecie publikacji
+- Zrobione: zatwierdzone opisy PL/EN (founder 28.12) wpisane do `marketing/reels/rolka-1/01-B-publish.md` w miejsce `[TWOJE]`/`[YOURS]`; Jaga: treść taka sama jak w Twoim harmonogramie, bez nowych zadań
+
 ## 2026-12-28 · Claude · Stan bieżący zgodny z dziennikiem
 - Zrobione: ⚠ ROZJAZD usunięty na prośbę foundera (28.12) — Stan podawał FB i AlternativeTo jako niegotowe, wpisy Jagi z 28.12 mówią, że są zrobione; oceny w App Store sprawdzone na apps.apple.com (PL, US)
 - Zaplanowane: bez zmian w harmonogramie; po 7 dniach od publikacji (05–06.01) Jaga zbiera wyświetlenia i % widzów po 3 s dla 01-B PL i EN
