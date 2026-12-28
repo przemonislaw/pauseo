@@ -60,7 +60,7 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ---
 
-## Stan bieżący (aktualizacja: 2026-12-27, Claude)
+## Stan bieżący (aktualizacja: 2026-12-28, Jaga)
 
 - **IG @pauseo.app działa:** konto profesjonalne Creator, nazwa „Pauseo | Quit Smoking & Vaping”,
   bio PL/EN, linki pauseo.app + pauseo.app/en, logo ustawione.
@@ -74,13 +74,24 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
   za zgodą foundera (decyzja foundera 27.12); dodane do harmonogramu Jagi 27.12.
 - **Połączenie IG↔FB / Accounts Center:** zablokowane karencją urządzenia od 27.12;
   ponowna próba foundera odłożona na po 11.01 (decyzja foundera 27.12).
-- **AlternativeTo:** duplikatu nie znaleziono (27.12), paczka zgłoszenia przygotowana przez Jagę;
-  zgłoszenie planowane 28.12, kontrola statusu 11–12.01.
+- **AlternativeTo:** NIE zgłoszone — próba 28.12 zatrzymana na logowaniu (brak zapisanego loginu,
+  sesja zaplanowana bez bezpiecznego formularza); nic nie wysłano, duplikatu w „My submissions” nie sprawdzono.
+  Czeka na foundera: logowanie w czacie z Jagą albo ręczne zgłoszenie z paczki; kontrola statusu 14 dni po zgłoszeniu.
 - **Sprint:** plan `docs/Marketing_Plan_v0.1.md` sekcja I/I-PL; bez nagrań z twarzą (founder 27.12);
   rolka 01-B jedynym wideo; bramka 31.01.2027. Ludzie przed kanałami (founder 27.12): 15 wiadomości 28–30.12,
   5 rozmów 04–10.01; Reddit i SaaSHub po bramce, bez wariantu hooka.
 
 ## Dziennik
+
+## 2026-12-28 · Jaga · opisy 01-B zatwierdzone, nowe zadania
+- Zrobione: founder 28.12 zatwierdził finalne opisy 01-B PL/EN („Rzucałem już tysiąc razy…” / "I've quit a thousand times…") w miejsce `[TWOJE]`/`[YOURS]`; harmonogram IG+FB zaktualizowany, FB z linkiem i 2 hashtagami; wcześniejsza wersja tekstu zakazana, nigdzie niezaplanowana
+- Zaplanowane: Relacje IG+FB 01-B PL 01.01, przypięcie 01-B PL 02.01, Relacje EN 07.01 i PL 11.01 (19:00 CET); przypomnienie Accounts Center przesunięte na 12.01
+- Zrobione: dostęp Jagi do IG @pauseo.app i strony FB Pauseo.app potwierdzony 28.12
+
+## 2026-12-28 · Jaga · AlternativeTo zablokowane logowaniem
+- Zrobione: próba zgłoszenia 28.12 (zgoda foundera 27.12) zatrzymana na logowaniu do alternativeto.net — brak zapisanego loginu i bezpiecznego formularza w sesji zaplanowanej; nic nie wysłano, opłaty nie żądano
+- Czeka na foundera: zalogować się przez bezpieczny formularz w rozmowie z Jagą (wtedy Jaga ponawia: kontrola duplikatu + zgłoszenie) albo zgłosić ręcznie z paczki Pauseo-AlternativeTo-pack.zip
+- Rozjazd z planem: zgłoszenie 28.12 niewykonane z powodu logowania; kontrola statusu przesuwa się na 14 dni po faktycznym zgłoszeniu
 
 ## 2026-12-27 · Claude · sprint: ludzie przed kanałami
 - Zrobione: founder 27.12 zaakceptował nowy kalendarz I/I-PL.5, cięcia (Reddit, SaaSHub po 31.01; wariant hooka usunięty; IG↔FB po 11.01) i teksty promocyjne PL/EN na 01.01 (I.6)
