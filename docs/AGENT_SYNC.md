@@ -83,6 +83,10 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-28 · Jaga · strona FB ustawiona
+- Zrobione: strona FB Pauseo.app ustawiona 28.12 — avatar, zdjęcie w tle, bio EN, przycisk „Learn more” do App Store, przypięty post powitalny, publiczny numer telefonu usunięty
+- Zablokowane: brak pola długiego opisu About i nazwy użytkownika strony w nowym doświadczeniu FB (sprawdzone ustawienia, Business Suite, Centrum kont); adres facebook.com/pauseo.app wolny, strona działa pod /p/Pauseoapp-61598032984622
+
 ## 2026-12-28 · Jaga · AlternativeTo zgłoszone
 - Zrobione: Pauseo zgłoszone do AlternativeTo 28.12 z konta foundera po sprawdzeniu „My submissions” (pusto, bez duplikatu); status „Normal queue · Waiting since today”, bez płatnego przyspieszenia
 - Zaplanowane: kontrola statusu ok. 11.01.2027, bez ponawiania
