@@ -60,7 +60,7 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ---
 
-## Stan bieżący (aktualizacja: 2026-12-28, Claude)
+## Stan bieżący (aktualizacja: 2026-12-29, Claude)
 
 - **IG @pauseo.app działa:** konto profesjonalne Creator, nazwa „Pauseo | Quit Smoking & Vaping”,
   bio PL/EN, linki pauseo.app + pauseo.app/en, logo ustawione.
@@ -76,11 +76,17 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
   ponowna próba foundera odłożona na po 11.01 (decyzja foundera 27.12).
 - **AlternativeTo:** zgłoszone 28.12, status „Normal queue”; kontrola ok. 11.01, bez ponawiania.
 - **App Store:** za mało ocen, żeby sklep pokazał średnią (PL i US, sprawdzone 28.12); danych o pobraniach jeszcze nie ma (founder 28.12).
+- **Strona pauseo.app:** praktyki SEO/GEO z audytu Jagi wdrożone 29.12 (FAQ, answer-first, sameAs, daty); nowe strony po bramce 31.01.
 - **Sprint:** plan `docs/Marketing_Plan_v0.1.md` sekcja I/I-PL; bez nagrań z twarzą (founder 27.12);
   rolka 01-B jedynym wideo; bramka 31.01.2027. Ludzie przed kanałami (founder 27.12): 15 wiadomości 28–30.12,
   5 rozmów 04–10.01; Reddit i SaaSHub po bramce, bez wariantu hooka.
 
 ## Dziennik
+
+## 2026-12-29 · Claude · SEO/GEO wdrożone na stronie
+- Zrobione (diff zaakceptowany przez foundera 29.12): FAQPage schema + widoczne FAQ w 4 artykułach, answer-first, sameAs (IG, FB, App Store) na `/` i `/en`, daty i `lastmod` 29.12; `/privacy` i `/support` bez zmiany daty, bo treść ta sama; dodany margines tekstu na telefonie. `scripts/check_web.sh --release` na żywo: 20/20
+- Zaplanowane (Jaga): sprawdzić, czy adres FB z sameAs https://www.facebook.com/p/Pauseoapp-61598032984622/ otwiera się bez logowania
+- Czeka na foundera: prośba o ponowną indeksację 4 artykułów w Google Search Console, do 31.12 (przed szczytem noworocznym)
 
 ## 2026-12-29 · Jaga · SEO/GEO: audyt i praktyki dla Claude'a
 - Zrobione: audyt SEO/GEO strony 29.12 — baza mocna (JSON-LD, FAQ, llms.txt, robots dla crawlerów AI, artykuły pod intencję); praktyki spisane u Jagi (workspace/pauseo/seo-geo-praktyki-2026-12-29.md)
