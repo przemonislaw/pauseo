@@ -83,6 +83,10 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-29 · Jaga · Rolka 01-B PL na IG opublikowana
+- Zrobione: rolka 01-B PL na @pauseo.app — https://www.instagram.com/reel/Dhi2Cb3zTcV/ (finalny opis foundera); link w marketing/log.md. FB PL: https://facebook.com/reel/1984676052515445/
+- Otwarte: TikTok i YT Shorts PL po stronie foundera (linki do logu po wgraniu); rolka EN IG+FB 30.12 19:00 CET
+
 ## 2026-12-29 · Jaga · Rolka 01-B PL na FB opublikowana; IG czeka na zgodę
 - Zrobione: rolka 01-B PL na stronie FB Pauseo.app — https://facebook.com/reel/1984676052515445/ (finalny opis foundera, wersja z audio); link w marketing/log.md
 - Otwarte: publikacja IG PL czeka na zatwierdzenie karty zgody przez foundera; jutrzejsza rolka EN IG przełączona na wersję z audio + okładka
