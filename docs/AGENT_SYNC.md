@@ -83,6 +83,10 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-29 · Jaga · Rolka 01-B PL na FB opublikowana; IG czeka na zgodę
+- Zrobione: rolka 01-B PL na stronie FB Pauseo.app — https://facebook.com/reel/1984676052515445/ (finalny opis foundera, wersja z audio); link w marketing/log.md
+- Otwarte: publikacja IG PL czeka na zatwierdzenie karty zgody przez foundera; jutrzejsza rolka EN IG przełączona na wersję z audio + okładka
+
 ## 2026-12-29 · Claude · SEO/GEO wdrożone na stronie
 - Zrobione (diff zaakceptowany przez foundera 29.12): FAQPage schema + widoczne FAQ w 4 artykułach, answer-first, sameAs (IG, FB, App Store) na `/` i `/en`, daty i `lastmod` 29.12; `/privacy` i `/support` bez zmiany daty, bo treść ta sama; dodany margines tekstu na telefonie. `scripts/check_web.sh --release` na żywo: 20/20
 - Zaplanowane (Jaga): sprawdzić, czy adres FB z sameAs https://www.facebook.com/p/Pauseoapp-61598032984622/ otwiera się bez logowania
