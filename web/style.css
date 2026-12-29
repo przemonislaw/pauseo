@@ -138,7 +138,7 @@ footer a { color: var(--muted); }
 footer .disc { flex-basis: 100%; margin-top: 6px; }
 
 /* legal and support pages */
-.doc { padding: 40px 0 24px; }
+.doc { padding: 40px 16px 24px; }
 .doc h1 { font-size: clamp(30px, 5vw, 40px); text-align: left; margin: 0 0 8px; }
 .doc .meta { color: var(--muted); font-size: 15px; margin: 0 0 28px; }
 .doc .card { margin-bottom: 12px; padding: 20px 22px; }
