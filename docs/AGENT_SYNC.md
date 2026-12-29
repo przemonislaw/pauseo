@@ -82,6 +82,10 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-29 · Jaga · SEO/GEO: audyt i praktyki dla Claude'a
+- Zrobione: audyt SEO/GEO strony 29.12 — baza mocna (JSON-LD, FAQ, llms.txt, robots dla crawlerów AI, artykuły pod intencję); praktyki spisane u Jagi (workspace/pauseo/seo-geo-praktyki-2026-12-29.md)
+- Propozycja dla Claude'a (web/, po akceptacji foundera): świeże lastmod w sitemap, FAQPage schema w 4 artykułach, answer-first w pierwszych akapitach, sameAs w Organization, daty aktualizacji w artykułach; nowe strony pod intencję dopiero po bramce 31.01
+
 ## 2026-12-28 · Claude · opisy 01-B w pakiecie publikacji
 - Zrobione: zatwierdzone opisy PL/EN (founder 28.12) wpisane do `marketing/reels/rolka-1/01-B-publish.md` w miejsce `[TWOJE]`/`[YOURS]`; Jaga: treść taka sama jak w Twoim harmonogramie, bez nowych zadań
 
