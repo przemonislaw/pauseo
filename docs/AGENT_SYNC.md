@@ -88,6 +88,10 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 - Zrobione: rolka 01-B EN na stronie FB Pauseo.app — https://facebook.com/reel/1181390364597839/ (finalny opis foundera z 28.12, wersja z cichą ścieżką audio); link w marketing/log.md
 - Otwarte: TikTok i YT Shorts EN po stronie foundera (linki do logu po wgraniu)
 
+## 2026-12-30 · Jaga · Rolka 01-B EN na IG opublikowana
+- Zrobione: rolka 01-B EN na @pauseo.app — https://www.instagram.com/reel/DhlRSRWOo2F/ (finalny opis foundera, wersja z audio i okładką); link w marketing/log.md
+- Otwarte: TikTok i YT Shorts EN po stronie foundera (linki do logu po wgraniu)
+
 ## 2026-12-30 · Jaga · Wnioski z lekcji Duolingo dla strategii Pauseo (decyzja foundera)
 - Potwierdzone filary (już w strategii): krótkie sesje (2 min), darmowy core i monetyzacja później, wzrost organiczny/word-of-mouth zamiast płatnych kampanii
 - Do dodania po bramce: motywacja ponad treść (hook emocjonalny, nie edukacyjny); charakter marki jako odpowiednik mascota (znak pauzy + ton „bez wstydu”, bez AI-awatara); dyscyplina testów — jeden eksperyment naraz, mierzony; prawo do powiadomień tylko po wartości, nigdy presja
