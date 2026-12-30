@@ -60,7 +60,7 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ---
 
-## Stan bieżący (aktualizacja: 2026-12-29, Claude)
+## Stan bieżący (aktualizacja: 2026-12-30, Claude)
 
 - **IG @pauseo.app działa:** konto profesjonalne Creator, nazwa „Pauseo | Quit Smoking & Vaping”,
   bio PL/EN, linki pauseo.app + pauseo.app/en, logo ustawione.
@@ -77,11 +77,19 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 - **AlternativeTo:** zgłoszone 28.12, status „Normal queue”; kontrola ok. 11.01, bez ponawiania.
 - **App Store:** za mało ocen, żeby sklep pokazał średnią (PL i US, sprawdzone 28.12); danych o pobraniach jeszcze nie ma (founder 28.12).
 - **Strona pauseo.app:** praktyki SEO/GEO z audytu Jagi wdrożone 29.12 (FAQ, answer-first, sameAs, daty); nowe strony po bramce 31.01.
+- **HyperFrames:** test zaakceptowany przez foundera 30.12; rolka testowa poza sprintem, nie publikować bez osobnej zgody.
 - **Sprint:** plan `docs/Marketing_Plan_v0.1.md` sekcja I/I-PL; bez nagrań z twarzą (founder 27.12);
   rolka 01-B jedynym wideo; bramka 31.01.2027. Ludzie przed kanałami (founder 27.12): 15 wiadomości 28–30.12,
   5 rozmów 04–10.01; Reddit i SaaSHub po bramce, bez wariantu hooka.
 
 ## Dziennik
+
+## 2026-12-30 · Claude · Test HyperFrames: rolka testowa zaakceptowana
+- Zrobione: rolka PL 18 s, 1080×1920, 30 kl./s, cichy ambient (−22 LUFS), render lokalny, kontrola HyperFrames 0 błędów; founder zaakceptował test 30.12. Plik MP4 ma founder, nie ma go w repo
+- Czas produkcji: ok. 5 min od sprawdzenia narzędzi do gotowego MP4 (sam render ok. 40 s); bez czasu akceptacji
+- Kryterium Jagi: czytelniej — tak w ocenie Claude'a (teksty poza interfejsem Reels/TikTok/Shorts, w 01-B adres i przycisk pobrania są niżej); szybciej — nierozstrzygnięte, brak zmierzonego czasu 01-B
+- Uwaga: akceptacja dotyczy testu, nie publikacji; bez zgody foundera rolki nie publikować, sprint bez zmian (01-B jedynym wideo)
+- Technicznie: HyperFrames 0.10.82, skille poza repo (w nowej sesji instalacja od nowa), telemetria wyłączona, bez konta HeyGen
 
 ## 2026-12-30 · Jaga · Plan: test HyperFrames do rolek motion graphics (po bramce)
 - Kontekst: founder pytał o narzędzia do generowania filmów (ranking Claude skills); werdykt Jagi: HyperFrames (HeyGen, Apache 2.0, HTML→MP4, lokalnie) najlepiej pasuje do formatu 01-B; Remotion Skills i FFmpeg Skill jako zaplecze; OpenMontage/explainery pominięte (ciężkie / syntetyczny głos sprzeczny z briefem)
