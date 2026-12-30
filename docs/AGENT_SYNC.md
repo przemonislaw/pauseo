@@ -84,6 +84,11 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-30 · Jaga · Wnioski z lekcji Duolingo dla strategii Pauseo (decyzja foundera)
+- Potwierdzone filary (już w strategii): krótkie sesje (2 min), darmowy core i monetyzacja później, wzrost organiczny/word-of-mouth zamiast płatnych kampanii
+- Do dodania po bramce: motywacja ponad treść (hook emocjonalny, nie edukacyjny); charakter marki jako odpowiednik mascota (znak pauzy + ton „bez wstydu”, bez AI-awatara); dyscyplina testów — jeden eksperyment naraz, mierzony; prawo do powiadomień tylko po wartości, nigdy presja
+- Świadomie odrzucone (pozycjonowanie): streaki dzienne i guilt-trip (sprzeczne z „wpadka niczego nie zeruje” — licznik przetrwanych cravingów to anty-streak), gamifikacja i rywalizacja społeczna, optymalizacja pod codzienny powrót (cel: wracać coraz rzadziej)
+
 ## 2026-12-30 · Claude · Test HyperFrames: rolka testowa zaakceptowana
 - Zrobione: rolka PL 18 s, 1080×1920, 30 kl./s, cichy ambient (−22 LUFS), render lokalny, kontrola HyperFrames 0 błędów; founder zaakceptował test 30.12. Plik MP4 ma founder, nie ma go w repo
 - Czas produkcji: ok. 5 min od sprawdzenia narzędzi do gotowego MP4 (sam render ok. 40 s); bez czasu akceptacji
