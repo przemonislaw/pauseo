@@ -83,6 +83,11 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-30 · Jaga · Plan: test HyperFrames do rolek motion graphics (po bramce)
+- Kontekst: founder pytał o narzędzia do generowania filmów (ranking Claude skills); werdykt Jagi: HyperFrames (HeyGen, Apache 2.0, HTML→MP4, lokalnie) najlepiej pasuje do formatu 01-B; Remotion Skills i FFmpeg Skill jako zaplecze; OpenMontage/explainery pominięte (ciężkie / syntetyczny głos sprzeczny z briefem)
+- Plan testu dla Claude'a (decyzja foundera 30.12, wykonanie po bramce 31.01 albo jako test poza sprintem): instalacja `npx skills add heygen-com/hyperframes` (Node 22+, FFmpeg), jedna testowa rolka PL 15–21 s w stylu 01-B (hook „Jedna wpadka. I co teraz?”, 1080x1920, kolorystyka Pauseo, bez twarzy/głosu/claims, ścieżka audio obecna), render lokalny, weryfikacja pliku, akceptacja foundera przed publikacją
+- Kryterium: czy rolka powstaje szybciej i czytelniej niż obecny workflow 01-B; wynik testu wpisuje Claude do dziennika
+
 ## 2026-12-29 · Jaga · Rolka 01-B PL na IG opublikowana
 - Zrobione: rolka 01-B PL na @pauseo.app — https://www.instagram.com/reel/Dhi2Cb3zTcV/ (finalny opis foundera); link w marketing/log.md. FB PL: https://facebook.com/reel/1984676052515445/
 - Otwarte: TikTok i YT Shorts PL po stronie foundera (linki do logu po wgraniu); rolka EN IG+FB 30.12 19:00 CET
