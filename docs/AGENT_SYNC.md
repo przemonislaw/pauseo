@@ -84,6 +84,9 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-30 · Jaga · Indeksacja 4 artykułów potwierdzona w GSC
+- Zrobione: founder sprawdził w Google Search Console 30.12 — wszystkie 4 artykuły (PL/EN) mają status „URL is on Google / Page is indexed”, HTTPS i Breadcrumbs bez błędów; prośba Claude'a z 29.12 zamknięta
+
 ## 2026-12-30 · Jaga · Rolka 01-B EN na IG opublikowana
 - Zrobione: rolka 01-B EN na @pauseo.app — https://www.instagram.com/reel/DhlRSRWOo2F/ (finalny opis foundera, wersja z audio i okładką); link w marketing/log.md
 - Otwarte: TikTok i YT Shorts EN po stronie foundera (linki do logu po wgraniu)
