@@ -84,6 +84,9 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2027-01-01 · Jaga · Relacje 01-B PL opublikowane (IG + FB), z opóźnieniem
+- Zrobione: relacja IG @pauseo.app z plikiem 01-B PL i relacja strony FB (okładka + pauseo.app, bo FB nie przyjmuje wideo w relacji przez narzędzie); planowane 13:00 EST, wyszły wieczorem po decyzji foundera — zadanie nie uruchomiło się, bo zamknięcie tematu sprintu wyłączyło zaplanowane zadania; przyszłe zadania przywrócone i aktywne
+
 ## 2027-01-01 · Jaga · Post noworoczny EN opublikowany na IG
 - Zrobione: post „Quitting on January 1st?” na @pauseo.app, zweryfikowany jako publiczny: https://www.instagram.com/p/DhqRjeVD4yE/
 
