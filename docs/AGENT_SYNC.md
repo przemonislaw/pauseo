@@ -84,6 +84,9 @@ Wpisy starsze niż 60 dni Claude archiwizuje do `docs/archive/AGENT_SYNC-<rok>.m
 
 ## Dziennik
 
+## 2026-12-31 · Jaga · Promotional Text noworoczny podmieniony w ASC
+- Zrobione: founder podmienił Promotional Text PL/EN na noworoczny 31.12 wieczorem EST (potwierdzone zrzutem ekranu, lokalizacja Polish); powrót do tekstu v1.0 ok. 01.02
+
 ## 2026-12-30 · Jaga · Indeksacja 4 artykułów potwierdzona w GSC
 - Zrobione: founder sprawdził w Google Search Console 30.12 — wszystkie 4 artykuły (PL/EN) mają status „URL is on Google / Page is indexed”, HTTPS i Breadcrumbs bez błędów; prośba Claude'a z 29.12 zamknięta
 
